@@ -107,12 +107,6 @@
       return;
     }
     var theme = data.themes.find(function (t) { return t.id === select.value; });
-    if (theme && theme.analogie_fil_rouge) {
-      root.appendChild(el('div', { class: 'analogy' }, [
-        el('p', null, el('strong', null, '🧵 Fil rouge du thème')),
-        el('p', null, theme.analogie_fil_rouge)
-      ]));
-    }
     data.notions
       .filter(function (n) { return !select.value || n.theme === select.value; })
       .forEach(function (n) {
@@ -122,7 +116,6 @@
           el('p', null, n.definition),
           n.points_cles && n.points_cles.length ? el('h4', null, 'Points clés') : null,
           n.points_cles && n.points_cles.length ? list(n.points_cles) : null,
-          n.analogie ? analogyBlock(n.analogie) : null,
           n.pieges_examen && n.pieges_examen.length
             ? el('div', { class: 'traps' }, [el('strong', null, '🎯 Pièges d\'examen'), list(n.pieges_examen)])
             : null,
@@ -172,7 +165,9 @@
         ]),
         el('div', { class: 'flash-face flash-back' }, [
           el('p', null, n.definition),
-          n.analogie ? analogyBlock(n.analogie) : null
+          n.pieges_examen && n.pieges_examen.length
+            ? el('div', { class: 'traps' }, [el('strong', null, '🎯 Pièges d\'examen'), list(n.pieges_examen)])
+            : null
         ])
       ])
     ]);

@@ -1,5 +1,13 @@
 # Changelog
 
+## [v9] – 2026-12-28
+- Version examen : analogies retirées de l'affichage (fiches, flashcards, quiz) ; la validation ne les exige plus. Les pièges d'examen s'affichent aussi au dos des flashcards.
+- 57 questions d'annales CIS-DF (captures de la vidéo ServiceNow-xFactor), reformulées en français et rattachées aux notions existantes.
+- 2 nouvelles notions (thème « Gouverner et exploiter ») : CMDB/CSDM Data Foundations Dashboards, CMDB Workspace.
+- Réponses d'annales corrigées : Health Inclusion Rules (périmètre de CMDB Health, pas de l'identification) ; champs recommandés = Completeness (pas Correctness) ; option « CI orphelins » retirée (explication contradictoire). Énoncé partiel (règles dynamiques / CMDB 360) et réponse déduite (Most Reported → 75) signalés.
+- Total : 5 thèmes, 45 notions, 192 questions.
+- CACHE_VERSION → 9.
+
 ## [v8] – 2026-12-28
 - Nouveau thème « Gouverner et exploiter au quotidien (fiche CIS-DF) », analogie : le restaurant ouvert qui tourne tous les jours.
 - 9 notions, 26 questions : CMDB Health (complétude, exactitude, conformité), étapes Crawl / Walk / Run / Fly du CSDM, Business Service vs Technology Management Service, quatre méthodes pour remplir un Application Service, synchronisation des groupes des Dynamic CI Groups (Managed by, Support, Change), politiques du CMDB Data Manager, cycle de vie normalisé (life_cycle_stage / status), rôles CMDB, relations cmdb_rel_ci.

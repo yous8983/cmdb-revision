@@ -1100,5 +1100,40 @@
       "Ne pas confondre relation (cmdb_rel_ci) et référence (champ)."
     ],
     "source": "Fiche de révision CIS-DF : CMDB et CSDM (28/12/2026), rédigée d'après la documentation ServiceNow — pas une capture de cours : à vérifier"
+  },
+  {
+    "id": "data-foundations-dashboard",
+    "theme": "gouverner-exploiter",
+    "titre": "CMDB et CSDM Data Foundations Dashboards",
+    "definition": "Tableaux de bord gratuits (ServiceNow Store) qui mesurent l'écart entre la CMDB et les bonnes pratiques : chaque indicateur donne un résultat en %, une priorité et un playbook de remédiation.",
+    "points_cles": [
+      "Application gratuite du ServiceNow Store, pas active par défaut.",
+      "CMDB Data Foundations : indicateurs clés pour décider (CI actifs mis à jour sur 90 jours, CI traités par l'IRE, numéros de série, emplacements uniques…).",
+      "CSDM Data Foundations : onglets Foundation, Crawl, Walk, Run, Fly ; Walk = Technical Services et Technical Service Offerings.",
+      "Chaque indicateur renvoie à un playbook : impacts en aval d'un mauvais résultat et options de remédiation."
+    ],
+    "pieges_examen": [
+      "Le tableau de bord ne configure pas les indicateurs et ne corrige rien automatiquement : il mesure et guide.",
+      "Les playbooks sont ceux du CMDB Data Foundations Dashboard, pas du CMDB Health Dashboard.",
+      "Emplacements en double : revoir les deux, rattacher les CI au bon, supprimer le doublon (pas le Duplicate CI Remediator, réservé aux CI)."
+    ],
+    "source": "Captures d'annales CIS-DF (vidéo ServiceNow-xFactor), 28/12/2026 — réponses vérifiées une à une ; à confirmer dans la doc ServiceNow."
+  },
+  {
+    "id": "cmdb-workspace",
+    "theme": "gouverner-exploiter",
+    "titre": "CMDB Workspace — l'espace de travail de l'administrateur CMDB",
+    "definition": "Interface centrale (Home, My Work, CMDB 360, Insights, Management) pour suivre et améliorer la qualité des CI et lancer les actions de gouvernance.",
+    "points_cles": [
+      "Home : recherche en langage naturel (Intelligent Search / NLQ).",
+      "My Work : tâches à traiter (dédoublonnage IRE, tâches Data Manager), tuile Total status.",
+      "Management : politiques CMDB Data Manager (certification, archive, suppression), création de classe, remédiation des doublons.",
+      "Service Graph Connector Central ajoute un onglet dans le CMDB Workspace."
+    ],
+    "pieges_examen": [
+      "On ne lance pas Discovery depuis le CMDB Workspace.",
+      "Les tâches de dédoublonnage sont dans My Work (Total status), pas dans Insights."
+    ],
+    "source": "Captures d'annales CIS-DF (vidéo ServiceNow-xFactor), 28/12/2026 — réponses vérifiées une à une ; à confirmer dans la doc ServiceNow."
   }
 ]

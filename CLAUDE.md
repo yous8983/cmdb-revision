@@ -88,10 +88,10 @@ CHANGELOG.md            historique des contenus et versions
 
 ## Règles pédagogiques — OBLIGATOIRES
 
-1. **Chaque notion a une analogie concrète** (voiture, maison, cuisine, bibliothèque…) qui montre sa **FONCTION** et la **distingue des notions voisines** (ex. CI vs Asset, Class vs Table).
-2. **Une analogie fil rouge par thème** (`analogie_fil_rouge` dans `themes.json`) ; les analogies des notions du thème s'y rattachent autant que possible.
-3. **Toujours indiquer la limite de l'analogie** (`analogie.limite`) dès qu'elle peut induire en erreur à l'examen.
-4. **Les analogies sont visibles partout** : fiches, dos des flashcards et explications du quiz.
+1. **Version examen, sans analogie** (décision du 28/12/2026) : les analogies ne sont plus affichées (fiches, flashcards, quiz). Les champs `analogie` / `analogie_fil_rouge` existants restent dans les JSON mais sont facultatifs ; n'en ajoutez plus.
+2. **Priorité aux pièges d'examen** : chaque notion liste ses `pieges_examen` (distinctions entre outils et notions voisines).
+3. **Questions d'annales reformulées** : jamais recopiées mot pour mot ; réponses vérifiées, et toute réponse d'annale douteuse corrigée et signalée dans l'explication.
+4. **Explications courtes** : pourquoi la bonne réponse est juste, et pourquoi le piège principal est faux.
 5. **Ne rien inventer.** Le contenu provient uniquement des captures / sources fournies. Si une information manque ou est ambiguë, le signaler explicitement (dans la réponse à l'utilisateur et, si utile, `"source": "… — info manquante : …"`), ne pas combler par supposition.
 6. **Noms techniques ServiceNow en anglais**, expliqués en français (ex. « *Identification and Reconciliation Engine* (IRE) — moteur qui… »).
 
@@ -100,11 +100,11 @@ CHANGELOG.md            historique des contenus et versions
 Pour chaque lot de captures d'écran fourni :
 
 1. **Extraire les notions** présentes dans les captures (sans rien inventer, signaler les manques).
-2. **Mettre à jour les JSON** : `themes.json` (si nouveau thème, avec analogie fil rouge), `notions.json`.
-3. **Rédiger 2 à 4 QCM par notion** dans `questions.json` (avec explication + analogie).
+2. **Mettre à jour les JSON** : `themes.json` (si nouveau thème), `notions.json`.
+3. **Rédiger 2 à 4 QCM par notion** dans `questions.json` (avec explication).
 4. **Incrémenter `CACHE_VERSION`** dans `service-worker.js`.
 5. **Mettre à jour `CHANGELOG.md`**.
-6. **Valider** : `node scripts/validate.mjs` (JSON valide, id uniques, références theme/notion, indices de réponses valides, analogie complète).
+6. **Valider** : `node scripts/validate.mjs` (JSON valide, id uniques, références theme/notion, indices de réponses valides).
 7. **Commit en français** : `contenu: <thème> – N notions, M questions`
 8. **Push** sur `main` (déploiement GitHub Pages automatique).
 

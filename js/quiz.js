@@ -146,10 +146,6 @@
       });
       feedback.appendChild(el('p', { class: 'verdict ' + (ok ? 'ok' : 'ko') }, ok ? '✔ Bonne réponse' : '✘ Mauvaise réponse'));
       if (q.explication) feedback.appendChild(el('p', null, q.explication));
-      var notion = window.App.findNotion(q.notion);
-      if (q.analogie || (notion && notion.analogie)) {
-        feedback.appendChild(window.App.analogyBlock(notion ? notion.analogie : null, q.analogie));
-      }
       validate.textContent = state.index + 1 < state.items.length ? 'Question suivante' : 'Voir le résultat';
       validate.disabled = false;
     });

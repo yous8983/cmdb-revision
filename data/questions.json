@@ -2386,5 +2386,921 @@
     ],
     "explication": "Unified Map affiche les dépendances d'un CI avec les incidents, changements et problèmes en cours.",
     "analogie": "Le plan de la cuisine sur lequel on épingle les pannes en cours."
+  },
+  {
+    "id": "q-exam-217",
+    "theme": "cmdb-csdm",
+    "notion": "csdm-5-domaines",
+    "question": "Une usine veut suivre les services techniques qui font tourner ses lignes de production. Quel domaine CSDM porte ces services opérationnels ?",
+    "choix": [
+      "Design and Planning",
+      "Service Delivery",
+      "Service Consumption",
+      "Build and Integration"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Service Delivery (Manage Technical Services) regroupe les services opérationnels : Application Services, Technical Services et leurs offerings."
+  },
+  {
+    "id": "q-exam-215",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Où crée-t-on et gère-t-on les politiques du CMDB Data Manager ?",
+    "choix": [
+      "CI Class Manager",
+      "CMDB Workspace, onglet Management",
+      "CMDB Health Dashboard",
+      "Onglet Insights du CMDB Workspace"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Les politiques Data Manager (certification, archive, suppression) se gèrent dans l'onglet Management du CMDB Workspace."
+  },
+  {
+    "id": "q-exam-212",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "Des CI n'ont pas les champs obligatoires remplis. Quel indicateur CMDB Health le signale ?",
+    "choix": [
+      "Correctness",
+      "Completeness",
+      "Compliance",
+      "Relationship"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Completeness mesure les champs requis et recommandés manquants. Correctness = doublons, orphelins, CI périmés."
+  },
+  {
+    "id": "q-exam-210",
+    "theme": "gouverner-exploiter",
+    "notion": "relations-cmdb-rel-ci",
+    "question": "Depuis le formulaire d'un CI, quel panneau montre ses incidents et problèmes actifs ?",
+    "choix": [
+      "Related Items",
+      "Dependency Views",
+      "CI Class Manager",
+      "Query Builder"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Le panneau Related Items du formulaire CI liste les tâches liées (incidents, problèmes, changements)."
+  },
+  {
+    "id": "q-exam-207",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "Sur quel champ repose le calcul « périmé » (staleness) de CMDB Health ?",
+    "choix": [
+      "sys_created_on",
+      "sys_updated_on",
+      "last_discovered",
+      "install_date"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Un CI est périmé s'il n'a pas été mis à jour (sys_updated_on) pendant la durée définie pour sa classe."
+  },
+  {
+    "id": "q-exam-204",
+    "theme": "configurer-cmdb",
+    "notion": "ci-class-manager",
+    "question": "Une équipe veut éviter les serveurs en double traités par l'IRE. Où configure-t-on les règles d'identification ?",
+    "choix": [
+      "CMDB Workspace",
+      "CI Class Manager",
+      "CMDB Health Dashboard",
+      "CMDB Data Manager"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Les règles d'identification (et de réconciliation) se définissent par classe dans le CI Class Manager."
+  },
+  {
+    "id": "q-exam-199",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "À quoi servent les Health Inclusion Rules ?",
+    "choix": [
+      "Limiter les CI évalués par CMDB Health",
+      "Restreindre les CI traités par l'identification de l'IRE",
+      "Choisir la source prioritaire d'un attribut",
+      "Archiver les CI retirés"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Les Health Inclusion Rules déterminent quels CI entrent dans le calcul CMDB Health. Attention : l'annale marque « limiter les CI pour l'identification », c'est faux."
+  },
+  {
+    "id": "q-exam-196",
+    "theme": "gouverner-exploiter",
+    "notion": "dynamic-ci-group-synchro-groupes",
+    "question": "Une classe a un Managed by group par défaut dans le CI Class Manager. Le CI appartient aussi à un Dynamic CI Group lié à une Technical Service Offering dont le Managed by est « Windows Support ». Quelle valeur garde le CI ?",
+    "choix": [
+      "Celle du CI Class Manager",
+      "Windows Support, synchronisée depuis l'offering",
+      "Aucune, les deux s'annulent",
+      "Celle saisie à la main par le dernier utilisateur"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "La synchronisation depuis la Technical Service Offering (via le Dynamic CI Group) prime sur la valeur par défaut de la classe."
+  },
+  {
+    "id": "q-exam-202",
+    "theme": "configurer-cmdb",
+    "notion": "creation-classes",
+    "question": "Quel préfixe reçoit la table d'une classe CI personnalisée créée dans le CI Class Manager ?",
+    "choix": [
+      "x_cmdb_ci",
+      "u_cmdb_ci",
+      "cmdb_ci_custom",
+      "sn_cmdb_ci"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Les tables personnalisées de l'instance reçoivent le préfixe u_ (u_cmdb_ci_…)."
+  },
+  {
+    "id": "q-exam-195",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Quels sont les apports des playbooks du CMDB Data Foundations Dashboard ? (plusieurs réponses)",
+    "choix": [
+      "Montrer les impacts en aval d'un indicateur faible",
+      "Fournir des modèles de remédiation à importer",
+      "Proposer des options de remédiation pour améliorer l'indicateur",
+      "Exécuter des scripts de correction automatique"
+    ],
+    "bonnes_reponses": [
+      0,
+      2
+    ],
+    "explication": "Un playbook explique pourquoi l'indicateur compte (impacts) et comment y remédier. Il n'automatise rien."
+  },
+  {
+    "id": "q-exam-191",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-workspace",
+    "question": "Où l'équipe trouve-t-elle, dans le CMDB Workspace, les tâches de dédoublonnage créées par l'IRE ?",
+    "choix": [
+      "Tuile Important actions, onglet Home",
+      "Tuile Total status, onglet My Work",
+      "Tuile CMDB feature adoption, onglet Insights"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Les tâches à traiter, dont le dédoublonnage, apparaissent dans My Work (tuile Total status)."
+  },
+  {
+    "id": "q-exam-188",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Quel est l'apport principal du CMDB Data Foundations Dashboard ?",
+    "choix": [
+      "Configurer les indicateurs de santé",
+      "Fournir les indicateurs clés pour décider",
+      "Résoudre les tâches de certification"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Il mesure et présente des indicateurs clés ; la configuration de santé et les certifications se font ailleurs."
+  },
+  {
+    "id": "q-exam-185",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "integrationhub-etl",
+    "question": "Que fait IntegrationHub ETL ? (plusieurs réponses)",
+    "choix": [
+      "Intègre des données tierces dans la CMDB ou dans des tables hors CMDB",
+      "Lance la découverte et met à jour la CMDB",
+      "Passe par l'IRE pour traiter et intégrer les données",
+      "Importe spécifiquement SCCM / Intune"
+    ],
+    "bonnes_reponses": [
+      0,
+      2
+    ],
+    "explication": "IH-ETL transforme des données tierces et les envoie via l'IRE. La découverte, c'est Discovery ; SCCM/Intune ont leurs Service Graph Connectors."
+  },
+  {
+    "id": "q-exam-182",
+    "theme": "gouverner-exploiter",
+    "notion": "csdm-etapes-crawl-fly",
+    "question": "Quel onglet du CSDM Data Foundations Dashboard mesure l'alignement des Technical Services et Technical Service Offerings ?",
+    "choix": [
+      "Crawl",
+      "Walk",
+      "Run",
+      "Fly"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Walk porte sur les services techniques et leurs offerings (référence au service, groupes, Dynamic CI Groups)."
+  },
+  {
+    "id": "q-exam-179",
+    "theme": "cmdb-csdm",
+    "notion": "hierarchie-classes",
+    "question": "L'IRE fait passer un CI de cmdb_ci_server à cmdb_ci_win_server. Comment s'appelle ce reclassement ?",
+    "choix": [
+      "Class Switch",
+      "Class Change",
+      "Class Upgrade",
+      "Class Downgrade"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Vers une classe enfant (plus spécifique) = Upgrade ; vers une classe parente = Downgrade ; vers une autre branche = Switch."
+  },
+  {
+    "id": "q-exam-176",
+    "theme": "gouverner-exploiter",
+    "notion": "cycle-de-vie-life-cycle-stage",
+    "question": "Après avoir cliqué sur Enable Life Cycle Sync, que faire ensuite ?",
+    "choix": [
+      "Corriger les Life Cycle Stage pour coller aux anciennes valeurs",
+      "Activer les mappings CSDM",
+      "Résoudre les mappings incomplets listés dans le Discrepancy Report"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Le Discrepancy Report liste les statuts sans règle de mapping ou avec une règle inactive : il faut les corriger d'abord."
+  },
+  {
+    "id": "q-exam-173",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Une politique de certification cible la table cmdb_ci_server avec le filtre « OS contient Server OU OS contient Linux ». Quels CI sont concernés ? (plusieurs réponses)",
+    "choix": [
+      "AIX",
+      "Windows Server 2022 Datacenter",
+      "Linux CentOS",
+      "Windows Server 2019 Datacenter"
+    ],
+    "bonnes_reponses": [
+      1,
+      2,
+      3
+    ],
+    "explication": "AIX ne contient ni Server ni Linux. Les classes enfants (cmdb_ci_win_server, cmdb_ci_linux_server) sont incluses dans cmdb_ci_server."
+  },
+  {
+    "id": "q-exam-170",
+    "theme": "cmdb-csdm",
+    "notion": "attributs-critiques",
+    "question": "CMDB saine (Discovery, groupes de support et de changement renseignés, Service Mapping). Qu'y gagne la gestion des changements ? (plusieurs réponses)",
+    "choix": [
+      "Planification et déploiement sans validation humaine",
+      "Visibilité sur l'impact potentiel du changement",
+      "Garantie d'aucune interruption de service",
+      "Remplissage automatique du groupe d'affectation"
+    ],
+    "bonnes_reponses": [
+      1,
+      3
+    ],
+    "explication": "Les relations donnent l'analyse d'impact ; les groupes non découvrables sur le CI remplissent le groupe d'affectation."
+  },
+  {
+    "id": "q-exam-168",
+    "theme": "configurer-cmdb",
+    "notion": "regles-reconciliation",
+    "question": "La source prioritaire ne met plus à jour les serveurs. Quelle configuration laisse une source moins prioritaire prendre le relais après une période d'inactivité ?",
+    "choix": [
+      "Data Refresh Rules",
+      "Health Inclusion Rules",
+      "Identification Rules",
+      "Reconciliation Rules"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Une Data Refresh Rule autorise une source moins prioritaire à écrire si la source prioritaire n'a rien envoyé depuis la durée définie."
+  },
+  {
+    "id": "q-exam-165",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "On veut définir des champs recommandés et créer des tâches quand Support Group ou Managed by Group manquent. Quels modules ?",
+    "choix": [
+      "Technical Service Offerings et Dynamic CI Groups",
+      "CMDB Workspace et Scheduled Jobs",
+      "Dynamic CI Groups et CMDB Groups",
+      "CI Class Manager et Health Preferences"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "Champs recommandés dans le CI Class Manager, tâches activées dans Health Preferences. Ils alimentent Completeness (et non Correctness comme l'écrit l'annale)."
+  },
+  {
+    "id": "q-exam-161",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-workspace",
+    "question": "Quelles actions peut-on lancer depuis le CMDB Workspace ? (plusieurs réponses)",
+    "choix": [
+      "Exécuter Discovery",
+      "Créer une politique de certification Data Manager",
+      "Remédier aux CI en double",
+      "Créer une nouvelle classe CMDB"
+    ],
+    "bonnes_reponses": [
+      1,
+      2,
+      3
+    ],
+    "explication": "Le Workspace donne accès au Data Manager, à la remédiation des doublons et à la création de classe ; Discovery se lance ailleurs."
+  },
+  {
+    "id": "q-exam-159",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "cmdb-data-manager",
+    "question": "Quel outil gère le cycle de vie des données CI et supprime les enregistrements obsolètes ?",
+    "choix": [
+      "CI Class Manager",
+      "Data Foundations Dashboard",
+      "CMDB Health Dashboard",
+      "CMDB Data Manager",
+      "De-duplication Template"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "Le CMDB Data Manager applique des politiques d'archivage, de suppression et de certification."
+  },
+  {
+    "id": "q-exam-156",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "On veut que seules les classes prêtes à être gérées entrent dans les calculs du CMDB Health Dashboard. Quelle fonctionnalité ?",
+    "choix": [
+      "Data Refresh Rules",
+      "Reconciliation Rules",
+      "Health Inclusion Rules",
+      "Identification Rules"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Les Health Inclusion Rules filtrent les CI pris en compte par CMDB Health."
+  },
+  {
+    "id": "q-exam-154",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "outils-insight",
+    "question": "Query Builder : trouver les Application Services dont la base de données a des incidents, avec toute leur infrastructure. Quelles étapes ? (plusieurs réponses)",
+    "choix": [
+      "Ajouter une table hors CMDB à la requête",
+      "Utiliser une Service Mapping Query pour inclure Incident",
+      "Utiliser une Service Mapping Query pour les incidents de la base",
+      "Utiliser une CMDB Query avec les services et leur infrastructure"
+    ],
+    "bonnes_reponses": [
+      0,
+      3
+    ],
+    "explication": "Une CMDB Query parcourt services et infrastructure ; la table Incident s'ajoute comme table hors CMDB."
+  },
+  {
+    "id": "q-exam-151",
+    "theme": "configurer-cmdb",
+    "notion": "regles-hardware-application",
+    "question": "Règle d'identification Tomcat (Class + Install Directory). Quelle option lance la règle de la classe parente Application si rien ne correspond ?",
+    "choix": [
+      "Applies to",
+      "Independent",
+      "Allow fallback to parent's rules",
+      "Criterion attributes"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Allow fallback to parent's rules, valable uniquement pour les règles dépendantes."
+  },
+  {
+    "id": "q-exam-148",
+    "theme": "gouverner-exploiter",
+    "notion": "dynamic-ci-group-synchro-groupes",
+    "question": "Selon le CSDM, comment remplir et maintenir automatiquement le Support Group des CI ?",
+    "choix": [
+      "Dynamic CI Group seul",
+      "Technical Service",
+      "CI Class Manager",
+      "Technical Service Offering"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "La Technical Service Offering porte les groupes et les synchronise vers ses CI (via un Dynamic CI Group)."
+  },
+  {
+    "id": "q-exam-146",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "import-sets-transform-maps",
+    "question": "Comment éviter les CI en double quand un Import Set charge des fichiers fournisseur ?",
+    "choix": [
+      "Créer des règles de comparaison dans l'IRE",
+      "Appeler l'API CMDBTransformUtil dans le script de transformation",
+      "Activer une propriété système IRE dans les transform maps",
+      "Mettre coalesce sur deux champs"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "CMDBTransformUtil (script onBefore) fait passer l'import par l'IRE ; coalesce contourne l'identification."
+  },
+  {
+    "id": "q-exam-144",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-workspace",
+    "question": "Où un administrateur fait-il des requêtes en langage naturel (NLQ) sur la CMDB ?",
+    "choix": [
+      "CMDB Data Manager",
+      "CI Class Manager",
+      "CMDB Workspace",
+      "CMDB Health Dashboard"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "L'Intelligent Search de la page Home du CMDB Workspace accepte le langage naturel."
+  },
+  {
+    "id": "q-exam-142",
+    "theme": "gouverner-exploiter",
+    "notion": "business-service-vs-technology-service",
+    "question": "Pour prioriser les incidents sur les services clients, quel attribut CSDM utiliser ?",
+    "choix": [
+      "Assignment Group du CI",
+      "Affected CIs de l'incident",
+      "Service Classification du Technical Service",
+      "Business Criticality de la Service Offering"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "La Business Criticality de l'offering indique l'importance métier et pilote la priorité et l'impact."
+  },
+  {
+    "id": "q-exam-140",
+    "theme": "cmdb-csdm",
+    "notion": "csdm-5-domaines",
+    "question": "Un BRM veut présenter des service offerings aux consommateurs métier (SPM). Quel domaine CSDM ?",
+    "choix": [
+      "Build and Integration",
+      "Service Consumption (Sell/Consume)",
+      "Design and Planning",
+      "Service Delivery"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Sell/Consume porte le catalogue et les offerings présentés aux consommateurs."
+  },
+  {
+    "id": "q-exam-138",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Quels sont les apports du CMDB Data Foundations Dashboard ? (plusieurs réponses)",
+    "choix": [
+      "Vérifier que les données importantes sont valides et bien configurées",
+      "Corriger automatiquement les risques",
+      "Fournir des playbooks pour remédier aux risques",
+      "Créer des indicateurs personnalisés"
+    ],
+    "bonnes_reponses": [
+      0,
+      2
+    ],
+    "explication": "Il contrôle et guide ; il n'automatise pas la correction et n'est pas un cadre d'indicateurs personnalisés."
+  },
+  {
+    "id": "q-exam-136",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "service-graph-connectors",
+    "question": "Conséquence de la personnalisation des mappings fournis avec un Service Graph Connector ?",
+    "choix": [
+      "Les champs reçoivent une étiquette spéciale",
+      "ServiceNow ne prend plus en charge ces mappings ; le client les supporte",
+      "Le connecteur exige une approbation avant chaque exécution"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Modifier l'intégration certifiée la fait sortir du support ServiceNow."
+  },
+  {
+    "id": "q-exam-125",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "dedoublonnage-ci",
+    "question": "Duplicate CI Remediator, étape Select Main CI : quels critères recommande le système ? (plusieurs réponses)",
+    "choix": [
+      "Le plus ancien créé",
+      "Le moins d'éléments liés",
+      "Le plus d'éléments liés",
+      "Le plus récent créé"
+    ],
+    "bonnes_reponses": [
+      0,
+      2
+    ],
+    "explication": "La liste Recommended propose le CI le plus ancien et celui qui a le plus d'éléments liés."
+  },
+  {
+    "id": "q-exam-122",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Politique Data Manager qui retire des CI d'une classe tout en permettant de les restaurer pendant une période ?",
+    "choix": [
+      "Delete",
+      "Archive",
+      "Certification",
+      "Retire"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Archive déplace les CI dans une table d'archive, restaurables pendant la durée de rétention."
+  },
+  {
+    "id": "q-exam-119",
+    "theme": "gouverner-exploiter",
+    "notion": "dynamic-ci-group-synchro-groupes",
+    "question": "Changement sur plusieurs CI via un Dynamic CI Group : quel champ de la Change Request reçoit le groupe ?",
+    "choix": [
+      "Configuration Item",
+      "Business Service",
+      "Service Offering"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Le Dynamic CI Group se met dans Configuration Item ; ses CI alimentent les Affected CIs."
+  },
+  {
+    "id": "q-exam-117",
+    "theme": "cmdb-csdm",
+    "notion": "csdm-5-domaines",
+    "question": "Quel domaine CSDM guide les relations entre CI d'infrastructure, Technical Service Offerings et Application Services ?",
+    "choix": [
+      "Service Consumption",
+      "Foundation",
+      "Design and Planning",
+      "Build and Integration",
+      "Service Delivery"
+    ],
+    "bonnes_reponses": [
+      4
+    ],
+    "explication": "Service Delivery décrit comment les services techniques sont livrés et soutenus par l'infrastructure."
+  },
+  {
+    "id": "q-exam-114",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Comment obtenir le CMDB et CSDM Data Foundations Dashboard ?",
+    "choix": [
+      "Application gratuite du ServiceNow Store",
+      "Application gratuite de l'Innovation Lab",
+      "Application payante du ServiceNow Store",
+      "Actif par défaut"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Il s'installe gratuitement depuis le ServiceNow Store."
+  },
+  {
+    "id": "q-exam-110",
+    "theme": "gouverner-exploiter",
+    "notion": "cycle-de-vie-life-cycle-stage",
+    "question": "Où revoir la correspondance entre anciens statuts et Life Cycle Stage / Status CSDM ?",
+    "choix": [
+      "Life cycle choice list",
+      "Life cycle mappings",
+      "Life cycle properties"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "La table Life cycle mappings relie les anciens statuts aux valeurs CSDM."
+  },
+  {
+    "id": "q-exam-107",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "cmdb-data-manager",
+    "question": "Politiques Data Manager de suppression et d'archive sur les serveurs : quel état de cycle de vie est visé ?",
+    "choix": [
+      "Missing – Stolen",
+      "End of Life – Retired",
+      "N'importe quel état",
+      "Inventory – Available"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Archive et suppression ne visent que les CI retirés (End of Life – Retired)."
+  },
+  {
+    "id": "q-exam-99",
+    "theme": "configurer-cmdb",
+    "notion": "ci-class-manager",
+    "question": "Quelle fonction du CI Class Manager donne un accès rapide à une classe utilisée souvent ?",
+    "choix": [
+      "CI Favorites",
+      "Pinned Classes",
+      "Search CI Classes"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "On épingle la classe (Pin the class) pour la retrouver dans Pinned Classes."
+  },
+  {
+    "id": "q-exam-96",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-workspace",
+    "question": "Avec quel outil l'administrateur surveille-t-il et améliore-t-il la qualité des CI ?",
+    "choix": [
+      "CMDB Audit Business Rule",
+      "CMDB Workspace",
+      "Data Quality Scheduled Job",
+      "Data Quality Business Rule"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Le CMDB Workspace est l'interface centrale de suivi de la santé et de la qualité."
+  },
+  {
+    "id": "q-exam-94",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "cmdb-health-dashboard",
+    "question": "Le CMDB Health Dashboard n'affiche que le score global et par classe. Comment obtenir un score par région ?",
+    "choix": [
+      "Modifier les scheduled jobs du tableau de bord",
+      "Activer « Group scores by region » dans les paramètres",
+      "Créer des CMDB Groups de type Health, par région"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Le score se calcule aussi par CMDB Group ; un groupe filtré par région donne un score régional."
+  },
+  {
+    "id": "q-exam-92",
+    "theme": "cmdb-csdm",
+    "notion": "csdm-5-domaines",
+    "question": "Qui intervient pour ajouter les composants du domaine Design and Planning ? (plusieurs réponses)",
+    "choix": [
+      "Business Relationship Manager",
+      "Enterprise Architect",
+      "Application Owner",
+      "Application Service Owner"
+    ],
+    "bonnes_reponses": [
+      0,
+      1
+    ],
+    "explication": "Design (capacités métier, Business Applications) relève de l'architecture d'entreprise et du BRM. Réponse de l'annale, à confirmer."
+  },
+  {
+    "id": "q-exam-90",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "service-graph-connectors",
+    "question": "Après installation de Service Graph Connector Central, où apparaît son onglet ?",
+    "choix": [
+      "CMDB Workspace",
+      "Service Graph Connector Workspace",
+      "Discovery Admin Workspace"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "SGC Central ajoute un onglet au CMDB Workspace pour suivre les sources de données."
+  },
+  {
+    "id": "q-exam-88",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "ccb-gouvernance",
+    "question": "Quel facteur compte le plus pour rendre une CMDB opérationnelle ?",
+    "choix": [
+      "Charger le plus de données possible",
+      "Laisser les équipes modifier librement",
+      "Se fier uniquement à la découverte automatique",
+      "Une gouvernance claire et un suivi continu de la santé"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "Sans gouvernance ni suivi de santé, la CMDB se dégrade, quelle que soit la quantité de données."
+  },
+  {
+    "id": "q-exam-86",
+    "theme": "cmdb-csdm",
+    "notion": "business-app-vs-app-service-vs-application",
+    "question": "Dans le CSDM, à quoi sert un Information Object ?",
+    "choix": [
+      "Décrire des données générales sur un groupe de CI",
+      "Décrire les données logiques utilisées par les Business Applications",
+      "Décrire les échanges entre une API et une application"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "L'Information Object décrit les données logiques (PII, PCI, classification) d'une Business Application."
+  },
+  {
+    "id": "q-exam-84",
+    "theme": "configurer-cmdb",
+    "notion": "regles-reconciliation",
+    "question": "Que faut-il activer pour utiliser les règles de réconciliation dynamiques ?",
+    "choix": [
+      "CMDB Data Manager",
+      "CMDB Workspace",
+      "Reconciliation Rules",
+      "CMDB 360 / Multisource CMDB"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "Les règles dynamiques viennent avec CMDB 360 (Multisource CMDB), qui garde les valeurs de chaque source. Énoncé partiellement visible sur la capture."
+  },
+  {
+    "id": "q-exam-79",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Quel champ recommander pour l'affectation des tâches de politique Data Manager ?",
+    "choix": [
+      "Change group",
+      "Approval group",
+      "Managed by group",
+      "Support group"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Managed by group désigne le groupe qui gère la classe dans le CI Class Manager."
+  },
+  {
+    "id": "q-exam-77",
+    "theme": "configurer-cmdb",
+    "notion": "regles-reconciliation",
+    "question": "Disk Space (GB) : règle dynamique Lowest Value sur cmdb_ci_server, Most Reported sur cmdb_ci_win_server. Sources : Tivoli 75, ServiceNow 75, ANDesk 50, Altiris 80. Valeur écrite sur le serveur Windows ?",
+    "choix": [
+      "50",
+      "75",
+      "80",
+      "Aucune"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "La règle de la classe la plus spécifique s'applique : Most Reported → 75 (deux sources). Réponse non visible sur la capture, déduite de la règle."
+  },
+  {
+    "id": "q-exam-75",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Quels indicateurs fournit le CMDB Data Foundations Dashboard ? (plusieurs réponses)",
+    "choix": [
+      "CI actifs mis à jour sur les 90 derniers jours",
+      "CI traités par l'IRE",
+      "Liste des CI en échec d'audit de santé",
+      "Correction automatique des CI non conformes"
+    ],
+    "bonnes_reponses": [
+      0,
+      1
+    ],
+    "explication": "Indicateurs sur la fraîcheur et le passage par l'IRE. L'annale coche aussi « tous les CI orphelins » mais son explication dit le contraire : option retirée."
+  },
+  {
+    "id": "q-exam-72",
+    "theme": "configurer-cmdb",
+    "notion": "regles-reconciliation",
+    "question": "Priorités cmdb_ci_win_server : ServiceNow 100, Altiris 200, SCCM 300. Quelles affirmations sont vraies ? (plusieurs réponses)",
+    "choix": [
+      "SCCM peut tout mettre à jour car son nombre est le plus haut",
+      "ServiceNow peut insérer mais pas mettre à jour les CI d'Altiris ou SCCM",
+      "SCCM peut insérer de nouveaux CI",
+      "Altiris peut mettre à jour les CI insérés par SCCM"
+    ],
+    "bonnes_reponses": [
+      2,
+      3
+    ],
+    "explication": "Plus le nombre est petit, plus la priorité est haute. Toute source peut insérer ; une source peut écraser une source de nombre plus grand."
+  },
+  {
+    "id": "q-exam-70",
+    "theme": "cmdb-csdm",
+    "notion": "business-app-vs-app-service-vs-application",
+    "question": "Une application manipulera des données PII/PCI. Où le CSDM range-t-il les informations utiles aux audits ?",
+    "choix": [
+      "Business Applications et Information Objects",
+      "Customer Service Offerings et Databases",
+      "Technical Service Offerings et Dynamic CI Groups"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "La conformité se rattache à la Business Application et à ses Information Objects."
+  },
+  {
+    "id": "q-exam-67",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Beaucoup de CI matériels sans numéro de série : quels guides ServiceNow suivre ?",
+    "choix": [
+      "Playbooks du CMDB Data Foundations Dashboard",
+      "Playbooks du CSDM Data Foundations Dashboard",
+      "Playbooks CSDM Now Create",
+      "Playbooks du CMDB Health Dashboard"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Le numéro de série est un indicateur CMDB (pas CSDM) avec son playbook."
+  },
+  {
+    "id": "q-exam-65",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Indicateur Unique Locations faible : que recommande le playbook ?",
+    "choix": [
+      "Garder l'emplacement conforme au nommage et supprimer l'autre sans vérifier",
+      "Fusionner avec le Duplicate CI Remediator",
+      "Garder les deux",
+      "Revoir les deux, rattacher les CI au bon, supprimer le doublon"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "Les emplacements ne sont pas des CI : correction manuelle, puis suppression du doublon."
+  },
+  {
+    "id": "q-exam-64",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "cmdb-data-manager",
+    "question": "Des propriétaires de classe reçoivent des tâches dans My Work. Quel outil les génère ?",
+    "choix": [
+      "CMDB Data Manager",
+      "De-duplication templates",
+      "CMDB Health Dashboard"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Les politiques Data Manager (certification, archive, suppression) créent des tâches pour les propriétaires."
+  },
+  {
+    "id": "q-exam-62",
+    "theme": "gouverner-exploiter",
+    "notion": "dynamic-ci-group-synchro-groupes",
+    "question": "Quels groupes une Technical Service Offering liée à un Dynamic CI Group synchronise-t-elle vers ses CI ? (plusieurs réponses)",
+    "choix": [
+      "Owned by group",
+      "Managed by group",
+      "Approval group",
+      "Support group"
+    ],
+    "bonnes_reponses": [
+      1,
+      3
+    ],
+    "explication": "Managed by et Support (ainsi que Change group, absent des choix) sont synchronisés."
+  },
+  {
+    "id": "q-exam-61",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Quel type de politique Data Manager crée des tâches où la personne met à jour les champs du CI ?",
+    "choix": [
+      "Compliance",
+      "Audit",
+      "Certification",
+      "Attestation"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "La certification fait vérifier et corriger les attributs du CI de façon récurrente."
   }
 ]
