@@ -22,5 +22,11 @@
     "titre": "Configurer la CMDB",
     "description": "Module « Configure the CMDB » : CI Class Manager, création et extension de classes.",
     "analogie_fil_rouge": "Le CI Class Manager est le classeur central des catégories d'équipements du restaurant : on y voit l'arborescence des catégories, la fiche type de chacune (ses cases, les règles pour reconnaître un appareil déjà enregistré, la source qui fait foi), et on peut y ajouter une sous-catégorie. Avant d'inventer une catégorie, on consulte le catalogue étendu du fournisseur (CMDB CI Class Models), et on préfère toujours une sous-catégorie d'une catégorie existante."
+  },
+  {
+    "id": "gouverner-exploiter",
+    "titre": "Gouverner et exploiter au quotidien (fiche CIS-DF)",
+    "description": "Compléments de la fiche CIS-DF : qualité (CMDB Health), étapes du CSDM, services et Dynamic CI Groups, politiques du Data Manager, cycle de vie, rôles, relations.",
+    "analogie_fil_rouge": "Le restaurant est ouvert et tourne tous les jours. Il faut contrôler l'hygiène et l'inventaire (CMDB Health), monter en gamme étape par étape (Crawl, Walk, Run, Fly), organiser la salle et la cuisine (services métier et services techniques), ranger les équipes par poste (Dynamic CI Groups), sortir le vieux matériel (Data Manager), suivre la vie de chaque appareil (cycle de vie) et donner à chacun les bonnes clés (rôles)."
   }
 ]

@@ -1937,5 +1937,454 @@
     ],
     "explication": "Elles peuvent gérer 90 % du processus pour déterminer les sources fiables et la source de vérité ultime d'une classe, d'un ensemble de classes et/ou d'attributs.",
     "analogie": "La liste tranche presque tous les désaccords entre livreurs, pas absolument tous."
+  },
+  {
+    "id": "q-cmdb-health-trois-indicateurs-1",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "Quels sont les trois indicateurs de CMDB Health ?",
+    "choix": [
+      "Completeness, Correctness, Compliance",
+      "Completeness, Coverage, Compliance",
+      "Accuracy, Availability, Audit",
+      "Required, Recommended, Duplicate"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Completeness (complétude), Correctness (exactitude) et Compliance (conformité). Required et Recommended sont des sous-indicateurs de Completeness.",
+    "analogie": "Les trois volets du contrôle d'hygiène : fiches remplies, fiches justes, normes respectées."
+  },
+  {
+    "id": "q-cmdb-health-trois-indicateurs-2",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "Un CI logiciel n'a aucune relation vers un hôte. Quel sous-indicateur le signale ? (Choisissez la bonne réponse.)",
+    "choix": [
+      "Orphan (Correctness)",
+      "Stale (Correctness)",
+      "Required (Completeness)",
+      "Audit (Compliance)"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Un CI sans les relations attendues pour sa classe est orphelin ; Orphan est un sous-indicateur de Correctness.",
+    "analogie": "Un appareil branché à rien : l'inspecteur le note dans le volet « fiches justes »."
+  },
+  {
+    "id": "q-cmdb-health-trois-indicateurs-3",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "Quels sous-indicateurs relèvent de Correctness ? (Plusieurs réponses.)",
+    "choix": [
+      "Duplicate",
+      "Orphan",
+      "Stale",
+      "Recommended"
+    ],
+    "bonnes_reponses": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Correctness regroupe Duplicate, Orphan et Stale. Recommended relève de Completeness.",
+    "analogie": "Compté deux fois, branché à rien, jamais mis à jour : trois défauts du même volet."
+  },
+  {
+    "id": "q-csdm-etapes-crawl-fly-1",
+    "theme": "gouverner-exploiter",
+    "notion": "csdm-etapes-crawl-fly",
+    "question": "Dans quel ordre adopte-t-on le CSDM ?",
+    "choix": [
+      "Crawl, Walk, Run, Fly",
+      "Walk, Crawl, Run, Fly",
+      "Crawl, Run, Walk, Fly",
+      "Fly, Run, Walk, Crawl"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Crawl (les bases), Walk (services techniques), Run (services métier), Fly (capacités, portefeuille).",
+    "analogie": "D'abord la cuisine qui tourne, puis les postes, puis la carte, enfin la stratégie du groupe."
+  },
+  {
+    "id": "q-csdm-etapes-crawl-fly-2",
+    "theme": "gouverner-exploiter",
+    "notion": "csdm-etapes-crawl-fly",
+    "question": "À quelle étape ajoute-t-on les Business Services et leurs offres ?",
+    "choix": [
+      "Run",
+      "Crawl",
+      "Walk",
+      "Fly"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Run ajoute le point de vue du client : Business Service et Business Service Offering.",
+    "analogie": "La carte vue par le client vient après l'organisation des postes de cuisine."
+  },
+  {
+    "id": "q-csdm-etapes-crawl-fly-3",
+    "theme": "gouverner-exploiter",
+    "notion": "csdm-etapes-crawl-fly",
+    "question": "Que contient l'étape Crawl ? (Plusieurs réponses.)",
+    "choix": [
+      "Foundation Data",
+      "Business Application",
+      "Application Service",
+      "Business Capability"
+    ],
+    "bonnes_reponses": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Crawl = les bases : Foundation, Business Application, Application Service. Business Capability arrive à Fly.",
+    "analogie": "Ouvrir la cuisine : le personnel, la liste des plats, les plats qui sortent vraiment."
+  },
+  {
+    "id": "q-business-service-vs-technology-service-1",
+    "theme": "gouverner-exploiter",
+    "notion": "business-service-vs-technology-service",
+    "question": "Une équipe IT gère une plateforme de bases de données utilisée par d'autres équipes. Quel type de service la représente ?",
+    "choix": [
+      "Technology Management Service",
+      "Business Service",
+      "Business Application",
+      "Business Capability"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Un service géré par une équipe IT pour d'autres équipes est un Technology Management Service (domaine Manage Technical Services).",
+    "analogie": "Le poste de cuisine géré par un chef, qui sert les autres postes."
+  },
+  {
+    "id": "q-business-service-vs-technology-service-2",
+    "theme": "gouverner-exploiter",
+    "notion": "business-service-vs-technology-service",
+    "question": "Que représente un Business Service ?",
+    "choix": [
+      "Ce que le client ou l'utilisateur consomme",
+      "L'inventaire des applications de l'entreprise",
+      "Un serveur de production",
+      "Une équipe de support"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Le Business Service est la vue client (domaine Sell/Consume). L'inventaire des applications, c'est la Business Application.",
+    "analogie": "Le plat sur la carte, que le client commande."
+  },
+  {
+    "id": "q-business-service-vs-technology-service-3",
+    "theme": "gouverner-exploiter",
+    "notion": "business-service-vs-technology-service",
+    "question": "Quel type de relation relie un Application Service aux CI d'infrastructure qui le font tourner ?",
+    "choix": [
+      "Depends on::Used by",
+      "Consumes::Consumed by",
+      "Owns::Owned by",
+      "Contains::Contained by"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "L'Application Service « Depends on » ses CI d'infrastructure. « Consumes::Consumed by » relie la Business Application à l'Application Service.",
+    "analogie": "Le plat dépend du four et du gaz qui le cuisent."
+  },
+  {
+    "id": "q-application-service-methodes-1",
+    "theme": "gouverner-exploiter",
+    "notion": "application-service-methodes",
+    "question": "Quelle méthode remplit un Application Service en suivant le trafic depuis un point d'entrée (URL) ?",
+    "choix": [
+      "Service Mapping top-down",
+      "Dynamic CI Group",
+      "Tag-based",
+      "Manuelle"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Service Mapping top-down part d'un point d'entrée et découvre les connexions réelles.",
+    "analogie": "Suivre une commande du client jusqu'en cuisine pour voir qui y touche vraiment."
+  },
+  {
+    "id": "q-application-service-methodes-2",
+    "theme": "gouverner-exploiter",
+    "notion": "application-service-methodes",
+    "question": "Des ressources cloud portent déjà une étiquette « app=paie ». Quelle méthode est la plus adaptée ?",
+    "choix": [
+      "Tag-based",
+      "Service Mapping top-down",
+      "Manuelle",
+      "Business Service Offering"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Les services tag-based se construisent à partir des étiquettes des CI, typiques du cloud.",
+    "analogie": "Prendre tous ceux qui portent le badge « soir »."
+  },
+  {
+    "id": "q-application-service-methodes-3",
+    "theme": "gouverner-exploiter",
+    "notion": "application-service-methodes",
+    "question": "Sur quoi s'appuie un service de type Dynamic CI Group ?",
+    "choix": [
+      "Une requête CMDB enregistrée (CMDB Group)",
+      "Le trafic réseau",
+      "Les étiquettes cloud",
+      "Une liste saisie à la main"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Le Dynamic CI Group liste les CI par une requête enregistrée, construite avec le Query Builder ou une condition.",
+    "analogie": "« Tous les cuisiniers du poste grill » : une règle, pas une liste de noms."
+  },
+  {
+    "id": "q-dynamic-ci-group-synchro-groupes-1",
+    "theme": "gouverner-exploiter",
+    "notion": "dynamic-ci-group-synchro-groupes",
+    "question": "Quels groupes une offre liée à un Dynamic CI Group synchronise-t-elle vers les CI membres ? (Plusieurs réponses.)",
+    "choix": [
+      "Managed by Group",
+      "Support Group",
+      "Change Group",
+      "Owned by"
+    ],
+    "bonnes_reponses": [
+      0,
+      1,
+      2
+    ],
+    "explication": "Trois groupes sont synchronisés : Managed by Group, Support Group et Change Group. Owned by n'en fait pas partie.",
+    "analogie": "Le nouveau cuisinier hérite du chef de poste, du dépannage et de l'équipe des changements, pas du propriétaire."
+  },
+  {
+    "id": "q-dynamic-ci-group-synchro-groupes-2",
+    "theme": "gouverner-exploiter",
+    "notion": "dynamic-ci-group-synchro-groupes",
+    "question": "Quel groupe n'est PAS synchronisé vers les CI d'un Dynamic CI Group ?",
+    "choix": [
+      "Approval Group",
+      "Support Group",
+      "Managed by Group",
+      "Change Group"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Seuls Managed by, Support et Change sont synchronisés ; Approval Group ne l'est pas.",
+    "analogie": "Le circuit d'approbation ne se colle pas à chaque appareil du poste."
+  },
+  {
+    "id": "q-dynamic-ci-group-synchro-groupes-3",
+    "theme": "gouverner-exploiter",
+    "notion": "dynamic-ci-group-synchro-groupes",
+    "question": "Quel est l'intérêt de la synchronisation des groupes ?",
+    "choix": [
+      "Les CI qui entrent dans le groupe reçoivent automatiquement les bonnes équipes",
+      "Supprimer les doublons",
+      "Calculer le score de santé",
+      "Créer les relations entre CI"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "La requête ajoute des CI au groupe ; la synchronisation leur donne les groupes de l'offre sans saisie manuelle.",
+    "analogie": "Le nouvel arrivant au poste grill sait tout de suite à qui s'adresser."
+  },
+  {
+    "id": "q-data-manager-politiques-1",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Quelle politique du Data Manager demande au groupe responsable de confirmer qu'un CI existe toujours ?",
+    "choix": [
+      "Attestation",
+      "Certification",
+      "Retire",
+      "Archive"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "L'attestation crée une tâche au groupe responsable pour confirmer l'existence et la justesse du CI.",
+    "analogie": "« Cet appareil est-il toujours là ? » demandé au chef de poste."
+  },
+  {
+    "id": "q-data-manager-politiques-2",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Quelle politique est irréversible ?",
+    "choix": [
+      "Delete",
+      "Retire",
+      "Archive",
+      "Attestation"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Delete supprime le CI. Retire change son état, Archive le déplace en gardant les données.",
+    "analogie": "Jeter l'appareil, contrairement à le mettre de côté ou à la réserve."
+  },
+  {
+    "id": "q-data-manager-politiques-3",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Que fait la politique Archive ?",
+    "choix": [
+      "Elle déplace le CI dans une table d'archive en gardant ses données",
+      "Elle supprime le CI",
+      "Elle passe le CI à l'état retiré sans le déplacer",
+      "Elle vérifie ses attributs"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Archive sort le CI de la CMDB active sans perdre ses données.",
+    "analogie": "Ranger l'appareil à la réserve : il n'est plus en cuisine, mais on l'a encore."
+  },
+  {
+    "id": "q-cycle-de-vie-life-cycle-stage-1",
+    "theme": "gouverner-exploiter",
+    "notion": "cycle-de-vie-life-cycle-stage",
+    "question": "Quels champs portent le cycle de vie normalisé d'un CI ? (Plusieurs réponses.)",
+    "choix": [
+      "life_cycle_stage",
+      "life_cycle_stage_status",
+      "install_status seul",
+      "discovery_source"
+    ],
+    "bonnes_reponses": [
+      0,
+      1
+    ],
+    "explication": "Le cycle de vie normalisé repose sur life_cycle_stage et life_cycle_stage_status.",
+    "analogie": "L'étiquette à deux lignes : la phase, puis la situation dans la phase."
+  },
+  {
+    "id": "q-cycle-de-vie-life-cycle-stage-2",
+    "theme": "gouverner-exploiter",
+    "notion": "cycle-de-vie-life-cycle-stage",
+    "question": "Comment les anciennes valeurs d'état sont-elles reprises dans le cycle de vie normalisé ?",
+    "choix": [
+      "Par un mappage vers les nouveaux champs",
+      "Elles sont supprimées",
+      "Elles restent seules utilisées",
+      "Par une politique d'attestation"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Un mappage relie les anciennes valeurs (operational status, install status) aux nouveaux champs.",
+    "analogie": "On recopie les anciennes étiquettes sur le nouveau modèle à deux lignes."
+  },
+  {
+    "id": "q-roles-cmdb-1",
+    "theme": "gouverner-exploiter",
+    "notion": "roles-cmdb",
+    "question": "Quels rôles faut-il au minimum pour créer une classe CI personnalisée ?",
+    "choix": [
+      "sn_cmdb_admin et personalize_dictionary",
+      "itil_admin et personalize_form",
+      "sn_cmdb_editor seul",
+      "admin"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "La création d'une classe dans le CI Class Manager demande sn_cmdb_admin et personalize_dictionary.",
+    "analogie": "Il faut la clé du bureau du gérant et celle du registre des catégories."
+  },
+  {
+    "id": "q-roles-cmdb-2",
+    "theme": "gouverner-exploiter",
+    "notion": "roles-cmdb",
+    "question": "Un utilisateur doit modifier des CI sans administrer la CMDB. Quel rôle lui donner ?",
+    "choix": [
+      "sn_cmdb_editor",
+      "sn_cmdb_admin",
+      "sn_cmdb_user",
+      "personalize_dictionary"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "sn_cmdb_editor permet de modifier les CI ; sn_cmdb_admin donnerait trop de droits, sn_cmdb_user seulement la lecture.",
+    "analogie": "Le chef de cuisine change les fiches sans avoir la clé du bureau."
+  },
+  {
+    "id": "q-roles-cmdb-3",
+    "theme": "gouverner-exploiter",
+    "notion": "roles-cmdb",
+    "question": "Quel rôle donne un accès en lecture seule à la CMDB ?",
+    "choix": [
+      "sn_cmdb_user",
+      "sn_cmdb_editor",
+      "sn_cmdb_admin",
+      "itil"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "sn_cmdb_user donne la lecture des données CMDB.",
+    "analogie": "Le serveur lit les fiches mais ne les modifie pas."
+  },
+  {
+    "id": "q-relations-cmdb-rel-ci-1",
+    "theme": "gouverner-exploiter",
+    "notion": "relations-cmdb-rel-ci",
+    "question": "Dans quelle table sont stockées les relations entre CI ?",
+    "choix": [
+      "cmdb_rel_ci",
+      "cmdb_ci",
+      "cmdb_rel_type seul",
+      "sys_relationship"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Les relations entre CI sont dans cmdb_rel_ci ; cmdb_rel_type contient les types.",
+    "analogie": "Le plan de la cuisine, distinct des fiches des appareils."
+  },
+  {
+    "id": "q-relations-cmdb-rel-ci-2",
+    "theme": "gouverner-exploiter",
+    "notion": "relations-cmdb-rel-ci",
+    "question": "Comment lire le type de relation « Runs on::Runs » ?",
+    "choix": [
+      "Libellé vu du parent, puis libellé vu de l'enfant",
+      "Deux relations distinctes",
+      "Une référence entre deux tables",
+      "Une règle d'identification"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Un type de relation a deux libellés séparés par :: : côté parent, puis côté enfant.",
+    "analogie": "« Le four fonctionne grâce au gaz », « le gaz alimente le four » : la même relation lue dans les deux sens."
+  },
+  {
+    "id": "q-relations-cmdb-rel-ci-3",
+    "theme": "gouverner-exploiter",
+    "notion": "relations-cmdb-rel-ci",
+    "question": "Quel outil montre les relations d'un CI avec ses incidents et changements en cours ?",
+    "choix": [
+      "Unified Map",
+      "Query Builder",
+      "CMDB Health Dashboard",
+      "CI Class Manager"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Unified Map affiche les dépendances d'un CI avec les incidents, changements et problèmes en cours.",
+    "analogie": "Le plan de la cuisine sur lequel on épingle les pannes en cours."
   }
 ]

@@ -878,5 +878,227 @@
       "90 % du processus géré quand les règles sont bien configurées."
     ],
     "source": "CMDB Fundamentals, « Configure the CMDB », leçon 4/8 – « Reconciliation process » et « Why configure Reconciliation rules? » — info manquante : début de page et suite de l'encadré d'information."
+  },
+  {
+    "id": "cmdb-health-trois-indicateurs",
+    "theme": "gouverner-exploiter",
+    "titre": "CMDB Health : complétude, exactitude, conformité",
+    "definition": "La santé de la CMDB se mesure par trois indicateurs calculés par des tâches planifiées (health jobs) : Completeness (complétude : attributs requis et recommandés remplis), Correctness (exactitude : doublons, orphelins, CI obsolètes) et Compliance (conformité : respect des règles d'audit).",
+    "points_cles": [
+      "Completeness : sous-indicateurs Required et Recommended.",
+      "Correctness : sous-indicateurs Duplicate (doublon), Orphan (orphelin) et Stale (obsolète).",
+      "Compliance : audits de conformité.",
+      "Orphan : CI sans les relations attendues pour sa classe (ex. logiciel sans hôte).",
+      "Stale : CI pas mis à jour depuis le délai fixé pour sa classe (60 jours par défaut, selon la fiche).",
+      "Des règles d'exclusion retirent des CI d'un indicateur ; chaque indicateur a un poids dans le score global.",
+      "Les écarts créent des tâches de correction (remediation tasks) pour le groupe responsable du CI."
+    ],
+    "analogie": {
+      "univers": "restaurant",
+      "image": "Le contrôle d'hygiène du restaurant a trois volets : la fiche de chaque appareil est-elle remplie (complétude) ? Les fiches sont-elles justes, sans appareil compté deux fois, sans appareil débranché de tout, sans fiche jamais mise à jour (exactitude) ? Les normes de la profession sont-elles respectées (conformité) ?",
+      "fonction": "Ranger chaque défaut dans le bon volet du contrôle, et savoir que chaque défaut donne une tâche à l'équipe responsable.",
+      "limite": "Un contrôle d'hygiène est ponctuel ; les indicateurs de santé sont recalculés en continu par des tâches planifiées. Et le délai d'obsolescence (60 jours) est un réglage par classe, pas une loi."
+    },
+    "pieges_examen": [
+      "Doublon, orphelin et obsolète relèvent de Correctness, pas de Completeness.",
+      "Orphelin = sans relation attendue ; obsolète = pas mis à jour depuis longtemps.",
+      "Completeness a deux sous-indicateurs : Required et Recommended."
+    ],
+    "source": "Fiche de révision CIS-DF : CMDB et CSDM (28/12/2026), rédigée d'après la documentation ServiceNow — pas une capture de cours : à vérifier"
+  },
+  {
+    "id": "csdm-etapes-crawl-fly",
+    "theme": "gouverner-exploiter",
+    "titre": "CSDM : les étapes Crawl, Walk, Run, Fly",
+    "definition": "On adopte le CSDM (Common Service Data Model) par étapes : Crawl (les bases : Foundation, Business Application, Application Service), Walk (Technology Management Services et leurs offres, pour relier les services aux équipes IT), Run (Business Services et leurs offres, le point de vue du client), Fly (Business Capability, Information Object, portefeuille).",
+    "points_cles": [
+      "Crawl : Foundation Data + Business Application + Application Service.",
+      "Walk : Technology Management Service (anciennement Technical Service) et Technology Management Offering.",
+      "Run : Business Service et Business Service Offering.",
+      "Fly : Business Capability, Information Object, gestion de portefeuille.",
+      "Chaque étape s'appuie sur la précédente : on ne commence pas par Fly."
+    ],
+    "analogie": {
+      "univers": "restaurant",
+      "image": "Ouvrir le restaurant par étapes : d'abord la cuisine qui tourne et la liste des plats (Crawl), puis chaque poste de cuisine avec son chef responsable (Walk), puis la carte vue par le client (Run), enfin la stratégie du groupe de restaurants (Fly).",
+      "fonction": "Retenir l'ordre et ce que chaque étape ajoute.",
+      "limite": "Les étapes sont un chemin de maturité conseillé, pas un verrou technique : rien n'empêche de créer une table « Fly » tôt, mais l'examen attend l'ordre conseillé."
+    },
+    "pieges_examen": [
+      "Business Service arrive à Run, pas à Crawl.",
+      "Technology Management Service = Walk.",
+      "Business Application et Application Service = Crawl."
+    ],
+    "source": "Fiche de révision CIS-DF : CMDB et CSDM (28/12/2026), rédigée d'après la documentation ServiceNow — pas une capture de cours : à vérifier"
+  },
+  {
+    "id": "business-service-vs-technology-service",
+    "theme": "gouverner-exploiter",
+    "titre": "Business Service vs Technology Management Service",
+    "definition": "Un Business Service (cmdb_ci_service_business, domaine Sell/Consume) est ce que le client ou l'utilisateur consomme. Un Technology Management Service (cmdb_ci_service_technical, domaine Manage Technical Services) est ce qu'une équipe IT gère et rend aux autres équipes. Chacun se décline en offres (offerings) qui précisent le niveau ou le périmètre.",
+    "points_cles": [
+      "Business Service = vue client ; Technology Management Service = vue équipe IT.",
+      "Les offres (Business Service Offering, Technology Management Offering) détaillent un service : périmètre, niveau, groupes.",
+      "Business Application (domaine Design) = inventaire des applications ; Application Service = l'instance qui tourne en production.",
+      "Relations CSDM : Business Application « Consumes::Consumed by » Application Service ; Application Service « Depends on::Used by » les CI d'infrastructure."
+    ],
+    "analogie": {
+      "univers": "restaurant",
+      "image": "Le Business Service, c'est le plat sur la carte que le client commande. Le Technology Management Service, c'est le poste de cuisine (grill, pâtisserie) géré par un chef, qui sert d'autres postes. Les offres sont les variantes : menu midi, menu soir.",
+      "fonction": "Distinguer ce que le client voit de ce que l'équipe IT gère.",
+      "limite": "Un même service technique peut servir plusieurs services métier, et un client ne voit jamais le poste de cuisine : ne pas chercher une correspondance un pour un."
+    },
+    "pieges_examen": [
+      "Business Service ≠ Business Application (service consommé vs inventaire d'application).",
+      "Le domaine du Technology Management Service est Manage Technical Services.",
+      "Les offres portent les groupes (support, gestion) synchronisables vers les CI."
+    ],
+    "source": "Fiche de révision CIS-DF : CMDB et CSDM (28/12/2026), rédigée d'après la documentation ServiceNow — pas une capture de cours : à vérifier"
+  },
+  {
+    "id": "application-service-methodes",
+    "theme": "gouverner-exploiter",
+    "titre": "Remplir un Application Service : quatre méthodes",
+    "definition": "Un Application Service se remplit de CI de quatre façons : manuelle (on ajoute les CI à la main), Dynamic CI Group (une requête CMDB liste les CI), tag-based (les étiquettes des CI, souvent cloud, définissent le service) et Service Mapping top-down (découverte du trafic à partir d'un point d'entrée : URL, port).",
+    "points_cles": [
+      "Manuelle : peu de CI, peu de changements.",
+      "Dynamic CI Group : CI regroupés par attributs (classe, emplacement, environnement) via un CMDB Group.",
+      "Tag-based : environnements cloud ou conteneurs déjà étiquetés.",
+      "Service Mapping top-down : cartographie précise des dépendances, à partir d'un point d'entrée.",
+      "Connection suggestion : Service Mapping propose des connexions trouvées par le trafic, à accepter.",
+      "On peut convertir un service d'une méthode à l'autre sans le recréer."
+    ],
+    "analogie": {
+      "univers": "restaurant",
+      "image": "Composer l'équipe d'un service du soir : on l'écrit à la main (manuel), on prend « tous les cuisiniers du poste grill » (Dynamic CI Group), on prend tous ceux qui portent le badge « soir » (tag-based), ou on suit une commande du client jusqu'en cuisine pour voir qui y touche vraiment (Service Mapping).",
+      "fonction": "Choisir la méthode selon la façon dont les CI peuvent être trouvés.",
+      "limite": "Service Mapping découvre de vraies connexions ; les trois autres méthodes ne font que lister des CI, sans prouver qu'ils communiquent."
+    },
+    "pieges_examen": [
+      "Top-down part d'un point d'entrée (URL) ; tag-based part des étiquettes.",
+      "Dynamic CI Group s'appuie sur une requête (CMDB Group / Query Builder).",
+      "Seul Service Mapping trouve les dépendances réelles par le trafic."
+    ],
+    "source": "Fiche de révision CIS-DF : CMDB et CSDM (28/12/2026), rédigée d'après la documentation ServiceNow — pas une capture de cours : à vérifier"
+  },
+  {
+    "id": "dynamic-ci-group-synchro-groupes",
+    "theme": "gouverner-exploiter",
+    "titre": "Dynamic CI Groups : synchronisation des groupes",
+    "definition": "Quand une offre de service technique (ou un Application Service) est liée à un Dynamic CI Group, on peut pousser ses groupes vers les CI membres (group alignment). Trois groupes sont synchronisés : Managed by Group, Support Group et Change Group.",
+    "points_cles": [
+      "Groupes synchronisés : Managed by Group, Support Group, Change Group.",
+      "Owned by et Approval Group ne sont pas synchronisés.",
+      "Intérêt : les CI ajoutés au groupe par la requête reçoivent automatiquement les bonnes équipes.",
+      "Un CMDB Group est une requête enregistrée (Query Builder ou condition), réutilisée par le Dynamic CI Group."
+    ],
+    "analogie": {
+      "univers": "restaurant",
+      "image": "Quand un cuisinier rejoint le poste grill, il hérite automatiquement de son chef de poste, de l'équipe de dépannage et de l'équipe qui valide les changements de recette. Le propriétaire du restaurant, lui, ne change pas.",
+      "fonction": "Savoir quels groupes suivent le CI quand il entre dans le groupe dynamique.",
+      "limite": "Le propriétaire (Owned by) est une personne et ne se synchronise pas ; ne pas l'ajouter aux trois groupes."
+    },
+    "pieges_examen": [
+      "Trois groupes : Managed by + Support + Change.",
+      "Piège fréquent : Owned by ou Approval Group proposés comme bonnes réponses.",
+      "Les annales vendues se trompent souvent sur cette question."
+    ],
+    "source": "Fiche de révision CIS-DF : CMDB et CSDM (28/12/2026), rédigée d'après la documentation ServiceNow — pas une capture de cours : à vérifier"
+  },
+  {
+    "id": "data-manager-politiques",
+    "theme": "gouverner-exploiter",
+    "titre": "CMDB Data Manager : les politiques",
+    "definition": "Le CMDB Data Manager applique des politiques (policies) par lots, avec approbation et tâches : Retire (passer le CI à l'état retiré), Archive (déplacer le CI dans une table d'archive), Delete (supprimer le CI), Attestation (le groupe responsable confirme que le CI existe et est juste) et Certification (contrôle d'attributs selon un filtre).",
+    "points_cles": [
+      "Retire : le CI reste en base, état « retiré » ; étape avant archivage ou suppression.",
+      "Archive : données gardées, hors de la CMDB active.",
+      "Delete : irréversible, réservé à des CI déjà retirés.",
+      "Attestation : tâche au groupe responsable ; CI non confirmés signalés.",
+      "Certification : écarts d'attributs transformés en tâches."
+    ],
+    "analogie": {
+      "univers": "restaurant",
+      "image": "Le vieux matériel suit un circuit : on le met de côté avec une étiquette « hors service » (Retire), on le range à la réserve (Archive), puis on le jette (Delete). Régulièrement, on demande à chaque chef de poste « cet appareil est-il toujours là ? » (Attestation) et on vérifie que ses fiches sont exactes (Certification).",
+      "fonction": "Choisir la bonne politique selon ce qu'on veut faire du CI.",
+      "limite": "Au restaurant on peut jeter un appareil sans l'avoir mis de côté ; dans le Data Manager, la suppression vise des CI déjà retirés."
+    },
+    "pieges_examen": [
+      "Retire ≠ Archive ≠ Delete.",
+      "Attestation = existence confirmée par le groupe ; Certification = contrôle d'attributs.",
+      "Delete est irréversible."
+    ],
+    "source": "Fiche de révision CIS-DF : CMDB et CSDM (28/12/2026), rédigée d'après la documentation ServiceNow — pas une capture de cours : à vérifier"
+  },
+  {
+    "id": "cycle-de-vie-life-cycle-stage",
+    "theme": "gouverner-exploiter",
+    "titre": "Cycle de vie normalisé : Life Cycle Stage et Status",
+    "definition": "Le cycle de vie des CI est normalisé par deux champs : life_cycle_stage (l'étape) et life_cycle_stage_status (le statut dans l'étape). Ils remplacent les anciens champs d'état (operational status, install status) ; un mappage relie les anciennes valeurs aux nouvelles.",
+    "points_cles": [
+      "Deux champs : life_cycle_stage + life_cycle_stage_status.",
+      "Ils remplacent les anciens champs d'état.",
+      "Un mappage convertit les anciennes valeurs.",
+      "Les politiques du Data Manager (retrait, archivage, suppression) s'appuient sur ce cycle de vie."
+    ],
+    "analogie": {
+      "univers": "restaurant",
+      "image": "Chaque appareil a une étiquette à deux lignes : la phase de sa vie (en commande, en service, hors service) et sa situation précise dans cette phase (en réparation, en attente de pièce).",
+      "fonction": "Comprendre pourquoi deux champs et non un seul.",
+      "limite": "Les noms exacts des valeurs varient selon les versions : apprendre les deux champs, pas une liste de valeurs par cœur."
+    },
+    "pieges_examen": [
+      "Deux champs : stage ET stage status.",
+      "Ce sont eux, et non plus install status seul, qui portent le cycle de vie."
+    ],
+    "source": "Fiche de révision CIS-DF : CMDB et CSDM (28/12/2026), rédigée d'après la documentation ServiceNow — pas une capture de cours : à vérifier"
+  },
+  {
+    "id": "roles-cmdb",
+    "theme": "gouverner-exploiter",
+    "titre": "Rôles CMDB et classes personnalisées",
+    "definition": "Les rôles CMDB séparent les droits : sn_cmdb_admin (administration : classes, règles, politiques), sn_cmdb_editor (modifier les CI), sn_cmdb_user (lecture). Pour créer une classe personnalisée, le minimum est sn_cmdb_admin + personalize_dictionary.",
+    "points_cles": [
+      "sn_cmdb_admin : administration de la CMDB.",
+      "sn_cmdb_editor : modification des CI.",
+      "sn_cmdb_user : lecture seule.",
+      "Classe personnalisée : sn_cmdb_admin + personalize_dictionary (création dans le CI Class Manager).",
+      "Chaque CI doit avoir Owned by, Managed by Group et Support Group remplis pour que tâches et attestations arrivent au bon endroit."
+    ],
+    "analogie": {
+      "univers": "restaurant",
+      "image": "Le gérant a la clé du bureau et peut créer une nouvelle catégorie d'équipement (admin), le chef de cuisine peut changer les fiches des appareils (editor), le serveur peut seulement les lire (user).",
+      "fonction": "Trouver le rôle le plus limité qui suffit.",
+      "limite": "Au restaurant, une clé ouvre une porte ; dans ServiceNow, créer une classe demande deux rôles à la fois (admin CMDB et dictionnaire)."
+    },
+    "pieges_examen": [
+      "Question « rôle minimum » : le plus limité qui suffit.",
+      "Classe personnalisée : sn_cmdb_admin ET personalize_dictionary."
+    ],
+    "source": "Fiche de révision CIS-DF : CMDB et CSDM (28/12/2026), rédigée d'après la documentation ServiceNow — pas une capture de cours : à vérifier"
+  },
+  {
+    "id": "relations-cmdb-rel-ci",
+    "theme": "gouverner-exploiter",
+    "titre": "Relations entre CI : cmdb_rel_ci",
+    "definition": "Les relations entre CI sont stockées dans la table cmdb_rel_ci. Chaque relation a un type écrit parent::enfant, par exemple « Runs on::Runs » ou « Depends on::Used by ». Le CI Class Manager suggère des types de relation selon les classes (suggested relationships) pour garder des relations cohérentes.",
+    "points_cles": [
+      "Table des relations : cmdb_rel_ci.",
+      "Type de relation = deux libellés, côté parent et côté enfant.",
+      "Relations suggérées : types proposés selon les classes.",
+      "Unified Map affiche les relations d'un CI avec incidents, changements et problèmes en cours.",
+      "Relation (cmdb_rel_ci) ≠ référence (champ qui pointe vers une autre table)."
+    ],
+    "analogie": {
+      "univers": "restaurant",
+      "image": "Le plan de la cuisine indique qui dépend de qui, lu dans les deux sens : « le four fonctionne grâce au gaz », « le gaz alimente le four ».",
+      "fonction": "Lire une relation dans les deux sens et savoir où elle est stockée.",
+      "limite": "Un plan de cuisine se dessine à la main ; dans la CMDB, la plupart des relations sont créées automatiquement par la découverte ou l'IRE."
+    },
+    "pieges_examen": [
+      "Libellé côté parent puis côté enfant, séparés par ::.",
+      "Ne pas confondre relation (cmdb_rel_ci) et référence (champ)."
+    ],
+    "source": "Fiche de révision CIS-DF : CMDB et CSDM (28/12/2026), rédigée d'après la documentation ServiceNow — pas une capture de cours : à vérifier"
   }
 ]

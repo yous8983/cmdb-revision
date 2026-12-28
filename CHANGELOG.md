@@ -1,5 +1,12 @@
 # Changelog
 
+## [v8] – 2026-12-28
+- Nouveau thème « Gouverner et exploiter au quotidien (fiche CIS-DF) », analogie : le restaurant ouvert qui tourne tous les jours.
+- 9 notions, 26 questions : CMDB Health (complétude, exactitude, conformité), étapes Crawl / Walk / Run / Fly du CSDM, Business Service vs Technology Management Service, quatre méthodes pour remplir un Application Service, synchronisation des groupes des Dynamic CI Groups (Managed by, Support, Change), politiques du CMDB Data Manager, cycle de vie normalisé (life_cycle_stage / status), rôles CMDB, relations cmdb_rel_ci.
+- Source : Fiche de révision CIS-DF (28/12/2026), rédigée d'après la documentation ServiceNow, et non des captures de cours : chaque notion porte la mention « à vérifier ». Les questions sont originales ; aucune question du fichier d'annales n'est reprise.
+- Total : 5 thèmes, 43 notions, 135 questions.
+- CACHE_VERSION → 8.
+
 ## [v7] – 2026-11-20
 - Thème « Configurer la CMDB » (leçon 4/8) : processus et règles de réconciliation. 1 notion, 4 questions.
 - Total : 4 thèmes, 34 notions, 109 questions.
