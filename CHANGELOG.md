@@ -1,5 +1,11 @@
 # Changelog
 
+## [v10] – 2026-12-28
+- 16 questions d'annales de plus (Unified Map, archive, CI Class Models, onBefore, Asset-CI Field Mapping, priorités de réconciliation, Attestation, identification, CMDB 360, Information Objects, ACC, Correctness…).
+- Signalés : réponse Q50 non visible (déduite de la règle) ; Q45 (domaine CSDM pour l'industrie) non reprise, énoncé trop vague.
+- Total : 5 thèmes, 45 notions, 208 questions.
+- CACHE_VERSION → 10.
+
 ## [v9] – 2026-12-28
 - Version examen : analogies retirées de l'affichage (fiches, flashcards, quiz) ; la validation ne les exige plus. Les pièges d'examen s'affichent aussi au dos des flashcards.
 - 57 questions d'annales CIS-DF (captures de la vidéo ServiceNow-xFactor), reformulées en français et rattachées aux notions existantes.

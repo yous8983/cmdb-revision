@@ -3302,5 +3302,262 @@
       2
     ],
     "explication": "La certification fait vérifier et corriger les attributs du CI de façon récurrente."
+  },
+  {
+    "id": "q-exam-60",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "outils-insight",
+    "question": "Dans le panneau de filtres de l'Unified Map, quels filtres sont proposés ? (plusieurs réponses)",
+    "choix": [
+      "Managed by group",
+      "Discovery source",
+      "Business criticality",
+      "CI type"
+    ],
+    "bonnes_reponses": [
+      1,
+      3
+    ],
+    "explication": "Filtres de la carte : Layer, CI type, CI relationship type, Discovery source."
+  },
+  {
+    "id": "q-exam-58",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "cmdb-data-manager",
+    "question": "Qu'est-ce qui garde le volume de données de la CMDB maîtrisable ?",
+    "choix": [
+      "Scheduled Jobs",
+      "Business Rules",
+      "Archive Policies"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Les politiques d'archive du Data Manager sortent les CI obsolètes vers des tables d'archive."
+  },
+  {
+    "id": "q-exam-59",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-workspace",
+    "question": "D'où ouvre-t-on l'Unified Map ?",
+    "choix": [
+      "CMDB Data Manager",
+      "CMDB Workspace",
+      "CI Class Manager"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "L'Unified Map est un outil de visualisation du CMDB Workspace."
+  },
+  {
+    "id": "q-exam-52",
+    "theme": "configurer-cmdb",
+    "notion": "creation-classes",
+    "question": "Créer une classe CI pour des capteurs IoT : quelles bonnes pratiques ? (plusieurs réponses)",
+    "choix": [
+      "Supprimer une classe inutilisée et la remplacer",
+      "Créer la classe sous un parent approprié",
+      "Installer ou mettre à jour l'application CMDB CI Class Models et vérifier que la classe n'existe pas déjà",
+      "Modifier une classe existante"
+    ],
+    "bonnes_reponses": [
+      1,
+      2
+    ],
+    "explication": "On vérifie d'abord les classes fournies par ServiceNow (CI Class Models), puis on étend la hiérarchie au bon endroit."
+  },
+  {
+    "id": "q-exam-55",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "import-sets-transform-maps",
+    "question": "Quel script de transform map fait passer un Import Set par l'IRE ?",
+    "choix": [
+      "onStart",
+      "onAfter",
+      "onComplete",
+      "onBefore"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "onBefore s'exécute avant l'insertion ou la mise à jour : on y appelle CMDBTransformUtil."
+  },
+  {
+    "id": "q-exam-54",
+    "theme": "cmdb-csdm",
+    "notion": "asset-vs-ci",
+    "question": "Assigned to est rempli sur le CI ordinateur ; l'équipe Asset le veut aussi sur l'actif lié, automatiquement. Que faire ?",
+    "choix": [
+      "Masquer le champ sur l'actif et le dot-walker vers le CI",
+      "Écrire une business rule sur la table ordinateur",
+      "Créer une règle dans Asset-CI Field Mapping"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Asset-CI Field Mapping synchronise un champ entre l'actif et son CI, sans script."
+  },
+  {
+    "id": "q-exam-53",
+    "theme": "configurer-cmdb",
+    "notion": "regles-reconciliation",
+    "question": "Plusieurs sources peuvent mettre à jour la même classe et les mêmes attributs. Comment désigner la source qui fait foi ?",
+    "choix": [
+      "Un ordre par source dans les règles d'identification",
+      "Des Data Refresh Rules",
+      "Une priorité par source dans les règles de réconciliation",
+      "Lancer les sources à la main dans le bon ordre"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "La réconciliation fixe qui peut écrire quoi ; les Data Refresh Rules ne servent qu'en cas d'inactivité."
+  },
+  {
+    "id": "q-exam-51",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Quel type de politique automatise les tâches pour confirmer l'existence (physique) des CI ?",
+    "choix": [
+      "Delete",
+      "Certification",
+      "Attestation",
+      "Retire"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Attestation confirme que le CI existe ; Certification vérifie la valeur de ses attributs."
+  },
+  {
+    "id": "q-exam-50",
+    "theme": "configurer-cmdb",
+    "notion": "ire-processus-identification",
+    "question": "Règle d'identification : Serial Number (100), Hardware serial_number (200), Hardware name (300), Network Adapter mac_address+name (400). CI1 a le même nom qu'un CI existant ; CI2 a seulement la même adresse IP qu'un CI existant. Résultat ?",
+    "choix": [
+      "Les deux sont insérés comme nouveaux CI",
+      "CI1 met à jour le CI existant, CI2 est inséré comme nouveau",
+      "CI1 est inséré, CI2 met à jour le CI existant",
+      "Les deux mettent à jour les CI existants"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Le nom fait partie des critères (Hardware, 300) ; l'IP n'apparaît dans aucune entrée. Réponse non visible sur la capture, déduite de la règle."
+  },
+  {
+    "id": "q-exam-48",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-workspace",
+    "question": "Où voir et créer une requête enregistrée CMDB 360 / Multisource dans le CMDB Workspace ?",
+    "choix": [
+      "Fenêtre Saved queries de l'onglet CMDB 360",
+      "CMDB Query Builder",
+      "Fenêtre Coverage de l'onglet CMDB 360",
+      "Fenêtre Saved queries de l'onglet Insights"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Les requêtes multisource enregistrées sont dans l'onglet CMDB 360, fenêtre Saved queries."
+  },
+  {
+    "id": "q-exam-47",
+    "theme": "cmdb-csdm",
+    "notion": "business-app-vs-app-service-vs-application",
+    "question": "Quel besoin exige des Information Objects ?",
+    "choix": [
+      "Transformer les événements en incidents",
+      "Suivre la conformité du cycle de vie des actifs",
+      "Évaluer le risque opérationnel (SecOps) dans le contexte des Business Applications",
+      "Mesurer l'impact sur les portails clients",
+      "Gestion proactive des cas client"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Les Information Objects décrivent les données (PII, PCI…) d'une Business Application et servent à évaluer le risque."
+  },
+  {
+    "id": "q-exam-46",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "etapes-cmdb-fiable",
+    "question": "Quelles sont les valeurs apportées par la CMDB ? (plusieurs réponses)",
+    "choix": [
+      "Renforcer la résilience opérationnelle",
+      "Fluidifier la gestion des incidents et des changements",
+      "Automatiser la maintenance des relations entre CI",
+      "Collecter et gérer les données financières"
+    ],
+    "bonnes_reponses": [
+      0,
+      1
+    ],
+    "explication": "La maintenance des relations relève de Discovery / Service Mapping, pas de la valeur de la CMDB elle-même."
+  },
+  {
+    "id": "q-exam-44",
+    "theme": "cmdb-csdm",
+    "notion": "attributs-critiques",
+    "question": "Le Change group est renseigné sur les CI gérés. Quel champ se remplit automatiquement quand on choisit le CI sur un changement ?",
+    "choix": [
+      "Managed by group",
+      "Approval group",
+      "Assignment group",
+      "Change group"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Le Change group du CI alimente le groupe d'affectation (Assignment group) de la tâche."
+  },
+  {
+    "id": "q-exam-42",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Vulnerability Response / Security Incident Response : quel playbook du CSDM Data Foundations Dashboard donne le contexte métier pour prioriser ?",
+    "choix": [
+      "Locations without a Parent Location",
+      "Named Product Models without Product Owners",
+      "Application Services with Business Application Relationships",
+      "Percentage of Custom Status Values for CI Life Cycle Stages"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Relier Application Services et Business Applications montre les applications, services et utilisateurs touchés."
+  },
+  {
+    "id": "q-exam-41",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "trois-piliers",
+    "question": "Cas d'usage typiques de l'Agent Client Collector (ACC) ? (plusieurs réponses)",
+    "choix": [
+      "Serveurs du datacenter",
+      "Appareils en environnement sécurisé",
+      "Équipements réseau en DMZ",
+      "Appareils connectés par intermittence"
+    ],
+    "bonnes_reponses": [
+      1,
+      3
+    ],
+    "explication": "L'agent remonte les données là où les sondes Discovery n'arrivent pas. Serveurs : Discovery sans agent ; réseau : SNMP."
+  },
+  {
+    "id": "q-exam-40",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "Quelle carte de score du CMDB Health Dashboard montre les CI périmés (stale) ?",
+    "choix": [
+      "Correctness",
+      "Completeness",
+      "Compliance"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Correctness regroupe doublons, orphelins et CI périmés."
   }
 ]

@@ -1,6 +1,6 @@
 /* Service worker — fonctionnement hors ligne.
    ⚠ Incrémenter CACHE_VERSION à chaque modification de code ou de contenu. */
-const CACHE_VERSION = 9;
+const CACHE_VERSION = 10;
 const CACHE_NAME = 'cmdb-revision-v' + CACHE_VERSION;
 
 const ASSETS = [
