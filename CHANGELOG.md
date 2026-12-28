@@ -1,5 +1,9 @@
 # Changelog
 
+## [v12] – 2026-12-28
+- Questions d'annales (q-exam-*, 103) en anglais comme à l'examen : énoncés et choix reformulés en anglais, ordre des réponses inchangé. Explications, fiches et interface restent en français.
+- CACHE_VERSION → 12.
+
 ## [v11] – 2026-12-28
 - 30 questions d'annales de plus (Q1 à Q39) : Data Foundations, life_cycle_stage_status, règle Apache avec Version, IH-ETL, Compliance, Runs on::Runs, rôles, Principal Classes, onglet Added, synchronisation actif/CI, skipped change SGC, règles dynamiques (8192), Health Inclusion Rules, Attestation vs Certification, cardinalités, réconciliation sans CMDB 360.
 - Signalés : Q2 (surlignage contradictoire, retenu « un à plusieurs »), Q6 et Q34 à confirmer. Doublons non repris (Q7, Q24, Q28, Q30). Infographies vidéo non reprises comme source (« staleness 30 jours » non vérifié).
