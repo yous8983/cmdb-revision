@@ -3559,5 +3559,480 @@
       0
     ],
     "explication": "Correctness regroupe doublons, orphelins et CI périmés."
+  },
+  {
+    "id": "q-exam-39",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Quels arguments justifient l'usage du CMDB Data Foundations Dashboard ? (plusieurs réponses)",
+    "choix": [
+      "Détecter et supprimer les doublons",
+      "Suivre la santé de la CMDB dans le temps",
+      "Donner des pistes d'action pour la qualité et la complétude",
+      "Automatiser l'approbation des changements"
+    ],
+    "bonnes_reponses": [
+      1,
+      2
+    ],
+    "explication": "Doublons : CMDB Health (Correctness) et outils de dédoublonnage. Approbations : workflows de Change."
+  },
+  {
+    "id": "q-exam-38",
+    "theme": "gouverner-exploiter",
+    "notion": "cycle-de-vie-life-cycle-stage",
+    "question": "Passage des anciens statuts au Life Cycle Status CSDM : quelle table définit les statuts autorisés et peut être modifiée ?",
+    "choix": [
+      "life_cycle_mapping",
+      "life_cycle_stage_status",
+      "life_cycle_stage",
+      "life_cycle_control"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "life_cycle_stage_status liste les statuts possibles dans chaque étape (Proposed, In development, Operational…). Réponse de l'annale."
+  },
+  {
+    "id": "q-exam-37",
+    "theme": "configurer-cmdb",
+    "notion": "regles-identification-benefices",
+    "question": "Règle d'identification Apache = Class + Configuration file + Version. Apache passe à une autre version. Que se passe-t-il ?",
+    "choix": [
+      "Le CI est reclassé en Web Server",
+      "Une erreur de doublon",
+      "Un nouveau CI Apache est créé",
+      "Le CI existant est mis à jour"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "La version fait partie des critères : plus de correspondance, donc nouveau CI. Ne jamais mettre un attribut changeant dans une règle d'identification."
+  },
+  {
+    "id": "q-exam-36",
+    "theme": "gouverner-exploiter",
+    "notion": "business-service-vs-technology-service",
+    "question": "Que gagne la gestion des changements avec le CSDM ? (plusieurs réponses)",
+    "choix": [
+      "Voir l'impact du changement sur les services",
+      "Identifier les périodes de gel (blackout)",
+      "Router le changement dynamiquement",
+      "Trouver la cause racine"
+    ],
+    "bonnes_reponses": [
+      0,
+      2
+    ],
+    "explication": "Contexte de service (analyse d'impact) et routage automatique via les Technical Service Offerings et leurs groupes."
+  },
+  {
+    "id": "q-exam-35",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "integrationhub-etl",
+    "question": "Importer des données externes via l'IRE en limitant doublons et enregistrements non autorisés : méthode recommandée ?",
+    "choix": [
+      "IntegrationHub ETL",
+      "Table API (REST ou SOAP)",
+      "Import Sets et Transform Maps"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "IH-ETL passe toujours par l'IRE. Table API et transform maps classiques le contournent par défaut."
+  },
+  {
+    "id": "q-exam-34",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Playbook « Services Have Owners Identified » : quelles étapes de remédiation contient-il ? (plusieurs réponses)",
+    "choix": [
+      "Fix Data",
+      "Govern Data",
+      "Report Data",
+      "Analyze Data"
+    ],
+    "bonnes_reponses": [
+      0,
+      1,
+      3
+    ],
+    "explication": "Les playbooks suivent Analyze, Fix puis Govern. Réponse de l'annale, à confirmer."
+  },
+  {
+    "id": "q-exam-33",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "cmdb-data-manager",
+    "question": "À quoi sert le CMDB Data Manager ?",
+    "choix": [
+      "Appliquer automatiquement les règles de relations entre CI",
+      "Chiffrer les enregistrements archivés",
+      "Archiver et supprimer automatiquement selon des politiques de rétention"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Politiques de cycle de vie : archive, suppression, certification, attestation."
+  },
+  {
+    "id": "q-exam-32",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "Pour un score Compliance pertinent sur les serveurs non patchés, que configurer ?",
+    "choix": [
+      "Technical Service Offerings, Dynamic CI Groups, CMDB Groups",
+      "Certification Filter, Certification Template, Audit",
+      "Stale, Orphan, Duplicate",
+      "Politiques de certification, Data Filters, Scheduled Jobs"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Compliance repose sur des audits (filtre + modèle de certification). Stale/Orphan/Duplicate relèvent de Correctness."
+  },
+  {
+    "id": "q-exam-29",
+    "theme": "gouverner-exploiter",
+    "notion": "relations-cmdb-rel-ci",
+    "question": "Quelle relation relie une application à son serveur ?",
+    "choix": [
+      "Application > Runs on::Runs > Server",
+      "Application > Runs::Runs on > Server",
+      "Application > Used by::Uses > Server",
+      "Application > Uses::Used by > Server"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Lecture parent → enfant : l'application Runs on le serveur, le serveur Runs l'application."
+  },
+  {
+    "id": "q-exam-27",
+    "theme": "gouverner-exploiter",
+    "notion": "roles-cmdb",
+    "question": "Quels rôles minimum pour ajouter une classe CI personnalisée ?",
+    "choix": [
+      "data_classification_admin et personalize_dictionary",
+      "cmdb_inst_admin et personalize_form",
+      "itil_admin et personalize_form",
+      "sn_cmdb_admin et personalize_dictionary"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "sn_cmdb_admin gère les classes ; personalize_dictionary permet de créer tables et champs."
+  },
+  {
+    "id": "q-exam-26",
+    "theme": "configurer-cmdb",
+    "notion": "ci-class-manager",
+    "question": "Où désigne-t-on les Principal Classes (seuls CI proposés dans les champs CI d'un incident) ?",
+    "choix": [
+      "CMDB Data Manager",
+      "CI Class Manager",
+      "System Properties",
+      "CMDB Workspace"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "On coche Principal Class sur la classe dans le CI Class Manager."
+  },
+  {
+    "id": "q-exam-25",
+    "theme": "configurer-cmdb",
+    "notion": "creation-classes",
+    "question": "Ingérer des CI personnalisés selon les bonnes pratiques, sans dette technique : quelles solutions ? (plusieurs réponses)",
+    "choix": [
+      "Détourner une classe de base et renommer ses attributs",
+      "Étendre une table d'actif",
+      "Étendre une classe CI existante",
+      "Installer ou mettre à jour CMDB CI Class Models pour trouver une classe adaptée"
+    ],
+    "bonnes_reponses": [
+      2,
+      3
+    ],
+    "explication": "On réutilise une classe standard ou on étend la hiérarchie CI ; jamais détourner une classe ni partir d'une table d'actif."
+  },
+  {
+    "id": "q-exam-23",
+    "theme": "gouverner-exploiter",
+    "notion": "application-service-methodes",
+    "question": "Déménagement de datacenter : à quoi sert le mapping des Application Services dans la gestion des changements ?",
+    "choix": [
+      "Comprendre l'impact métier des CI",
+      "Connaître l'emplacement physique des CI",
+      "Savoir quels appareils s'éteindront en premier"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Le mapping relie l'infrastructure aux services : on voit quels services métier sont touchés."
+  },
+  {
+    "id": "q-exam-22",
+    "theme": "cmdb-csdm",
+    "notion": "attributs-critiques",
+    "question": "Des attributs non découvrables (ex. fin de garantie) doivent rester à jour sur tous les CI. Quelle méthode ?",
+    "choix": [
+      "Le moteur de réconciliation",
+      "Un import planifié depuis une source externe",
+      "Une classe dédiée aux attributs non découvrables"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Ces données viennent de systèmes de référence (achats, actifs, ERP) importés régulièrement (Import Sets, IH-ETL, SGC)."
+  },
+  {
+    "id": "q-exam-21",
+    "theme": "cmdb-csdm",
+    "notion": "asset-vs-ci",
+    "question": "Comment garder automatiquement synchronisés un actif et son CI ? (plusieurs réponses)",
+    "choix": [
+      "Vérifier que la business rule qui met à jour l'actif quand le CI change est active",
+      "Lancer des scheduled jobs hors heures ouvrées",
+      "Vérifier que la business rule qui met à jour le CI quand l'actif change est active",
+      "Imposer une correspondance physique un pour un"
+    ],
+    "bonnes_reponses": [
+      0,
+      2
+    ],
+    "explication": "Deux business rules standard, une dans chaque sens. Pour choisir quels champs sont copiés : Asset-CI Field Mapping."
+  },
+  {
+    "id": "q-exam-20",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "dedoublonnage-ci",
+    "question": "Méthode privilégiée pour nettoyer les CI en double ?",
+    "choix": [
+      "Le De-duplication Dashboard du CMDB Workspace",
+      "My Tasks dans le navigateur",
+      "Le module De-duplication Task"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Le tableau de bord de dédoublonnage du CMDB Workspace regroupe détection, regroupement et remédiation."
+  },
+  {
+    "id": "q-exam-17",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "service-graph-connectors",
+    "question": "Un script transform d'un Service Graph Connector a été personnalisé, puis le connecteur est mis à jour. Que devient le script ?",
+    "choix": [
+      "La mise à jour s'arrête en erreur",
+      "Un « skipped change » est créé et le script personnalisé reste inchangé",
+      "La mise à jour refuse de démarrer"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "ServiceNow n'écrase pas une personnalisation : la mise à jour est ignorée et tracée (skipped)."
+  },
+  {
+    "id": "q-exam-16",
+    "theme": "configurer-cmdb",
+    "notion": "regles-reconciliation",
+    "question": "Règles dynamiques sur RAM : Server = plus grande valeur, Windows Server = valeur la plus reportée. Sources : Tivoli 4096, ServiceNow 4096, LANDesk 2048, Altiris 8192. Valeur du CI de classe Server ?",
+    "choix": [
+      "2048",
+      "4096",
+      "8192"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Pour un CI de classe Server, la règle Server s'applique : plus grande valeur, 8192. (Pour un Windows Server : 4096.)"
+  },
+  {
+    "id": "q-exam-15",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Retirer les serveurs Linux non mis à jour depuis six mois : action recommandée dans le Data Manager ?",
+    "choix": [
+      "Une business rule",
+      "Un scheduled job",
+      "Une politique d'archive"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "La politique d'archive est gouvernée, traçable et réversible pendant la rétention."
+  },
+  {
+    "id": "q-exam-14",
+    "theme": "gouverner-exploiter",
+    "notion": "business-service-vs-technology-service",
+    "question": "Incident critique sur le système de gestion des patients : quelle donnée CSDM indique les utilisateurs touchés ?",
+    "choix": [
+      "Service Offerings par département ou site",
+      "Liste Affected CIs (task_ci)",
+      "Attribut environment de l'Application Service",
+      "Historique d'incidents de CI similaires"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Les Service Offerings sont souscrites par département ou site. Affected CIs ne montre que des composants."
+  },
+  {
+    "id": "q-exam-13",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "Correctness, classe Server (60 000 CI) : Duplicate évalue 60 000 CI, Orphan seulement 50 000. Pourquoi ?",
+    "choix": [
+      "L'indicateur Orphan a un CMDB Group",
+      "L'indicateur Duplicate a une Health Inclusion Rule",
+      "L'indicateur Orphan a une Health Inclusion Rule",
+      "L'indicateur Duplicate a un CMDB Group"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Une Health Inclusion Rule restreint les CI évalués par un indicateur (ex. installés et en production)."
+  },
+  {
+    "id": "q-exam-12",
+    "theme": "configurer-cmdb",
+    "notion": "ci-class-manager",
+    "question": "Dans le CI Class Manager, quel onglet de Attributes montre les attributs créés pour la classe elle-même ?",
+    "choix": [
+      "All",
+      "Child",
+      "Added",
+      "Derived"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Added : attributs propres à la classe. Derived : hérités des parents."
+  },
+  {
+    "id": "q-exam-8",
+    "theme": "cmdb-csdm",
+    "notion": "attributs-critiques",
+    "question": "Le groupe de support est renseigné sur les CI. Quel champ de l'incident se remplit quand on choisit le CI ?",
+    "choix": [
+      "Assignment Group",
+      "Support Group",
+      "Approval Group",
+      "Managed by Group",
+      "Change Group"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Le Support group du CI alimente l'Assignment group de l'incident (le Change group fait de même pour un changement)."
+  },
+  {
+    "id": "q-exam-10",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Pour améliorer la qualité des données vis-à-vis du CSDM, que faire ?",
+    "choix": [
+      "Utiliser le CSDM Data Foundations Dashboard",
+      "Utiliser le CMDB Health Dashboard par défaut",
+      "Lancer le ServiceNow Health Scan"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Le tableau de bord CSDM mesure l'alignement sur le modèle (Foundation, Crawl, Walk, Run, Fly)."
+  },
+  {
+    "id": "q-exam-6",
+    "theme": "gouverner-exploiter",
+    "notion": "csdm-etapes-crawl-fly",
+    "question": "CMDB alignée sur l'étape Walk du CSDM : quel bénéfice ?",
+    "choix": [
+      "Stratifier le support technique par OLA",
+      "Accélérer APM pour rationaliser les applications",
+      "Analyser l'impact des incidents, problèmes et changements sur les services métier"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Walk relie les services : l'analyse d'impact devient possible. Réponse de l'annale."
+  },
+  {
+    "id": "q-exam-5",
+    "theme": "gouverner-exploiter",
+    "notion": "business-service-vs-technology-service",
+    "question": "Une équipe serveurs demande un article de catalogue pour les mises à niveau d'infrastructure. Quel rôle porte la demande ?",
+    "choix": [
+      "Enterprise Architect",
+      "Application Service Owner",
+      "Technology Service Owner"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Le Technology Service Owner définit les services techniques, leurs offerings et les articles de catalogue d'infrastructure."
+  },
+  {
+    "id": "q-exam-4",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Différence entre Attestation et Certification ?",
+    "choix": [
+      "Seule l'attestation se planifie",
+      "L'attestation corrige des attributs, la certification confirme l'existence",
+      "L'attestation confirme que le CI existe, la certification valide ses attributs",
+      "Seule l'attestation s'assigne à un groupe"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Attestation = le CI existe toujours. Certification = ses valeurs (CPU, OS…) sont justes."
+  },
+  {
+    "id": "q-exam-3",
+    "theme": "gouverner-exploiter",
+    "notion": "relations-cmdb-rel-ci",
+    "question": "Chaque serveur d'application héberge plusieurs applications, et chaque application tourne sur plusieurs serveurs. Relation entre cmdb_ci_app_server et cmdb_ci_appl ?",
+    "choix": [
+      "Un à un",
+      "Un à plusieurs",
+      "Plusieurs à un",
+      "Plusieurs à plusieurs"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "Des deux côtés « plusieurs » : plusieurs à plusieurs."
+  },
+  {
+    "id": "q-exam-2",
+    "theme": "gouverner-exploiter",
+    "notion": "relations-cmdb-rel-ci",
+    "question": "Plusieurs serveurs d'application, chacun hébergeant une ou plusieurs applications. Relation serveur → application ?",
+    "choix": [
+      "Plusieurs à un",
+      "Plusieurs à plusieurs",
+      "Un à plusieurs",
+      "Un à un"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Un serveur → plusieurs applications : un à plusieurs. L'annale surligne « un à un » mais annonce C ; C est cohérent."
+  },
+  {
+    "id": "q-exam-1",
+    "theme": "configurer-cmdb",
+    "notion": "regles-reconciliation",
+    "question": "Pas de licence ITOM Discovery, donc pas de CMDB 360 / Multisource. Peut-on quand même utiliser des règles de réconciliation sur les sources ?",
+    "choix": [
+      "Oui, CMDB 360 est inclus et utilisable tout de suite",
+      "Non, il faut acheter ITOM Discovery",
+      "Oui, les règles de réconciliation de l'IRE utilisent les sources sans CMDB 360"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Les règles de réconciliation (priorités par source) font partie de l'IRE. CMDB 360 n'ajoute que les règles dynamiques et la vue multisource."
   }
 ]

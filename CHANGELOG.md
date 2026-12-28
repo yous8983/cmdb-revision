@@ -1,5 +1,11 @@
 # Changelog
 
+## [v11] – 2026-12-28
+- 30 questions d'annales de plus (Q1 à Q39) : Data Foundations, life_cycle_stage_status, règle Apache avec Version, IH-ETL, Compliance, Runs on::Runs, rôles, Principal Classes, onglet Added, synchronisation actif/CI, skipped change SGC, règles dynamiques (8192), Health Inclusion Rules, Attestation vs Certification, cardinalités, réconciliation sans CMDB 360.
+- Signalés : Q2 (surlignage contradictoire, retenu « un à plusieurs »), Q6 et Q34 à confirmer. Doublons non repris (Q7, Q24, Q28, Q30). Infographies vidéo non reprises comme source (« staleness 30 jours » non vérifié).
+- Total : 5 thèmes, 45 notions, 238 questions.
+- CACHE_VERSION → 11.
+
 ## [v10] – 2026-12-28
 - 16 questions d'annales de plus (Unified Map, archive, CI Class Models, onBefore, Asset-CI Field Mapping, priorités de réconciliation, Attestation, identification, CMDB 360, Information Objects, ACC, Correctness…).
 - Signalés : réponse Q50 non visible (déduite de la règle) ; Q45 (domaine CSDM pour l'industrie) non reprise, énoncé trop vague.
