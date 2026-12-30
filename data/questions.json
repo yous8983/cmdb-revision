@@ -2484,22 +2484,6 @@
     "explication": "Les règles d'identification (et de réconciliation) se définissent par classe dans le CI Class Manager."
   },
   {
-    "id": "q-exam-199",
-    "theme": "gouverner-exploiter",
-    "notion": "cmdb-health-trois-indicateurs",
-    "question": "What are Health Inclusion Rules used for?",
-    "choix": [
-      "Limit which CIs CMDB Health evaluates",
-      "Restrict which CIs the IRE identification processes",
-      "Choose the authoritative source for an attribute",
-      "Archive retired CIs"
-    ],
-    "bonnes_reponses": [
-      0
-    ],
-    "explication": "Les Health Inclusion Rules déterminent quels CI entrent dans le calcul CMDB Health. Attention : l'annale marque « limiter les CI pour l'identification », c'est faux."
-  },
-  {
     "id": "q-exam-196",
     "theme": "gouverner-exploiter",
     "notion": "dynamic-ci-group-synchro-groupes",
@@ -2547,21 +2531,6 @@
       2
     ],
     "explication": "Un playbook explique pourquoi l'indicateur compte (impacts) et comment y remédier. Il n'automatise rien."
-  },
-  {
-    "id": "q-exam-191",
-    "theme": "gouverner-exploiter",
-    "notion": "cmdb-workspace",
-    "question": "In CMDB Workspace, where does the team find the de-duplication tasks created by the IRE?",
-    "choix": [
-      "Important actions tile, Home tab",
-      "Total status tile, My Work tab",
-      "CMDB feature adoption tile, Insights tab"
-    ],
-    "bonnes_reponses": [
-      1
-    ],
-    "explication": "Les tâches à traiter, dont le dédoublonnage, apparaissent dans My Work (tuile Total status). Attention : dans le fichier CIS-DF (question 101), la réponse surlignée est Home → Important actions."
   },
   {
     "id": "q-exam-188",
@@ -3064,23 +3033,6 @@
     "explication": "Le score se calcule aussi par CMDB Group ; un groupe filtré par région donne un score régional."
   },
   {
-    "id": "q-exam-92",
-    "theme": "cmdb-csdm",
-    "notion": "csdm-5-domaines",
-    "question": "Who is involved in adding Design and Planning domain components? (Choose two.)",
-    "choix": [
-      "Business Relationship Manager",
-      "Enterprise Architect",
-      "Application Owner",
-      "Application Service Owner"
-    ],
-    "bonnes_reponses": [
-      0,
-      1
-    ],
-    "explication": "Design (capacités métier, Business Applications) relève de l'architecture d'entreprise et du BRM. Réponse de l'annale, à confirmer."
-  },
-  {
     "id": "q-exam-90",
     "theme": "cmdb-construire-exploiter",
     "notion": "service-graph-connectors",
@@ -3157,22 +3109,6 @@
       2
     ],
     "explication": "Managed by group désigne le groupe qui gère la classe dans le CI Class Manager."
-  },
-  {
-    "id": "q-exam-77",
-    "theme": "configurer-cmdb",
-    "notion": "regles-reconciliation",
-    "question": "Disk Space (GB): dynamic rule Lowest Value on cmdb_ci_server, Most Reported on cmdb_ci_win_server. Sources: Tivoli 75, ServiceNow 75, ANDesk 50, Altiris 80. Which value is written on the Windows server?",
-    "choix": [
-      "50",
-      "75",
-      "80",
-      "None"
-    ],
-    "bonnes_reponses": [
-      1
-    ],
-    "explication": "La règle de la classe la plus spécifique s'applique : Most Reported → 75 (deux sources). Réponse non visible sur la capture, déduite de la règle."
   },
   {
     "id": "q-exam-75",
@@ -3431,22 +3367,6 @@
     "explication": "Attestation confirme que le CI existe ; Certification vérifie la valeur de ses attributs."
   },
   {
-    "id": "q-exam-50",
-    "theme": "configurer-cmdb",
-    "notion": "ire-processus-identification",
-    "question": "Identification rule: Serial Number (100), Hardware serial_number (200), Hardware name (300), Network Adapter mac_address+name (400). CI1 has the same name as an existing CI; CI2 only shares an IP address with an existing CI. Outcome?",
-    "choix": [
-      "Both are inserted as new CIs",
-      "CI1 updates the existing CI, CI2 is inserted as new",
-      "CI1 is inserted, CI2 updates the existing CI",
-      "Both update existing CIs"
-    ],
-    "bonnes_reponses": [
-      1
-    ],
-    "explication": "Le nom fait partie des critères (Hardware, 300) ; l'IP n'apparaît dans aucune entrée. Réponse non visible sur la capture, déduite de la règle."
-  },
-  {
     "id": "q-exam-48",
     "theme": "gouverner-exploiter",
     "notion": "cmdb-workspace",
@@ -3578,22 +3498,6 @@
     "explication": "Doublons : CMDB Health (Correctness) et outils de dédoublonnage. Approbations : workflows de Change."
   },
   {
-    "id": "q-exam-38",
-    "theme": "gouverner-exploiter",
-    "notion": "cycle-de-vie-life-cycle-stage",
-    "question": "Moving from legacy statuses to the CSDM Life Cycle Status: which table defines the allowed statuses and can be modified?",
-    "choix": [
-      "life_cycle_mapping",
-      "life_cycle_stage_status",
-      "life_cycle_stage",
-      "life_cycle_control"
-    ],
-    "bonnes_reponses": [
-      1
-    ],
-    "explication": "life_cycle_stage_status liste les statuts possibles dans chaque étape (Proposed, In development, Operational…). Réponse de l'annale. Attention : le fichier CIS-DF (question 214) répond life_cycle_mapping. À confirmer."
-  },
-  {
     "id": "q-exam-37",
     "theme": "configurer-cmdb",
     "notion": "regles-identification-benefices",
@@ -3640,24 +3544,6 @@
       0
     ],
     "explication": "IH-ETL passe toujours par l'IRE. Table API et transform maps classiques le contournent par défaut."
-  },
-  {
-    "id": "q-exam-34",
-    "theme": "gouverner-exploiter",
-    "notion": "data-foundations-dashboard",
-    "question": "\"Services Have Owners Identified\" playbook: which remediation steps does it contain? (Choose three.)",
-    "choix": [
-      "Fix Data",
-      "Govern Data",
-      "Report Data",
-      "Analyze Data"
-    ],
-    "bonnes_reponses": [
-      0,
-      1,
-      3
-    ],
-    "explication": "Les playbooks suivent Analyze, Fix puis Govern. Réponse de l'annale, à confirmer."
   },
   {
     "id": "q-exam-33",
@@ -5457,24 +5343,6 @@
     "explication": "Le numéro de série est un indicateur du CMDB Data Foundations Dashboard. Le champ « Answer » coche A (option mal libellée « CSDB ») : corrigé. (Fichier CIS-DF, question 94.)"
   },
   {
-    "id": "q-cis-95",
-    "theme": "gouverner-exploiter",
-    "notion": "cmdb-health-trois-indicateurs",
-    "question": "Which data quality areas appear in the CMDB Health Dashboard? (Choose two.)",
-    "choix": [
-      "Missing CIs",
-      "Stale CIs",
-      "Duplicate CIs",
-      "Downgraded CIs",
-      "Upgraded CIs"
-    ],
-    "bonnes_reponses": [
-      1,
-      2
-    ],
-    "explication": "Périmés et doublons (Correctness). Le surlignage du fichier coche « Missing CIs » et « Duplicate CIs », mais votre note corrige « State » en « Stale » et CMDB Health ne mesure pas de « CI manquants » : retenu Stale + Duplicate. À confirmer. (Fichier CIS-DF, question 95.)"
-  },
-  {
     "id": "q-cis-96",
     "theme": "gouverner-exploiter",
     "notion": "cmdb-health-trois-indicateurs",
@@ -5658,23 +5526,6 @@
       1
     ],
     "explication": "Guides d'analyse et de correction, sans automatisme. (Fichier CIS-DF, question 109.)"
-  },
-  {
-    "id": "q-cis-110",
-    "theme": "gouverner-exploiter",
-    "notion": "data-foundations-dashboard",
-    "question": "Which content does a playbook provide? (Choose two.)",
-    "choix": [
-      "Root cause",
-      "Automated remediations",
-      "Problem analysis",
-      "Problem overview"
-    ],
-    "bonnes_reponses": [
-      2,
-      3
-    ],
-    "explication": "Réponse retenue, à confirmer : d'autres supports citent aussi la cause racine. Jamais de correction automatique. (Fichier CIS-DF, question 110.)"
   },
   {
     "id": "q-cis-111",
@@ -6244,21 +6095,6 @@
       0
     ],
     "explication": "Utiliser les objets CSDM (Information Objects, Business Applications). (Fichier CIS-DF, question 147.)"
-  },
-  {
-    "id": "q-cis-148",
-    "theme": "gouverner-exploiter",
-    "notion": "cycle-de-vie-life-cycle-stage",
-    "question": "Life cycle sync is on. ITAM sets servers to Retired. Resulting CI Life Cycle Stage?",
-    "choix": [
-      "End of operation",
-      "Disposed",
-      "End of life"
-    ],
-    "bonnes_reponses": [
-      2
-    ],
-    "explication": "Étape « End of Life », statut « Retired ». Le champ « Answer » indique « End of operation », à confirmer. (Fichier CIS-DF, question 148.)"
   },
   {
     "id": "q-cis-149",
@@ -7257,22 +7093,6 @@
     "explication": "Réponse retenue ; une autre annale cite aussi Govern. (Fichier CIS-DF, question 213.)"
   },
   {
-    "id": "q-cis-214",
-    "theme": "gouverner-exploiter",
-    "notion": "cycle-de-vie-life-cycle-stage",
-    "question": "Moving from legacy statuses to CSDM life cycle: which table can be modified?",
-    "choix": [
-      "life_cycle_stage",
-      "life_cycle_mapping",
-      "life_cycle_control",
-      "life_cycle_stage_status"
-    ],
-    "bonnes_reponses": [
-      1
-    ],
-    "explication": "Réponse de cette annale ; une autre annale (vidéo) indique life_cycle_stage_status. À confirmer. (Fichier CIS-DF, question 214.)"
-  },
-  {
     "id": "q-cis-215",
     "theme": "gouverner-exploiter",
     "notion": "data-foundations-dashboard",
@@ -7450,22 +7270,6 @@
     "explication": "Services et offerings métier. (Fichier CIS-DF, question 229.)"
   },
   {
-    "id": "q-cis-230",
-    "theme": "cmdb-csdm",
-    "notion": "business-app-vs-app-service-vs-application",
-    "question": "Model the ServiceNow Platform with Incident and Change as Business Applications?",
-    "choix": [
-      "All web-based; Incident and Change reference the platform",
-      "Platform = Platform Host; Incident and Change = Platform Applications referencing it",
-      "All web-based with Depends On relationships",
-      "Platform Host and Platform Applications with Depends On relationships"
-    ],
-    "bonnes_reponses": [
-      1
-    ],
-    "explication": "Réponse retenue, à confirmer. (Fichier CIS-DF, question 230.)"
-  },
-  {
     "id": "q-cis-231",
     "theme": "cmdb-csdm",
     "notion": "csdm-5-domaines",
@@ -7497,23 +7301,6 @@
       2
     ],
     "explication": "Business Criticality de l'offering. (Fichier CIS-DF, question 232.)"
-  },
-  {
-    "id": "q-cis-233",
-    "theme": "cmdb-csdm",
-    "notion": "csdm-5-domaines",
-    "question": "Who is involved in adding Design and Planning domain components? (Choose two.)",
-    "choix": [
-      "Application Service Owner",
-      "Enterprise Architect",
-      "Business Relationship Manager",
-      "Application Owner"
-    ],
-    "bonnes_reponses": [
-      1,
-      2
-    ],
-    "explication": "Le fichier se contredit (Enterprise Architect + Application Owner ici, Enterprise Architect + BRM dans sa question en double) ; retenu EA + BRM comme l'annale vidéo. À confirmer. (Fichier CIS-DF, question 233.)"
   },
   {
     "id": "q-cis-234",
@@ -7945,23 +7732,6 @@
       1
     ],
     "explication": "Vers un ancêtre = Downgrade. (Fichier CIS-DF, question 404.)"
-  },
-  {
-    "id": "q-cis-405",
-    "theme": "gouverner-exploiter",
-    "notion": "data-manager-politiques",
-    "question": "Assignment type = User Group Field: which groups can be selected? (Choose two.)",
-    "choix": [
-      "Change Group",
-      "Approval Group",
-      "Owned by Group",
-      "Assignment Group"
-    ],
-    "bonnes_reponses": [
-      0,
-      3
-    ],
-    "explication": "Réponse retenue, à confirmer : le champ assignment_group du CI s'affiche « Change Group ». La question 121 cite Managed by et Support. (Fichier CIS-DF, question 405.)"
   },
   {
     "id": "q-cis-406",

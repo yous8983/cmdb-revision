@@ -1,5 +1,12 @@
 # Changelog
 
+## [v17] – 2026-12-30
+- Questions incertaines retirées (réponse non confirmée ou sources contradictoires), 14 au total :
+  - Fichier CIS-DF : 95, 110, 148, 214, 230, 233, 405.
+  - Annales de la vidéo : 34, 38, 50, 77, 92, 191, 199.
+- Total : 5 thèmes, 45 notions, 478 questions (fichier CIS-DF : 247 ; annales vidéo : 96).
+- CACHE_VERSION → 17.
+
 ## [v16] – 2026-12-30
 - Fichier CIS-DF : les bonnes réponses suivent les choix surlignés du PDF (questions 1 à 200), pas le champ « Answer ». 4 changements : 55 (Discovery + Service Mapping), 101 (Home → Important actions), 144 (data_manager_admin / data_manager_user), 186 (CMDB Workspace). Exception signalée : 95 (Stale + Duplicate retenus).
 - Questions 201 à 416 : pas de surlignage dans le PDF, réponses vérifiées une à une (le champ « Answer » n'est qu'une indication).
