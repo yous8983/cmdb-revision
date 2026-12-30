@@ -1,5 +1,12 @@
 # Changelog
 
+## [v15] – 2026-12-30
+- Fichier d'annales CIS-DF (ExamHeist, 416 questions) intégré : 254 questions uniques (ids q-cis-N), en anglais reformulé, explication en français. Non repris : 17 questions glisser-déposer ou zone à cliquer sans texte exploitable, et ~145 doublons (le fichier répète ses questions à partir de la n° 251, souvent avec une réponse tronquée).
+- Réponses du fichier corrigées et signalées : 1, 56, 79, 88, 94, 95, 97, 197, 201, 210, 370, 375, 416 ; à confirmer : 110, 148, 214, 230, 233, 405.
+- Quiz : choix « Fichier CIS-DF, 416 questions sans doublons » ; l'ancien choix devient « Annales CIS-DF de la vidéo ».
+- Total : 5 thèmes, 45 notions, 492 questions.
+- CACHE_VERSION → 15.
+
 ## [v14] – 2026-12-30
 - Correctif : les données (questions, fiches) sont revalidées à chaque ouverture (fetch « no-cache »), pour ne plus afficher d'anciennes questions en français restées dans le cache du navigateur.
 - Quiz : nouveau choix « Annales CIS-DF, toutes les questions d'examen (103) », qui regroupe toutes les questions d'annales, quel que soit leur thème.

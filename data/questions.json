@@ -3591,7 +3591,7 @@
     "bonnes_reponses": [
       1
     ],
-    "explication": "life_cycle_stage_status liste les statuts possibles dans chaque étape (Proposed, In development, Operational…). Réponse de l'annale."
+    "explication": "life_cycle_stage_status liste les statuts possibles dans chaque étape (Proposed, In development, Operational…). Réponse de l'annale. Attention : le fichier CIS-DF (question 214) répond life_cycle_mapping. À confirmer."
   },
   {
     "id": "q-exam-37",
@@ -4034,5 +4034,4096 @@
       2
     ],
     "explication": "Les règles de réconciliation (priorités par source) font partie de l'IRE. CMDB 360 n'ajoute que les règles dynamiques et la vue multisource."
+  },
+  {
+    "id": "q-cis-1",
+    "theme": "gouverner-exploiter",
+    "notion": "dynamic-ci-group-synchro-groupes",
+    "question": "Technical Service Offerings are built on Dynamic CI Groups to keep group alignment on member CIs. Which groups are synced to the CIs? (Choose two.)",
+    "choix": [
+      "Approval Group",
+      "Managed by Group",
+      "Support Group",
+      "Owned by Group"
+    ],
+    "bonnes_reponses": [
+      1,
+      2
+    ],
+    "explication": "Managed by, Support (et Change) sont synchronisés. L'annale indique C et D : « Owned by » n'est pas synchronisé, corrigé. (Fichier CIS-DF, question 1.)"
+  },
+  {
+    "id": "q-cis-3",
+    "theme": "gouverner-exploiter",
+    "notion": "roles-cmdb",
+    "question": "Which roles are minimally needed to add a custom CI class for a new application?",
+    "choix": [
+      "cmdb_inst_admin and personalize_form",
+      "itil_admin and personalize_form",
+      "data_classification_admin and personalize_dictionary",
+      "sn_cmdb_admin and personalize_dictionary"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "sn_cmdb_admin gère les classes, personalize_dictionary crée tables et champs. (Fichier CIS-DF, question 3.)"
+  },
+  {
+    "id": "q-cis-4",
+    "theme": "gouverner-exploiter",
+    "notion": "relations-cmdb-rel-ci",
+    "question": "Which relationship type links an application to its server?",
+    "choix": [
+      "Application > Used by::Uses > Server",
+      "Application > Uses::Used by > Server",
+      "Application > Runs::Runs on > Server",
+      "Application > Runs on::Runs > Server"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "Vu de l'application : Runs on ; vu du serveur : Runs. (Fichier CIS-DF, question 4.)"
+  },
+  {
+    "id": "q-cis-5",
+    "theme": "cmdb-csdm",
+    "notion": "asset-vs-ci",
+    "question": "Assigned to is populated on computer CIs; the Asset team wants the same value on the related asset, automatically. What should be done?",
+    "choix": [
+      "Create an Asset-CI Field Mapping rule for Assigned to",
+      "Hide the asset field and add a dot-walked field to the CI",
+      "Write a business rule script on the computer table"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Asset-CI Field Mapping synchronise un champ entre actif et CI, sans script. (Fichier CIS-DF, question 5.)"
+  },
+  {
+    "id": "q-cis-6",
+    "theme": "configurer-cmdb",
+    "notion": "creation-classes",
+    "question": "Recommended practices to create a CI class for IoT sensors? (Choose two.)",
+    "choix": [
+      "Add the class under a suitable parent class",
+      "Modify an existing class",
+      "Install or update CMDB CI Class Models and check the class does not already exist",
+      "Delete an unused class and replace it"
+    ],
+    "bonnes_reponses": [
+      0,
+      2
+    ],
+    "explication": "On vérifie d'abord les classes fournies, puis on étend la hiérarchie au bon endroit. (Fichier CIS-DF, question 6.)"
+  },
+  {
+    "id": "q-cis-7",
+    "theme": "cmdb-csdm",
+    "notion": "attributs-critiques",
+    "question": "The Change Group is populated on managed CIs. Which base field on the incident form fills in when a CI is selected?",
+    "choix": [
+      "Managed by group",
+      "Approval group",
+      "Assignment group",
+      "Change group"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Le groupe du CI alimente l'Assignment group de la tâche. (Fichier CIS-DF, question 7.)"
+  },
+  {
+    "id": "q-cis-8",
+    "theme": "gouverner-exploiter",
+    "notion": "relations-cmdb-rel-ci",
+    "question": "Application servers each host one or more applications. Relationship between cmdb_ci_app_server and cmdb_ci_appl?",
+    "choix": [
+      "Many-to-one",
+      "One-to-one",
+      "One-to-many",
+      "Many-to-many"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Un serveur → plusieurs applications : un à plusieurs. (Fichier CIS-DF, question 8.)"
+  },
+  {
+    "id": "q-cis-9",
+    "theme": "configurer-cmdb",
+    "notion": "ci-class-manager",
+    "question": "Which Attributes tab shows attributes created specifically for the Windows Server class?",
+    "choix": [
+      "All",
+      "Derived",
+      "Added",
+      "Child"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Added : propres à la classe ; Derived : hérités. (Fichier CIS-DF, question 9.)"
+  },
+  {
+    "id": "q-cis-10",
+    "theme": "cmdb-csdm",
+    "notion": "asset-vs-ci",
+    "question": "How are asset and CI records kept synchronized automatically? (Choose two.)",
+    "choix": [
+      "Enforce one-to-one physical mapping",
+      "Run scheduled jobs off-hours",
+      "Keep active the business rule updating asset fields when the CI changes",
+      "Keep active the business rule updating CI fields when the asset changes"
+    ],
+    "bonnes_reponses": [
+      2,
+      3
+    ],
+    "explication": "Deux business rules standard, une dans chaque sens. (Fichier CIS-DF, question 10.)"
+  },
+  {
+    "id": "q-cis-11",
+    "theme": "cmdb-csdm",
+    "notion": "attributs-critiques",
+    "question": "Healthy CMDB with support and change groups populated. Which incident field fills in when a CI is selected?",
+    "choix": [
+      "Support Group",
+      "Approval Group",
+      "Change Group",
+      "Assignment Group",
+      "Managed by Group"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "Le Support group du CI alimente l'Assignment group de l'incident. (Fichier CIS-DF, question 11.)"
+  },
+  {
+    "id": "q-cis-12",
+    "theme": "configurer-cmdb",
+    "notion": "creation-classes",
+    "question": "Ingesting custom CIs with best practice, low technical debt and upgrade safety: which solutions? (Choose two.)",
+    "choix": [
+      "Repurpose a base CI class and rename attributes",
+      "Extend an existing CI class table",
+      "Install or upgrade CMDB CI Class Models to find a suitable class",
+      "Extend an Asset class table"
+    ],
+    "bonnes_reponses": [
+      1,
+      2
+    ],
+    "explication": "Réutiliser une classe standard ou étendre la hiérarchie CI ; jamais détourner une classe ni partir d'un actif. (Fichier CIS-DF, question 12.)"
+  },
+  {
+    "id": "q-cis-13",
+    "theme": "configurer-cmdb",
+    "notion": "ci-class-manager",
+    "question": "Where are Principal Classes designated so only their CIs appear in CI reference fields (e.g. on incidents)?",
+    "choix": [
+      "CI Class Manager",
+      "CMDB Workspace",
+      "CMDB Data Manager",
+      "System Properties"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Case Principal Class dans le CI Class Manager. (Fichier CIS-DF, question 13.)"
+  },
+  {
+    "id": "q-cis-14",
+    "theme": "configurer-cmdb",
+    "notion": "regles-hardware-application",
+    "question": "Where can identification rules for a class be viewed and configured? (Choose two.)",
+    "choix": [
+      "CI Identifiers module",
+      "API Integrations",
+      "IRE application",
+      "CI Class Manager"
+    ],
+    "bonnes_reponses": [
+      0,
+      3
+    ],
+    "explication": "Module CI Identifiers ou onglet Identification Rule du CI Class Manager. (Fichier CIS-DF, question 14.)"
+  },
+  {
+    "id": "q-cis-15",
+    "theme": "configurer-cmdb",
+    "notion": "ci-class-manager",
+    "question": "Which CI Class Manager checkbox limits Incident, Problem and Change CI fields to relevant managed classes?",
+    "choix": [
+      "Principal Class",
+      "Independent",
+      "Main Record",
+      "Extensible"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Principal Class filtre les classes proposées dans les champs CI des tâches. (Fichier CIS-DF, question 15.)"
+  },
+  {
+    "id": "q-cis-16",
+    "theme": "configurer-cmdb",
+    "notion": "regles-reconciliation",
+    "question": "Which system property enables CMDB 360 / Multisource CMDB?",
+    "choix": [
+      "glide.identification_engine.multisource_enabled",
+      "glide.identification_engine.multisource.query.max.limit",
+      "glide.identification_engine.multisource_non_cmdb_ci_enabled",
+      "glide.identification_engine.multisource_cmdb_ci_enabled"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "multisource_enabled active la conservation des valeurs par source. (Fichier CIS-DF, question 16.)"
+  },
+  {
+    "id": "q-cis-17",
+    "theme": "configurer-cmdb",
+    "notion": "ci-class-manager",
+    "question": "Where can attributes, IRE rules and suggested relationships of several classes be gathered in one place?",
+    "choix": [
+      "CI Class Manager",
+      "CI Identifiers",
+      "CMDB Workspace",
+      "CMDB Data Manager"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Le CI Class Manager centralise la définition de chaque classe. (Fichier CIS-DF, question 17.)"
+  },
+  {
+    "id": "q-cis-18",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "In CI Class Manager, how are inclusion rules under a class used by the IRE?",
+    "choix": [
+      "They narrow the scope of CIs considered for identification",
+      "They reduce data ingested into the CMDB",
+      "They reconcile attributes by data source"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Réponse de l'annale. Attention : les Health Inclusion Rules limitent les CI évalués par CMDB Health ; ce sont les Identification Inclusion Rules qui limitent la recherche de l'IRE. (Fichier CIS-DF, question 18.)"
+  },
+  {
+    "id": "q-cis-19",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "outils-insight",
+    "question": "Which methods can define a CMDB group of Windows CIs? (Choose two.)",
+    "choix": [
+      "Tag-based queries",
+      "Scripted queries",
+      "Saved queries",
+      "Encoded queries"
+    ],
+    "bonnes_reponses": [
+      2,
+      3
+    ],
+    "explication": "Un CMDB Group se définit par requête encodée, requête enregistrée (Query Builder) ou liste manuelle. (Fichier CIS-DF, question 19.)"
+  },
+  {
+    "id": "q-cis-20",
+    "theme": "gouverner-exploiter",
+    "notion": "dynamic-ci-group-synchro-groupes",
+    "question": "CI Class Manager: Managed by = Enterprise IT Services. Technical Service Offering: Managed by = Windows Support, Change = Change Management Team. Managed by group on the CIs?",
+    "choix": [
+      "Windows Support",
+      "Enterprise IT Services",
+      "Change Management Team"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "La valeur synchronisée depuis l'offering prime sur celle de la classe. (Fichier CIS-DF, question 20.)"
+  },
+  {
+    "id": "q-cis-21",
+    "theme": "gouverner-exploiter",
+    "notion": "dynamic-ci-group-synchro-groupes",
+    "question": "Which manually maintained groups are synced to CIs through Technical Service Offerings and Dynamic CI Groups? (Choose two.)",
+    "choix": [
+      "Change group",
+      "Approval group",
+      "Support group",
+      "CMDB group"
+    ],
+    "bonnes_reponses": [
+      0,
+      2
+    ],
+    "explication": "Change, Support (et Managed by) ; jamais Approval. (Fichier CIS-DF, question 21.)"
+  },
+  {
+    "id": "q-cis-22",
+    "theme": "configurer-cmdb",
+    "notion": "creation-classes",
+    "question": "How do you add a class for a new equipment type so it fits the CMDB structure?",
+    "choix": [
+      "Define it in Service Catalog",
+      "Edit an existing class and add fields",
+      "Create it in CI Class Manager, extending a relevant parent class",
+      "Create it with no inheritance"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Une classe s'étend d'un parent pertinent pour hériter des attributs et règles. (Fichier CIS-DF, question 22.)"
+  },
+  {
+    "id": "q-cis-23",
+    "theme": "configurer-cmdb",
+    "notion": "ci-class-manager",
+    "question": "How do you set Principal Classes to restrict the CI field on incidents?",
+    "choix": [
+      "Principal Class checkbox on the class Basic Info tab",
+      "Checkbox on the Attributes tab",
+      "A Principal Class attribute on the CI",
+      "A checkbox in CMDB Workspace"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Class Info > Basic Info > Principal Class. (Fichier CIS-DF, question 23.)"
+  },
+  {
+    "id": "q-cis-24",
+    "theme": "gouverner-exploiter",
+    "notion": "cycle-de-vie-life-cycle-stage",
+    "question": "After clicking Enable Life Cycle Sync, what comes next?",
+    "choix": [
+      "Resolve incomplete mappings in the Discrepancy Report",
+      "Change Life Cycle Stage values to match legacy values",
+      "Activate CSDM life cycle field mappings"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Le Discrepancy Report liste les statuts sans mapping actif. (Fichier CIS-DF, question 24.)"
+  },
+  {
+    "id": "q-cis-25",
+    "theme": "configurer-cmdb",
+    "notion": "ci-class-manager",
+    "question": "Which CI Class Manager tab sets a class as Principal Class?",
+    "choix": [
+      "Health > Attributes",
+      "Class Info > Attributes",
+      "Class Info > Basic Info"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Basic Info porte la case Principal Class. (Fichier CIS-DF, question 25.)"
+  },
+  {
+    "id": "q-cis-26",
+    "theme": "configurer-cmdb",
+    "notion": "creation-classes",
+    "question": "Which prefix starts all custom CMDB tables?",
+    "choix": [
+      "ci_cmdb",
+      "cmdb_ci",
+      "u_cmdb_ci",
+      "u_ci_cmdb"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Les tables personnalisées reçoivent le préfixe u_. (Fichier CIS-DF, question 26.)"
+  },
+  {
+    "id": "q-cis-27",
+    "theme": "configurer-cmdb",
+    "notion": "ci-class-manager",
+    "question": "Where are the identification rules that stop duplicate servers configured?",
+    "choix": [
+      "CMDB Workspace",
+      "CI Class Manager",
+      "CMDB Health Dashboard",
+      "CMDB Data Manager"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Règles d'identification par classe dans le CI Class Manager. (Fichier CIS-DF, question 27.)"
+  },
+  {
+    "id": "q-cis-28",
+    "theme": "gouverner-exploiter",
+    "notion": "dynamic-ci-group-synchro-groupes",
+    "question": "How is the support group populated and maintained automatically on CIs?",
+    "choix": [
+      "Technical Service Offering",
+      "Technical Service",
+      "CI Class Manager",
+      "Dynamic CI Group"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "L'offering porte les groupes et les pousse vers ses CI (via un Dynamic CI Group). (Fichier CIS-DF, question 28.)"
+  },
+  {
+    "id": "q-cis-29",
+    "theme": "configurer-cmdb",
+    "notion": "regles-hardware-application",
+    "question": "Tomcat rule (Class + Install Directory). Which option tries the parent Application rule if no match is found?",
+    "choix": [
+      "Allow fallback to parent's rules",
+      "Independent",
+      "Applies to",
+      "Criterion attributes"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Allow fallback to parent's rules, pour les règles dépendantes. (Fichier CIS-DF, question 29.)"
+  },
+  {
+    "id": "q-cis-30",
+    "theme": "configurer-cmdb",
+    "notion": "ci-class-manager",
+    "question": "Which CI Class Manager tab changes a class icon?",
+    "choix": [
+      "CI List",
+      "Basic Info",
+      "Attributes",
+      "Suggested Relationships"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "L'icône fait partie des informations de base. (Fichier CIS-DF, question 30.)"
+  },
+  {
+    "id": "q-cis-31",
+    "theme": "gouverner-exploiter",
+    "notion": "cycle-de-vie-life-cycle-stage",
+    "question": "Where are legacy status values and their CSDM life cycle equivalents reviewed?",
+    "choix": [
+      "Life cycle choice list",
+      "Life cycle mappings",
+      "Life cycle properties"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Life cycle mappings relie anciens statuts et valeurs CSDM. (Fichier CIS-DF, question 31.)"
+  },
+  {
+    "id": "q-cis-32",
+    "theme": "gouverner-exploiter",
+    "notion": "roles-cmdb",
+    "question": "Which roles are needed to add or remove classes from the Principal Class filter? (Choose two.)",
+    "choix": [
+      "personalize_dictionary",
+      "sn_csdm_admin",
+      "sn_cmdb_admin",
+      "cmdb_query_builder"
+    ],
+    "bonnes_reponses": [
+      0,
+      2
+    ],
+    "explication": "Mêmes rôles que pour modifier une classe. (Fichier CIS-DF, question 32.)"
+  },
+  {
+    "id": "q-cis-33",
+    "theme": "gouverner-exploiter",
+    "notion": "dynamic-ci-group-synchro-groupes",
+    "question": "A Dynamic CI Group of Windows servers is set in the Configuration Item field of a change. What happens?",
+    "choix": [
+      "Its CIs appear in Impacted Services",
+      "Impact is calculated on the group",
+      "Its CIs appear in the Affected CIs related list"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Les CI du groupe sont ajoutés aux Affected CIs. (Fichier CIS-DF, question 33.)"
+  },
+  {
+    "id": "q-cis-34",
+    "theme": "configurer-cmdb",
+    "notion": "ci-class-manager",
+    "question": "On the Basic Info tab, how is a class set as Principal Class?",
+    "choix": [
+      "Check the Principal Class checkbox",
+      "Click a Principal Class UI action",
+      "Choose Yes in a choice list"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Simple case à cocher. (Fichier CIS-DF, question 34.)"
+  },
+  {
+    "id": "q-cis-35",
+    "theme": "configurer-cmdb",
+    "notion": "regles-reconciliation",
+    "question": "Several sources classify the same CIs differently, causing duplicates. What should the team do? (Choose two.)",
+    "choix": [
+      "Let each source define its own class",
+      "Use identification and reconciliation rules",
+      "Write a custom script to adjust data",
+      "Use CI Class Manager to standardize classes and attributes"
+    ],
+    "bonnes_reponses": [
+      1,
+      3
+    ],
+    "explication": "IRE + classes standard ; pas de script ni de classes par source. (Fichier CIS-DF, question 35.)"
+  },
+  {
+    "id": "q-cis-36",
+    "theme": "configurer-cmdb",
+    "notion": "ci-class-manager",
+    "question": "Which CI Class Manager feature helps a class owner work regularly on the Windows Server class?",
+    "choix": [
+      "Pinned Classes",
+      "CI Favorites",
+      "Search CI Classes"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "On épingle la classe. (Fichier CIS-DF, question 36.)"
+  },
+  {
+    "id": "q-cis-37",
+    "theme": "gouverner-exploiter",
+    "notion": "dynamic-ci-group-synchro-groupes",
+    "question": "To change several CIs at once, which change request field takes a Dynamic CI Group?",
+    "choix": [
+      "Configuration Item",
+      "Business Service",
+      "Service Offering"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Le groupe va dans Configuration Item. (Fichier CIS-DF, question 37.)"
+  },
+  {
+    "id": "q-cis-38",
+    "theme": "configurer-cmdb",
+    "notion": "regles-hardware-application",
+    "question": "Application rule where the same app can be installed twice on one server: best criterion attribute?",
+    "choix": [
+      "Version",
+      "Configuration file name",
+      "Port",
+      "Configuration file path",
+      "Class"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "Le chemin distingue deux installations ; le nom de fichier est identique, la version change. (Fichier CIS-DF, question 38.)"
+  },
+  {
+    "id": "q-cis-40",
+    "theme": "gouverner-exploiter",
+    "notion": "csdm-etapes-crawl-fly",
+    "question": "In the Crawl stage of CSDM, which domains are addressed? (Choose two.)",
+    "choix": [
+      "Manage Technical Services",
+      "Foundation",
+      "Design",
+      "Sell/Consume"
+    ],
+    "bonnes_reponses": [
+      1,
+      2
+    ],
+    "explication": "Crawl = Foundation + Business Applications (Design) + Application Services. (Fichier CIS-DF, question 40.)"
+  },
+  {
+    "id": "q-cis-41",
+    "theme": "cmdb-csdm",
+    "notion": "asset-vs-ci",
+    "question": "Hardware Status is updated on a CI. Which asset field is synchronized?",
+    "choix": [
+      "Asset tag",
+      "Installed",
+      "State",
+      "Substate"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Hardware Status (CI) ↔ State (actif). (Fichier CIS-DF, question 41.)"
+  },
+  {
+    "id": "q-cis-42",
+    "theme": "configurer-cmdb",
+    "notion": "creation-classes",
+    "question": "Many similar custom classes (u_cmdb_ci_custom_router…) fragment the data. What should be done? (Choose two.)",
+    "choix": [
+      "Consolidate custom classes into standard ones with CI Class Manager",
+      "Keep them all",
+      "Delete them and recreate CIs by hand",
+      "Move CIs to standard classes, mapping attributes"
+    ],
+    "bonnes_reponses": [
+      0,
+      3
+    ],
+    "explication": "Revenir aux classes standard en migrant proprement. (Fichier CIS-DF, question 42.)"
+  },
+  {
+    "id": "q-cis-43",
+    "theme": "configurer-cmdb",
+    "notion": "ci-class-manager",
+    "question": "Which class is a good Principal Class for change forms?",
+    "choix": [
+      "Disk",
+      "Windows Server",
+      "Network Adapter"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "On garde les CI gérés ; disques et cartes réseau sont des composants. (Fichier CIS-DF, question 43.)"
+  },
+  {
+    "id": "q-cis-44",
+    "theme": "configurer-cmdb",
+    "notion": "regles-reconciliation",
+    "question": "Static/Dynamic is not offered when adding a reconciliation rule. How is it enabled?",
+    "choix": [
+      "Elevate to security_admin",
+      "Edit glide.dynamic_reconciliation.allowed_classes",
+      "Activate glide.identification_engine.multisource_enabled",
+      "Enable Dynamic Rules in the Reconciliation Rules module"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Les règles dynamiques viennent avec Multisource CMDB. (Fichier CIS-DF, question 44.)"
+  },
+  {
+    "id": "q-cis-45",
+    "theme": "configurer-cmdb",
+    "notion": "creation-classes",
+    "question": "A custom class will be populated through the IRE. Which items must exist (created or inherited)? (Choose two.)",
+    "choix": [
+      "Data Refresh Rules",
+      "Reconciliation Rules",
+      "Dependent relationship",
+      "Custom attributes",
+      "Identification Rules"
+    ],
+    "bonnes_reponses": [
+      1,
+      4
+    ],
+    "explication": "L'IRE a besoin d'une règle d'identification et de règles de réconciliation. (Fichier CIS-DF, question 45.)"
+  },
+  {
+    "id": "q-cis-46",
+    "theme": "gouverner-exploiter",
+    "notion": "relations-cmdb-rel-ci",
+    "question": "Which CI record feature relates CIs together easily?",
+    "choix": [
+      "Suggested Relationships",
+      "Relationship Editor",
+      "Unified Map",
+      "CI Class Manager"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Le Relationship Editor crée les relations depuis le CI. (Fichier CIS-DF, question 46.)"
+  },
+  {
+    "id": "q-cis-47",
+    "theme": "cmdb-csdm",
+    "notion": "asset-vs-ci",
+    "question": "How does the baseline system synchronize fields between CIs and assets?",
+    "choix": [
+      "Scheduled jobs",
+      "Business rules",
+      "Script includes",
+      "UI actions"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Deux business rules standard. (Fichier CIS-DF, question 47.)"
+  },
+  {
+    "id": "q-cis-48",
+    "theme": "configurer-cmdb",
+    "notion": "regles-reconciliation",
+    "question": "Dynamic rules on RAM: Server = largest value, Windows Server = most reported. Values 4096, 4096, 2048, 8192. Value on the Server CI?",
+    "choix": [
+      "4096 MB",
+      "8192 MB",
+      "2048 MB"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Classe Server : plus grande valeur. (Fichier CIS-DF, question 48.)"
+  },
+  {
+    "id": "q-cis-49",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "integrationhub-etl",
+    "question": "Import external data without bypassing the Identification and Reconciliation API: recommended method?",
+    "choix": [
+      "IntegrationHub ETL",
+      "Table API (REST or SOAP)",
+      "Import Sets and Transform Maps"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "IH-ETL passe toujours par l'IRE. (Fichier CIS-DF, question 49.)"
+  },
+  {
+    "id": "q-cis-50",
+    "theme": "configurer-cmdb",
+    "notion": "regles-reconciliation",
+    "question": "Several sources may update the same class and attributes. How do you make one authoritative?",
+    "choix": [
+      "Priority per source in reconciliation rules",
+      "Run sources manually in order",
+      "Data refresh rules",
+      "Run order in identification rules"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Priorité de réconciliation. (Fichier CIS-DF, question 50.)"
+  },
+  {
+    "id": "q-cis-51",
+    "theme": "configurer-cmdb",
+    "notion": "regles-reconciliation",
+    "question": "Which dynamic rule types exist in the Create Reconciliation Rule wizard? (Choose two.)",
+    "choix": [
+      "Last Updated",
+      "Smallest Value",
+      "Last Created",
+      "Most Reported"
+    ],
+    "bonnes_reponses": [
+      1,
+      3
+    ],
+    "explication": "Types dynamiques : plus grande/plus petite valeur, la plus reportée, la plus récente… (Fichier CIS-DF, question 51.)"
+  },
+  {
+    "id": "q-cis-52",
+    "theme": "configurer-cmdb",
+    "notion": "ire-processus-identification",
+    "question": "Identification rule on serial number, then name, then MAC+name. CI1 matches an existing name; CI2 matches only an IP. Outcome?",
+    "choix": [
+      "CI1 inserted, CI2 updated",
+      "CI1 updated, CI2 inserted",
+      "Both updated",
+      "Both inserted"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Le nom est un critère ; l'IP n'en est pas un. (Fichier CIS-DF, question 52.)"
+  },
+  {
+    "id": "q-cis-53",
+    "theme": "cmdb-csdm",
+    "notion": "hierarchie-classes",
+    "question": "Discovery moves cmdb_ci_server records into Linux Server and Windows Server classes. Which operation?",
+    "choix": [
+      "Class Upgrade",
+      "Class Downgrade",
+      "Class Switch"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Vers une classe enfant = Upgrade. (Fichier CIS-DF, question 53.)"
+  },
+  {
+    "id": "q-cis-54",
+    "theme": "configurer-cmdb",
+    "notion": "regles-reconciliation",
+    "question": "No ITOM Discovery license, so no CMDB 360. Can reconciliation rules still use discovery sources?",
+    "choix": [
+      "No, ITOM Discovery is needed",
+      "Yes, CMDB 360 is usable immediately",
+      "Yes, IRE reconciliation rules use discovery sources without CMDB 360"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Les priorités de réconciliation font partie de l'IRE. (Fichier CIS-DF, question 54.)"
+  },
+  {
+    "id": "q-cis-55",
+    "theme": "gouverner-exploiter",
+    "notion": "application-service-methodes",
+    "question": "Which ServiceNow solution creates relationships automatically?",
+    "choix": [
+      "IntegrationHub ETL",
+      "Discovery",
+      "Workflow Studio",
+      "Service Mapping"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "Service Mapping crée les relations du service (réponse de l'annale ; Discovery crée aussi des relations d'infrastructure). (Fichier CIS-DF, question 55.)"
+  },
+  {
+    "id": "q-cis-56",
+    "theme": "configurer-cmdb",
+    "notion": "regles-identification-benefices",
+    "question": "Apache rule = Class + Configuration file + Version. Apache is upgraded and discovery reruns. What happens?",
+    "choix": [
+      "The existing CI is reconciled and its version updated",
+      "A duplication error",
+      "The CI is reclassified as Web Server",
+      "A new Apache CI is created"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "La version est un critère : plus de correspondance, nouveau CI. L'annale indique A, corrigé. (Fichier CIS-DF, question 56.)"
+  },
+  {
+    "id": "q-cis-57",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "trois-piliers",
+    "question": "Common use cases for Agent Client Collector? (Choose two.)",
+    "choix": [
+      "Network devices in the DMZ",
+      "Devices that connect intermittently",
+      "Data center servers",
+      "Devices in secure environments"
+    ],
+    "bonnes_reponses": [
+      1,
+      3
+    ],
+    "explication": "L'agent couvre ce que les sondes n'atteignent pas. (Fichier CIS-DF, question 57.)"
+  },
+  {
+    "id": "q-cis-58",
+    "theme": "cmdb-csdm",
+    "notion": "attributs-critiques",
+    "question": "Non-discoverable attributes such as warranty end date must stay accurate. Method?",
+    "choix": [
+      "A dedicated CI class",
+      "The reconciliation engine",
+      "A scheduled import from an external source"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Import régulier depuis le système de référence. (Fichier CIS-DF, question 58.)"
+  },
+  {
+    "id": "q-cis-60",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "import-sets-transform-maps",
+    "question": "Which transform map script makes import set data go through the IRE?",
+    "choix": [
+      "onBefore",
+      "onComplete",
+      "onStart",
+      "onAfter"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "onBefore + CMDBTransformUtil. (Fichier CIS-DF, question 60.)"
+  },
+  {
+    "id": "q-cis-61",
+    "theme": "configurer-cmdb",
+    "notion": "regles-reconciliation",
+    "question": "Priorities on cmdb_ci_win_server: ServiceNow 100, Altiris 200, SCCM 300. Which are true? (Choose two.)",
+    "choix": [
+      "SCCM can update any record because its number is highest",
+      "ServiceNow can insert but not update Altiris or SCCM records",
+      "Altiris can update records inserted by SCCM",
+      "SCCM can insert new records"
+    ],
+    "bonnes_reponses": [
+      2,
+      3
+    ],
+    "explication": "Petit nombre = priorité haute ; toute source peut insérer. (Fichier CIS-DF, question 61.)"
+  },
+  {
+    "id": "q-cis-62",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "service-graph-connectors",
+    "question": "A SGC script transform was customized. What happens on upgrade if the default definition changes?",
+    "choix": [
+      "A skipped change is created and the script is left unchanged",
+      "The upgrade refuses to start",
+      "The upgrade stops with an error"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "La personnalisation est préservée et la mise à jour ignorée. (Fichier CIS-DF, question 62.)"
+  },
+  {
+    "id": "q-cis-63",
+    "theme": "cmdb-csdm",
+    "notion": "hierarchie-classes",
+    "question": "The IRE moves a server from cmdb_ci_server to cmdb_ci_win_server. Which process?",
+    "choix": [
+      "Class Change",
+      "Class Switch",
+      "Class Downgrade",
+      "Class Upgrade"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "Vers l'enfant = Upgrade. (Fichier CIS-DF, question 63.)"
+  },
+  {
+    "id": "q-cis-65",
+    "theme": "configurer-cmdb",
+    "notion": "regles-reconciliation",
+    "question": "The high-priority source stopped updating servers. Which configuration lets a lower-priority source update after inactivity?",
+    "choix": [
+      "Data Refresh Rules",
+      "Reconciliation Rules",
+      "Health Inclusion Rules",
+      "Identification Rules"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Data Refresh Rule. (Fichier CIS-DF, question 65.)"
+  },
+  {
+    "id": "q-cis-66",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "integrationhub-etl",
+    "question": "Data came through a Service Graph Connector. Where are its field-to-field mappings reviewed?",
+    "choix": [
+      "Integration Hub",
+      "IntegrationHub ETL",
+      "CMDB Integrations Dashboard"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Les SGC sont construits avec IH-ETL, qui affiche les mappings. (Fichier CIS-DF, question 66.)"
+  },
+  {
+    "id": "q-cis-67",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "integrationhub-etl",
+    "question": "What characterizes IntegrationHub ETL? (Choose two.)",
+    "choix": [
+      "Integrates third-party data into CMDB or non-CMDB tables",
+      "Uses the IRE",
+      "Imports SCCM/Intune data specifically",
+      "Performs discovery"
+    ],
+    "bonnes_reponses": [
+      0,
+      1
+    ],
+    "explication": "Outil d'intégration générique passant par l'IRE. (Fichier CIS-DF, question 67.)"
+  },
+  {
+    "id": "q-cis-68",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "service-graph-connectors",
+    "question": "Fastest time to value to ingest Microsoft SCCM data?",
+    "choix": [
+      "Import Sets",
+      "Service Graph Connectors",
+      "Agent Client Collector",
+      "IntegrationHub ETL"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Connecteur prêt à l'emploi (gratuit pour SCCM). (Fichier CIS-DF, question 68.)"
+  },
+  {
+    "id": "q-cis-69",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "service-graph-connectors",
+    "question": "The SCCM Service Graph Connector query is changed. Impact?",
+    "choix": [
+      "Scheduled jobs must be reconfigured",
+      "Connector updates will be skipped on upgrade",
+      "The data source becomes inactive"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Objet personnalisé = mise à jour ignorée. (Fichier CIS-DF, question 69.)"
+  },
+  {
+    "id": "q-cis-70",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "import-sets-transform-maps",
+    "question": "How do you avoid duplicate CIs from import sets loading vendor shipment files?",
+    "choix": [
+      "Coalesce on two mappings",
+      "Comparison rules in the IRE",
+      "A system property for IRE in transform maps",
+      "CMDBTransformUtil in the transform script"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "CMDBTransformUtil fait passer l'import par l'IRE. (Fichier CIS-DF, question 70.)"
+  },
+  {
+    "id": "q-cis-71",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "service-graph-connectors",
+    "question": "Which Service Graph Connector categories are available? (Choose two.)",
+    "choix": [
+      "DevOps",
+      "Cloud",
+      "Workflow Automation",
+      "Observability"
+    ],
+    "bonnes_reponses": [
+      1,
+      3
+    ],
+    "explication": "Les connecteurs couvrent notamment le cloud et l'observabilité (réponse de l'annale). (Fichier CIS-DF, question 71.)"
+  },
+  {
+    "id": "q-cis-72",
+    "theme": "configurer-cmdb",
+    "notion": "regles-reconciliation",
+    "question": "Server: lowest value for Disk Space; Windows Server: most reported. Sources report 75, 75, 50, 80 for a Windows server. Value written?",
+    "choix": [
+      "80",
+      "75",
+      "50"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "La règle de la classe la plus précise (Windows Server) s'applique : la valeur la plus reportée, 75. (Fichier CIS-DF, question 72.)"
+  },
+  {
+    "id": "q-cis-73",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "service-graph-connectors",
+    "question": "Which ingestion method for third-party CIs minimizes technical debt?",
+    "choix": [
+      "Vendor-provided integration",
+      "Table API",
+      "Service Graph Connector",
+      "Import Sets and Transform Maps"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Intégration certifiée, maintenue par ServiceNow, passant par l'IRE. (Fichier CIS-DF, question 73.)"
+  },
+  {
+    "id": "q-cis-74",
+    "theme": "gouverner-exploiter",
+    "notion": "application-service-methodes",
+    "question": "Which solutions automatically create relationships between applications of an Application Service? (Choose two.)",
+    "choix": [
+      "IntegrationHub ETL",
+      "Event Management",
+      "Discovery",
+      "Service Mapping",
+      "Data Manager"
+    ],
+    "bonnes_reponses": [
+      2,
+      3
+    ],
+    "explication": "Discovery et Service Mapping découvrent et relient les CI. (Fichier CIS-DF, question 74.)"
+  },
+  {
+    "id": "q-cis-75",
+    "theme": "configurer-cmdb",
+    "notion": "regles-reconciliation",
+    "question": "What must be enabled to use dynamic reconciliation rules?",
+    "choix": [
+      "CMDB Data Manager",
+      "CMDB 360 / Multisource CMDB",
+      "CMDB Workspace",
+      "Reconciliation Rules"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Règles dynamiques = Multisource CMDB. (Fichier CIS-DF, question 75.)"
+  },
+  {
+    "id": "q-cis-76",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "service-graph-connectors",
+    "question": "Fastest time to value to bring Windows computer data from SCCM?",
+    "choix": [
+      "IH-ETL with the Robust Transform Engine",
+      "Import set over JDBC with transform maps",
+      "SCCM Service Graph Connector",
+      "SCCM Usage Metering Spoke"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Connecteur prêt à l'emploi. (Fichier CIS-DF, question 76.)"
+  },
+  {
+    "id": "q-cis-77",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "service-graph-connectors",
+    "question": "Mappings of an installed Service Graph Connector were customized. Consequence?",
+    "choix": [
+      "Customized fields get a special tag",
+      "Each run needs an approval record",
+      "ServiceNow no longer supports those mappings; the customer does"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Personnaliser sort l'intégration du support ServiceNow. (Fichier CIS-DF, question 77.)"
+  },
+  {
+    "id": "q-cis-78",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "service-graph-connectors",
+    "question": "After installing Service Graph Connector Central, which workspace gets its tab?",
+    "choix": [
+      "Discovery Admin Workspace",
+      "CMDB Workspace",
+      "Service Graph Connector Workspace"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Nouvel onglet dans le CMDB Workspace. (Fichier CIS-DF, question 78.)"
+  },
+  {
+    "id": "q-cis-79",
+    "theme": "gouverner-exploiter",
+    "notion": "relations-cmdb-rel-ci",
+    "question": "Discovery finds a web server and its host. Default relationship?",
+    "choix": [
+      "Web Server > Used by::Uses > Server",
+      "Web Server > Runs on::Runs > Server",
+      "Web Server > Uses::Used by > Server",
+      "Web Server > Runs::Runs on > Server"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Le logiciel Runs on le serveur, le serveur Runs le logiciel. L'annale indique D, ce qui contredit sa propre question 4 : corrigé. (Fichier CIS-DF, question 79.)"
+  },
+  {
+    "id": "q-cis-80",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "service-graph-connectors",
+    "question": "Which feature offers predefined integrations built for easy connection to external systems?",
+    "choix": [
+      "Service Mapping",
+      "Service Graph Connectors",
+      "IRE",
+      "Agent Client Collector"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Connecteurs prêts à l'emploi. (Fichier CIS-DF, question 80.)"
+  },
+  {
+    "id": "q-cis-81",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "integrationhub-etl",
+    "question": "Which Store application imports data from various sources into the CMDB?",
+    "choix": [
+      "Service Mapping",
+      "IntegrationHub ETL",
+      "Agent Client Collector"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "IH-ETL : outil d'import générique. (Fichier CIS-DF, question 81.)"
+  },
+  {
+    "id": "q-cis-82",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "dedoublonnage-ci",
+    "question": "The IRE found duplicates for one CI. Which one does it update?",
+    "choix": [
+      "The oldest by creation date",
+      "The newest by creation date",
+      "The most recently updated"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "L'IRE met à jour le plus ancien et crée une tâche de dédoublonnage. (Fichier CIS-DF, question 82.)"
+  },
+  {
+    "id": "q-cis-83",
+    "theme": "configurer-cmdb",
+    "notion": "ire-cas-usage",
+    "question": "Why use the IRE for location data (cmn_location) fed by several sources? (Choose two.)",
+    "choix": [
+      "Blocks inserts from unwanted sources",
+      "Uses relationships to decide insert or update",
+      "Uses unique identification to decide insert or update",
+      "Blocks updates from unwanted sources"
+    ],
+    "bonnes_reponses": [
+      2,
+      3
+    ],
+    "explication": "Identification (insérer ou mettre à jour) et réconciliation (qui peut écrire). (Fichier CIS-DF, question 83.)"
+  },
+  {
+    "id": "q-cis-84",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "integrationhub-etl",
+    "question": "Why use the Robust Transform Engine (RTE) for imports?",
+    "choix": [
+      "It searches and updates existing CIs",
+      "It pushes external data to a staging table",
+      "It defines how data is converted from an object into IRE payloads",
+      "It inserts records in the right classes"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Le RTE transforme les données ; l'IRE décide ensuite. (Fichier CIS-DF, question 84.)"
+  },
+  {
+    "id": "q-cis-85",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "import-sets-transform-maps",
+    "question": "Import sets with CMDBTransformUtil: which transform map attributes must be filled? (Choose two.)",
+    "choix": [
+      "Serial number field",
+      "Coalesce field",
+      "Source field",
+      "Target field"
+    ],
+    "bonnes_reponses": [
+      2,
+      3
+    ],
+    "explication": "Champ source et champ cible ; pas de coalesce, l'IRE identifie. (Fichier CIS-DF, question 85.)"
+  },
+  {
+    "id": "q-cis-86",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "Which CMDB Health Dashboard scorecard shows stale CIs?",
+    "choix": [
+      "Correctness",
+      "Compliance",
+      "Completeness"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Correctness : doublons, orphelins, périmés. (Fichier CIS-DF, question 86.)"
+  },
+  {
+    "id": "q-cis-88",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "dedoublonnage-ci",
+    "question": "Preferred way to clean up duplicate CIs?",
+    "choix": [
+      "My Tasks in the navigator",
+      "The de-duplication task module",
+      "The de-duplication dashboard in CMDB Workspace"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Tableau de bord de dédoublonnage du CMDB Workspace. L'annale indique B ; corrigé pour rester cohérent avec les autres annales. (Fichier CIS-DF, question 88.)"
+  },
+  {
+    "id": "q-cis-89",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "dedoublonnage-ci",
+    "question": "Two duplicates: the discovered one has the latest IP, the imported one holds a key relationship. How to remediate?",
+    "choix": [
+      "Keep the imported CI, delete the discovered one",
+      "Merge automatically keeping discovered attributes",
+      "Keep the discovered CI and merge in the imported CI's relationship",
+      "Keep the discovered CI, delete the imported one"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Le Remediator garde le CI principal et récupère relations et éléments liés. (Fichier CIS-DF, question 89.)"
+  },
+  {
+    "id": "q-cis-90",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Remove Linux servers not updated for six months: action in Data Manager?",
+    "choix": [
+      "Business rule",
+      "Archive policy",
+      "Scheduled job"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Politique d'archive, gouvernée et réversible. (Fichier CIS-DF, question 90.)"
+  },
+  {
+    "id": "q-cis-91",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "For a meaningful Compliance score on unpatched servers, what is configured?",
+    "choix": [
+      "Certification policies, data filters, scheduled jobs",
+      "Stale, Orphan, Duplicate",
+      "Certification filter, certification template, audit",
+      "TSO, Dynamic CI Groups, CMDB Groups"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Compliance = audits basés sur filtre et modèle de certification. (Fichier CIS-DF, question 91.)"
+  },
+  {
+    "id": "q-cis-92",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "Which scorecard gives duplicate, orphan and stale metrics?",
+    "choix": [
+      "Completeness",
+      "Compliance",
+      "Correctness"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Correctness. (Fichier CIS-DF, question 92.)"
+  },
+  {
+    "id": "q-cis-93",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Difference between Data Certification and Attestation?",
+    "choix": [
+      "Attestation corrects attributes, certification confirms existence",
+      "Only attestation can be scheduled",
+      "Attestation confirms the CI exists, certification validates attributes",
+      "Only attestation can go to a group"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Attestation = existence ; Certification = valeurs. (Fichier CIS-DF, question 93.)"
+  },
+  {
+    "id": "q-cis-94",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Many hardware CIs lack serial numbers. Which ServiceNow guidance helps resolve it?",
+    "choix": [
+      "CMDB Health Dashboard playbooks",
+      "CSDM Now Create playbooks",
+      "CMDB Data Foundations Dashboard playbooks",
+      "CSDM Data Foundations Dashboard playbooks"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Le numéro de série est un indicateur du CMDB Data Foundations Dashboard. L'annale coche A (option mal libellée « CSDB ») : corrigé. (Fichier CIS-DF, question 94.)"
+  },
+  {
+    "id": "q-cis-95",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "Which data quality areas appear in the CMDB Health Dashboard? (Choose two.)",
+    "choix": [
+      "Missing CIs",
+      "Stale CIs",
+      "Duplicate CIs",
+      "Downgraded CIs",
+      "Upgraded CIs"
+    ],
+    "bonnes_reponses": [
+      1,
+      2
+    ],
+    "explication": "Périmés et doublons (Correctness). L'annale indique A et C ; « State CIs » est une coquille pour Stale : corrigé. (Fichier CIS-DF, question 95.)"
+  },
+  {
+    "id": "q-cis-96",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "Server class (60,000): Duplicate evaluates 60,000, Orphan 50,000. Why?",
+    "choix": [
+      "Duplicate has a CMDB Group",
+      "Duplicate has a Health Inclusion rule",
+      "Orphan has a Health Inclusion rule",
+      "Orphan has a CMDB Group"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Une Health Inclusion Rule restreint les CI évalués. (Fichier CIS-DF, question 96.)"
+  },
+  {
+    "id": "q-cis-97",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "cmdb-data-manager",
+    "question": "Class owners get tasks in My Work. Which tool generates them?",
+    "choix": [
+      "CMDB Data Manager",
+      "De-duplication templates",
+      "CMDB Health Dashboard"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Les politiques Data Manager créent ces tâches. L'annale indique C : corrigé. (Fichier CIS-DF, question 97.)"
+  },
+  {
+    "id": "q-cis-98",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "What keeps CMDB data volume manageable?",
+    "choix": [
+      "Scheduled jobs",
+      "Archive policies",
+      "Business rules"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Archiver les CI retirés. (Fichier CIS-DF, question 98.)"
+  },
+  {
+    "id": "q-cis-99",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "cmdb-health-dashboard",
+    "question": "What is needed to generate CMDB health scores?",
+    "choix": [
+      "Nothing, calculated by default",
+      "Install a CMDB health calculation plugin",
+      "Activate the CMDB Health Dashboard scheduled jobs"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Les scores sont calculés par des scheduled jobs à activer. (Fichier CIS-DF, question 99.)"
+  },
+  {
+    "id": "q-cis-100",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "To use class ownership from CI Class Manager in a Data Manager policy, which group field is set?",
+    "choix": [
+      "Change Group",
+      "Approval Group",
+      "Managed By Group",
+      "Support Group"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Managed by group = propriétaire de la classe. (Fichier CIS-DF, question 100.)"
+  },
+  {
+    "id": "q-cis-101",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-workspace",
+    "question": "Where in CMDB Workspace are IRE de-duplication tasks?",
+    "choix": [
+      "Important actions tile, Home tab",
+      "CMDB feature adoption tile, Insights tab",
+      "Total status tile, My Work tab"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "My Work. (Fichier CIS-DF, question 101.)"
+  },
+  {
+    "id": "q-cis-102",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Which policy type creates tasks where the assignee updates CI fields?",
+    "choix": [
+      "Compliance",
+      "Certification",
+      "Attestation",
+      "Audit"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Certification. (Fichier CIS-DF, question 102.)"
+  },
+  {
+    "id": "q-cis-105",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Which policy type automates tasks to validate that CIs exist?",
+    "choix": [
+      "Retire",
+      "Certification",
+      "Delete",
+      "Attestation"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "Attestation. (Fichier CIS-DF, question 105.)"
+  },
+  {
+    "id": "q-cis-106",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "cmdb-data-manager",
+    "question": "What is CMDB Data Manager for?",
+    "choix": [
+      "Encrypting archived records",
+      "Enforcing relationship rules",
+      "Automating archival and deletion based on retention policies"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Politiques de cycle de vie. (Fichier CIS-DF, question 106.)"
+  },
+  {
+    "id": "q-cis-107",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "cmdb-data-manager",
+    "question": "Where are Data Manager policies created, published and managed?",
+    "choix": [
+      "CMDB Workspace, Management tab",
+      "Service Operations Workspace",
+      "CMDB Workspace, CMDB 360 tab",
+      "CI Class Manager"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Onglet Management. (Fichier CIS-DF, question 107.)"
+  },
+  {
+    "id": "q-cis-108",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Short-lived CIs not discovered for a week have been retired. Next recommended action?",
+    "choix": [
+      "Create a delete policy",
+      "Create a business rule",
+      "Create a scheduled job"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Politique de suppression sur les CI retirés. (Fichier CIS-DF, question 108.)"
+  },
+  {
+    "id": "q-cis-109",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "How do Data Foundations Dashboard remediation playbooks help?",
+    "choix": [
+      "They install and fix issues automatically",
+      "They help analyze and fix issues",
+      "They track issues and output metrics"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Guides d'analyse et de correction, sans automatisme. (Fichier CIS-DF, question 109.)"
+  },
+  {
+    "id": "q-cis-110",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Which content does a playbook provide? (Choose two.)",
+    "choix": [
+      "Root cause",
+      "Automated remediations",
+      "Problem analysis",
+      "Problem overview"
+    ],
+    "bonnes_reponses": [
+      2,
+      3
+    ],
+    "explication": "Réponse de l'annale, à confirmer : d'autres supports citent aussi la cause racine. Jamais de correction automatique. (Fichier CIS-DF, question 110.)"
+  },
+  {
+    "id": "q-cis-111",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Benefits of Data Foundations Dashboard playbooks? (Choose two.)",
+    "choix": [
+      "Automated fix scripts",
+      "Insight into downstream impacts of weak metrics",
+      "Remediation options",
+      "Remediation templates"
+    ],
+    "bonnes_reponses": [
+      1,
+      2
+    ],
+    "explication": "Impacts et options de remédiation. (Fichier CIS-DF, question 111.)"
+  },
+  {
+    "id": "q-cis-112",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "cmdb-data-manager",
+    "question": "Which governance tool removes data that is no longer useful?",
+    "choix": [
+      "CI Class Manager",
+      "Data Foundations Dashboard",
+      "CMDB Data Manager",
+      "De-duplication templates",
+      "CMDB Health Dashboard"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Data Manager gère le cycle de vie. (Fichier CIS-DF, question 112.)"
+  },
+  {
+    "id": "q-cis-113",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "Which field drives the Staleness metric?",
+    "choix": [
+      "sys_updated_on",
+      "sys_created_on",
+      "last_modified",
+      "last_discovered",
+      "first_discovered"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Dernière mise à jour du CI. (Fichier CIS-DF, question 113.)"
+  },
+  {
+    "id": "q-cis-114",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Confirm that all data center servers exist: which policy type?",
+    "choix": [
+      "Attestation",
+      "Certification",
+      "Promotion",
+      "Verification"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Attestation. (Fichier CIS-DF, question 114.)"
+  },
+  {
+    "id": "q-cis-115",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "With baseline policies, what must a CI be before archive or delete?",
+    "choix": [
+      "Operational and in use",
+      "Critical",
+      "Retired / end of life",
+      "Inactive"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Seuls les CI retirés. (Fichier CIS-DF, question 115.)"
+  },
+  {
+    "id": "q-cis-116",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Confirm that CMDB servers really exist in the data center: which policy?",
+    "choix": [
+      "Attestation",
+      "Retire",
+      "Delete",
+      "Archive",
+      "Certification"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Attestation. (Fichier CIS-DF, question 116.)"
+  },
+  {
+    "id": "q-cis-119",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "trois-piliers",
+    "question": "How do Govern tools help manage CIs and service delivery? (Choose two.)",
+    "choix": [
+      "Lower hardware costs",
+      "Visibility and control",
+      "Integration choices",
+      "Better service management operations"
+    ],
+    "bonnes_reponses": [
+      1,
+      3
+    ],
+    "explication": "Gouvernance = confiance dans les données, utile à l'ITSM. (Fichier CIS-DF, question 119.)"
+  },
+  {
+    "id": "q-cis-120",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Which policy types can be created in Data Manager? (Choose two.)",
+    "choix": [
+      "Retire",
+      "Reconciliation",
+      "De-duplication",
+      "Archive"
+    ],
+    "bonnes_reponses": [
+      0,
+      3
+    ],
+    "explication": "Retire, Archive, Delete, Attestation, Certification. (Fichier CIS-DF, question 120.)"
+  },
+  {
+    "id": "q-cis-121",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "With Assignment type = User Group Field, which default groups can be chosen? (Choose two.)",
+    "choix": [
+      "Owned by Group",
+      "Assignment Group",
+      "Managed By Group",
+      "Support Group"
+    ],
+    "bonnes_reponses": [
+      2,
+      3
+    ],
+    "explication": "Managed by et Support. (Fichier CIS-DF, question 121.)"
+  },
+  {
+    "id": "q-cis-122",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "ccb-gouvernance",
+    "question": "Who ensures CI data accuracy and completeness and resolves discrepancies?",
+    "choix": [
+      "CMDB Architect",
+      "IT Asset Manager",
+      "Configuration Manager",
+      "Service Owner"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Configuration Manager. (Fichier CIS-DF, question 122.)"
+  },
+  {
+    "id": "q-cis-123",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Certification filter on cmdb_ci_server: OS contains Server OR OS contains Linux. Which are in scope? (Choose two.)",
+    "choix": [
+      "Linux CentOS",
+      "AIX",
+      "Windows Server 2022 Datacenter",
+      "Windows 2019 Datacenter"
+    ],
+    "bonnes_reponses": [
+      0,
+      2
+    ],
+    "explication": "« Windows 2019 Datacenter » ne contient pas « Server ». (Fichier CIS-DF, question 123.)"
+  },
+  {
+    "id": "q-cis-124",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "Which scorecard tracks CIs and classes missing key data?",
+    "choix": [
+      "Correctness",
+      "Completeness",
+      "Compliance"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Completeness. (Fichier CIS-DF, question 124.)"
+  },
+  {
+    "id": "q-cis-125",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "dedoublonnage-ci",
+    "question": "Remediate many similar de-duplication tasks in bulk?",
+    "choix": [
+      "Duplicate CI Remediator wizard",
+      "A custom background script",
+      "Manual tasks one by one",
+      "A de-duplication template"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "Template = traitement en masse. (Fichier CIS-DF, question 125.)"
+  },
+  {
+    "id": "q-cis-126",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "Define recommended fields and create tasks when Support or Managed by group is missing on Linux servers: which modules?",
+    "choix": [
+      "CMDB Workspace and Scheduled Jobs",
+      "TSO and Dynamic CI Groups",
+      "Dynamic CI Groups and CMDB Groups",
+      "CI Class Manager and Health Preferences"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "Champs recommandés (Class Manager) + tâches (Health Preferences). (Fichier CIS-DF, question 126.)"
+  },
+  {
+    "id": "q-cis-127",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "A report lists services without an owner. Which governance play prevents recurrence?",
+    "choix": [
+      "Default value on Service Owner",
+      "Make Owned by mandatory",
+      "Make Managed by mandatory on all CIs"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Rendre Owned by obligatoire sur les services. (Fichier CIS-DF, question 127.)"
+  },
+  {
+    "id": "q-cis-128",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "Default duration of the Staleness metric?",
+    "choix": [
+      "30 days",
+      "24 hours",
+      "7 days",
+      "60 days"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "60 jours par défaut (selon l'annale ; une infographie de la vidéo annonçait 30 jours). (Fichier CIS-DF, question 128.)"
+  },
+  {
+    "id": "q-cis-129",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "cmdb-health-dashboard",
+    "question": "How does a regional manager get a health score for regional CIs?",
+    "choix": [
+      "Enable Group scores by region",
+      "Customize scheduled jobs",
+      "Create Health-type CMDB groups by region"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Score par CMDB Group. (Fichier CIS-DF, question 129.)"
+  },
+  {
+    "id": "q-cis-130",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-workspace",
+    "question": "Which platform feature ensures CI data quality?",
+    "choix": [
+      "Data Quality scheduled job",
+      "CMDB Audit business rule",
+      "CMDB Workspace",
+      "Data Quality business rule"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "CMDB Workspace. (Fichier CIS-DF, question 130.)"
+  },
+  {
+    "id": "q-cis-131",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "Duplicate metric for Server shows 59,000/60,000. Scope?",
+    "choix": [
+      "1,000 records",
+      "60,000 records",
+      "59,000 Linux and 60,000 Windows",
+      "59,000 records"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Le dénominateur est le périmètre évalué. (Fichier CIS-DF, question 131.)"
+  },
+  {
+    "id": "q-cis-132",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "cmdb-health-dashboard",
+    "question": "How do you start using the CMDB Health Dashboard?",
+    "choix": [
+      "Download it from the Store",
+      "Nothing, active by default",
+      "Activate its scheduled jobs",
+      "Activate a system property"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Activer les scheduled jobs. (Fichier CIS-DF, question 132.)"
+  },
+  {
+    "id": "q-cis-133",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Which are Data Manager end-of-life policy types? (Choose two.)",
+    "choix": [
+      "Archive",
+      "Retire",
+      "Lost",
+      "Decommission",
+      "Disposed"
+    ],
+    "bonnes_reponses": [
+      0,
+      1
+    ],
+    "explication": "Retire, Archive (et Delete). (Fichier CIS-DF, question 133.)"
+  },
+  {
+    "id": "q-cis-134",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Hardware CIs miss serial numbers. Structured approach?",
+    "choix": [
+      "CI Class Manager",
+      "Service Graph Connectors",
+      "CMDB Data Foundations playbook"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Playbook dédié. (Fichier CIS-DF, question 134.)"
+  },
+  {
+    "id": "q-cis-135",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Delete and archive policies on New York servers: which life cycle state is affected?",
+    "choix": [
+      "Missing - Stolen",
+      "Inventory - Available",
+      "End of Life - Retired",
+      "Any state"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "CI retirés uniquement. (Fichier CIS-DF, question 135.)"
+  },
+  {
+    "id": "q-cis-136",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "ccb-gouvernance",
+    "question": "Most critical factor to operationalize the CMDB?",
+    "choix": [
+      "Load as much data as possible",
+      "Let teams edit freely",
+      "Clear governance and continuous health monitoring",
+      "Rely only on discovery"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Gouvernance + suivi de santé. (Fichier CIS-DF, question 136.)"
+  },
+  {
+    "id": "q-cis-137",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-workspace",
+    "question": "Where are Data Manager tasks reviewed and worked?",
+    "choix": [
+      "Health Dashboard > Duplicate CIs",
+      "CMDB Workspace > My Work",
+      "Health Dashboard > Audit",
+      "CMDB Workspace > Management"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "My Work. (Fichier CIS-DF, question 137.)"
+  },
+  {
+    "id": "q-cis-138",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Recommended field to assign policy tasks in line with the class group in CI Class Manager?",
+    "choix": [
+      "Managed by group",
+      "Change group",
+      "Approval group",
+      "Support group"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Managed by group. (Fichier CIS-DF, question 138.)"
+  },
+  {
+    "id": "q-cis-139",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Low Data Foundations scores: which actions improve health? (Choose two.)",
+    "choix": [
+      "Remove retired CIs",
+      "Focus on Critical and High priority metrics",
+      "Use exclusion rules to raise scores",
+      "Use the remediation playbooks"
+    ],
+    "bonnes_reponses": [
+      1,
+      3
+    ],
+    "explication": "Prioriser et suivre les playbooks ; pas maquiller les scores. (Fichier CIS-DF, question 139.)"
+  },
+  {
+    "id": "q-cis-140",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Most complete list of Data Manager policy types?",
+    "choix": [
+      "Delete, Attestation, Retire, Certification",
+      "Attestation, Retire, Certification",
+      "Archive, Delete",
+      "Retire, Archive, Attestation, Certification, Delete"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "Cinq types. (Fichier CIS-DF, question 140.)"
+  },
+  {
+    "id": "q-cis-141",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "Show only classes ready for management on the Health Dashboard: which feature?",
+    "choix": [
+      "Reconciliation Rules",
+      "Identification Rules",
+      "Data Refresh Rules",
+      "Health Inclusion Rules"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "Health Inclusion Rules. (Fichier CIS-DF, question 141.)"
+  },
+  {
+    "id": "q-cis-142",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "dedoublonnage-ci",
+    "question": "Duplicate CI Remediator, Main CI step: which criteria identify the main CI? (Choose two.)",
+    "choix": [
+      "Least related items",
+      "Most related items",
+      "Newest created",
+      "Oldest created"
+    ],
+    "bonnes_reponses": [
+      1,
+      3
+    ],
+    "explication": "Le plus ancien et le plus d'éléments liés. (Fichier CIS-DF, question 142.)"
+  },
+  {
+    "id": "q-cis-143",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Remove CIs from a class while keeping them restorable for a period: which policy?",
+    "choix": [
+      "Archive",
+      "Retire",
+      "Certification",
+      "Delete"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Archive. (Fichier CIS-DF, question 143.)"
+  },
+  {
+    "id": "q-cis-144",
+    "theme": "gouverner-exploiter",
+    "notion": "roles-cmdb",
+    "question": "Which roles configure or work Data Manager tasks? (Choose two.)",
+    "choix": [
+      "cmdb_dm_admin",
+      "data_manager_user",
+      "cmdb_dm_user",
+      "data_manager_admin"
+    ],
+    "bonnes_reponses": [
+      0,
+      2
+    ],
+    "explication": "cmdb_dm_admin configure, cmdb_dm_user traite les tâches. (Fichier CIS-DF, question 144.)"
+  },
+  {
+    "id": "q-cis-145",
+    "theme": "gouverner-exploiter",
+    "notion": "cycle-de-vie-life-cycle-stage",
+    "question": "Propagate a parent CI's Life Cycle Stage change to its children automatically: how?",
+    "choix": [
+      "A new CI class",
+      "A transform map",
+      "Data Manager life cycle automation"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Réponse de l'annale. (Fichier CIS-DF, question 145.)"
+  },
+  {
+    "id": "q-cis-146",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-workspace",
+    "question": "Which CMDB Workspace tabs give access to Data Manager policies? (Choose two.)",
+    "choix": [
+      "Home",
+      "My Work",
+      "CMDB 360",
+      "Management",
+      "Insights"
+    ],
+    "bonnes_reponses": [
+      0,
+      3
+    ],
+    "explication": "Home (raccourcis) et Management. (Fichier CIS-DF, question 146.)"
+  },
+  {
+    "id": "q-cis-147",
+    "theme": "cmdb-csdm",
+    "notion": "business-app-vs-app-service-vs-application",
+    "question": "Track GDPR or HIPAA compliance against CMDB objects: approach?",
+    "choix": [
+      "Associate compliance identifiers with CSDM objects",
+      "Create custom compliance identifiers",
+      "Request it through Service Catalog"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Utiliser les objets CSDM (Information Objects, Business Applications). (Fichier CIS-DF, question 147.)"
+  },
+  {
+    "id": "q-cis-148",
+    "theme": "gouverner-exploiter",
+    "notion": "cycle-de-vie-life-cycle-stage",
+    "question": "Life cycle sync is on. ITAM sets servers to Retired. Resulting CI Life Cycle Stage?",
+    "choix": [
+      "End of operation",
+      "Disposed",
+      "End of life"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Étape « End of Life », statut « Retired ». L'annale indique « End of operation », à confirmer. (Fichier CIS-DF, question 148.)"
+  },
+  {
+    "id": "q-cis-149",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "cmdb-data-manager",
+    "question": "Which use cases fit CMDB Data Manager? (Choose two.)",
+    "choix": [
+      "Verify all Seattle servers exist",
+      "Report duplicate London Linux servers",
+      "Find the most accurate RAM source",
+      "Retire computers not updated for 6 months"
+    ],
+    "bonnes_reponses": [
+      0,
+      3
+    ],
+    "explication": "Attestation et retrait ; les autres relèvent de Health et de la réconciliation. (Fichier CIS-DF, question 149.)"
+  },
+  {
+    "id": "q-cis-150",
+    "theme": "gouverner-exploiter",
+    "notion": "cycle-de-vie-life-cycle-stage",
+    "question": "Reverse sync choice: which setting makes the life cycle value change the legacy state?",
+    "choix": [
+      "false: legacy changes life cycle",
+      "true: life cycle changes legacy",
+      "true: legacy changes life cycle",
+      "false: life cycle changes legacy"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "true = le cycle de vie met à jour l'ancien statut. (Fichier CIS-DF, question 150.)"
+  },
+  {
+    "id": "q-cis-151",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "After fixing missing serial numbers with the playbook, the admin wants a monthly report to monitor them. Which play is this?",
+    "choix": [
+      "Data Governance",
+      "Fix",
+      "Analysis"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Suivre dans la durée = gouvernance ; Analysis cherche la cause, Fix corrige. (Fichier CIS-DF, question 151.)"
+  },
+  {
+    "id": "q-cis-153",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Retire operational CIs without owners older than one year: action in Data Manager?",
+    "choix": [
+      "Scheduled job",
+      "Policy",
+      "Business rule"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Une politique Data Manager (Retire). (Fichier CIS-DF, question 153.)"
+  },
+  {
+    "id": "q-cis-154",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "trois-piliers",
+    "question": "Which data foundation pillars minimize technical debt? (Choose two.)",
+    "choix": [
+      "Insight",
+      "Govern",
+      "Ingest",
+      "Plan"
+    ],
+    "bonnes_reponses": [
+      1,
+      2
+    ],
+    "explication": "Bien ingérer (IRE, connecteurs) et gouverner. Réponse de l'annale. (Fichier CIS-DF, question 154.)"
+  },
+  {
+    "id": "q-cis-156",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-workspace",
+    "question": "Where is a CMDB 360 saved query viewed and created in CMDB Workspace?",
+    "choix": [
+      "Saved queries window, Insights tab",
+      "CMDB Query Builder",
+      "Coverage window, CMDB 360 tab",
+      "Saved queries window, CMDB 360 tab"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "Onglet CMDB 360. (Fichier CIS-DF, question 156.)"
+  },
+  {
+    "id": "q-cis-157",
+    "theme": "gouverner-exploiter",
+    "notion": "application-service-methodes",
+    "question": "Data center move: how does Application Service mapping help Change Management?",
+    "choix": [
+      "Physical location of CIs",
+      "Which devices go offline first",
+      "Business impact of CIs"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Le mapping relie l'infrastructure aux services. (Fichier CIS-DF, question 157.)"
+  },
+  {
+    "id": "q-cis-158",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-workspace",
+    "question": "Where can an administrator run natural language queries?",
+    "choix": [
+      "CMDB Data Manager",
+      "CI Class Manager",
+      "CMDB Workspace",
+      "CMDB Health Dashboard"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Intelligent Search du CMDB Workspace. (Fichier CIS-DF, question 158.)"
+  },
+  {
+    "id": "q-cis-159",
+    "theme": "gouverner-exploiter",
+    "notion": "business-service-vs-technology-service",
+    "question": "Critical incident on the patient management system: which CSDM data identifies impacted users?",
+    "choix": [
+      "Incident history of similar CIs",
+      "Application Service environment",
+      "Service Offerings by department or location",
+      "Affected CIs list"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Les offerings sont souscrites par département ou site. (Fichier CIS-DF, question 159.)"
+  },
+  {
+    "id": "q-cis-160",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "outils-insight",
+    "question": "Where is the Unified Map opened?",
+    "choix": [
+      "CMDB Data Manager",
+      "CI Class Manager",
+      "CMDB Workspace"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Outil du CMDB Workspace. (Fichier CIS-DF, question 160.)"
+  },
+  {
+    "id": "q-cis-161",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "outils-insight",
+    "question": "Which filters does the Unified Map filter panel offer? (Choose two.)",
+    "choix": [
+      "Discovery source",
+      "CI type",
+      "Business criticality",
+      "Managed by group"
+    ],
+    "bonnes_reponses": [
+      0,
+      1
+    ],
+    "explication": "Layer, CI type, relationship type, discovery source. (Fichier CIS-DF, question 161.)"
+  },
+  {
+    "id": "q-cis-162",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "outils-insight",
+    "question": "Query Builder: Seattle databases connected to application services, with their incidents. Which actions? (Choose two.)",
+    "choix": [
+      "Add the Incident table from Non-CMDB Tables",
+      "Filter the database node on location = Seattle",
+      "Set relationships up to 2nd level",
+      "Add property columns to the service node"
+    ],
+    "bonnes_reponses": [
+      0,
+      1
+    ],
+    "explication": "Table Incident hors CMDB + filtre de site. (Fichier CIS-DF, question 162.)"
+  },
+  {
+    "id": "q-cis-163",
+    "theme": "configurer-cmdb",
+    "notion": "regles-reconciliation",
+    "question": "What must be true for CMDB 360 to report on CI data?",
+    "choix": [
+      "Reconciliation rules with priorities exist",
+      "Data comes from an authorized SGC",
+      "Data goes through the IRE",
+      "Discovery populates the data"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "CMDB 360 enregistre ce que l'IRE reçoit de chaque source. (Fichier CIS-DF, question 163.)"
+  },
+  {
+    "id": "q-cis-164",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "etapes-cmdb-fiable",
+    "question": "Key advantages of a good CMDB for Event Management? (Choose two.)",
+    "choix": [
+      "Alerts linked to knowledge articles",
+      "Mapped services show business impact of an alert",
+      "Alerts bound to specific CIs",
+      "Mapped services show consuming users"
+    ],
+    "bonnes_reponses": [
+      1,
+      2
+    ],
+    "explication": "Liaison alerte → CI → service. (Fichier CIS-DF, question 164.)"
+  },
+  {
+    "id": "q-cis-165",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Insights on how the CMDB is configured versus recommended practice?",
+    "choix": [
+      "CMDB Health Dashboard",
+      "CMDB Workspace",
+      "CMDB Data Manager",
+      "CMDB Data Foundations Dashboard"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "Il mesure l'écart aux bonnes pratiques. (Fichier CIS-DF, question 165.)"
+  },
+  {
+    "id": "q-cis-166",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "etapes-cmdb-fiable",
+    "question": "Value of the CMDB for security operations? (Choose two.)",
+    "choix": [
+      "Auto-resolves vulnerabilities",
+      "Identifies infrastructure with a vulnerability",
+      "Enables audits and attestations",
+      "Helps assess and remediate incidents"
+    ],
+    "bonnes_reponses": [
+      1,
+      3
+    ],
+    "explication": "Contexte des CI touchés pour évaluer et corriger. (Fichier CIS-DF, question 166.)"
+  },
+  {
+    "id": "q-cis-167",
+    "theme": "cmdb-csdm",
+    "notion": "attributs-critiques",
+    "question": "Healthy, service-aware CMDB: how is change management improved? (Choose two.)",
+    "choix": [
+      "Insight into potential impact",
+      "No downtime guaranteed",
+      "No human approval needed",
+      "Assignment group auto-populated to route changes"
+    ],
+    "bonnes_reponses": [
+      0,
+      3
+    ],
+    "explication": "Analyse d'impact + routage par groupes. (Fichier CIS-DF, question 167.)"
+  },
+  {
+    "id": "q-cis-168",
+    "theme": "configurer-cmdb",
+    "notion": "regles-reconciliation",
+    "question": "Why use CMDB 360 / Multisource CMDB?",
+    "choix": [
+      "To see CI attribute values from multiple sources",
+      "To ingest with Import Sets",
+      "To populate the CMDB",
+      "To ingest with SGCs"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Comparer les valeurs par source. (Fichier CIS-DF, question 168.)"
+  },
+  {
+    "id": "q-cis-169",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "outils-insight",
+    "question": "Extra capabilities of the Unified Map over the Service Mapping map? (Choose two.)",
+    "choix": [
+      "Number of levels can be changed",
+      "Shows an application and its host",
+      "Nodes can be filtered by preferences",
+      "Zoom in and out"
+    ],
+    "bonnes_reponses": [
+      0,
+      2
+    ],
+    "explication": "Niveaux et filtres ; le zoom existe partout. (Fichier CIS-DF, question 169.)"
+  },
+  {
+    "id": "q-cis-170",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "outils-insight",
+    "question": "Unified Map: which panel shows active incidents or problems for a CI?",
+    "choix": [
+      "Overview",
+      "Attributes",
+      "Related items",
+      "Application services"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Related items. (Fichier CIS-DF, question 170.)"
+  },
+  {
+    "id": "q-cis-171",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-workspace",
+    "question": "Which actions start from CMDB Workspace? (Choose two.)",
+    "choix": [
+      "Create a class",
+      "Run Discovery",
+      "Remediate duplicates",
+      "Create a certification policy"
+    ],
+    "bonnes_reponses": [
+      2,
+      3
+    ],
+    "explication": "Réponse de l'annale ; la création de classe passe aussi par le Workspace selon une autre annale (question 161 de la vidéo). (Fichier CIS-DF, question 171.)"
+  },
+  {
+    "id": "q-cis-172",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Benefit of the CMDB Data Foundations Dashboard?",
+    "choix": [
+      "Resolve certification tasks",
+      "Configure health metrics",
+      "Key metrics for decisions"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Il mesure et présente. (Fichier CIS-DF, question 172.)"
+  },
+  {
+    "id": "q-cis-173",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "outils-insight",
+    "question": "Query Builder: all operational CIs of one application service. Which steps?",
+    "choix": [
+      "Add Business App, App Service and CI; filter; relate; run",
+      "Add App Service and CI; relate them; filter on service name and operational status; run",
+      "Add App Service and CI; relate them; add status and name columns; run"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Deux classes, relation, filtres, exécution. Des colonnes ne filtrent pas. (Fichier CIS-DF, question 173.)"
+  },
+  {
+    "id": "q-cis-174",
+    "theme": "configurer-cmdb",
+    "notion": "regles-reconciliation",
+    "question": "Insights from CMDB 360 queries? (Choose two.)",
+    "choix": [
+      "Attribute gaps across sources",
+      "Unique CIs per source",
+      "Different attribute values across sources",
+      "Orphans per source",
+      "Duplicates per source"
+    ],
+    "bonnes_reponses": [
+      0,
+      2
+    ],
+    "explication": "Manques et divergences d'attributs entre sources. (Fichier CIS-DF, question 174.)"
+  },
+  {
+    "id": "q-cis-175",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Benefits of the CMDB Data Foundations Dashboard? (Choose two.)",
+    "choix": [
+      "Checks important data is valid and configured",
+      "Framework for custom metrics",
+      "Playbooks for remediation",
+      "Automated remediation"
+    ],
+    "bonnes_reponses": [
+      0,
+      2
+    ],
+    "explication": "Contrôle et guide. (Fichier CIS-DF, question 175.)"
+  },
+  {
+    "id": "q-cis-176",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "outils-insight",
+    "question": "Unified Map: which area shows active incidents and planned changes on the home node?",
+    "choix": [
+      "Map",
+      "Tool box",
+      "Content controls",
+      "Contextual side panel"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "Panneau latéral contextuel. (Fichier CIS-DF, question 176.)"
+  },
+  {
+    "id": "q-cis-177",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Where is the CMDB and CSDM Data Foundations Dashboard obtained?",
+    "choix": [
+      "Free on Innovation Lab",
+      "Active by default",
+      "Free on the ServiceNow Store",
+      "Paid on the Store"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Store, gratuit. (Fichier CIS-DF, question 177.)"
+  },
+  {
+    "id": "q-cis-178",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "outils-insight",
+    "question": "In CMDB Workspace, which tool shows how CIs are connected?",
+    "choix": [
+      "Relationship Map",
+      "Business Service Map",
+      "Unified Map"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Unified Map. (Fichier CIS-DF, question 178.)"
+  },
+  {
+    "id": "q-cis-179",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "outils-insight",
+    "question": "Query Builder: application services whose database has incidents, with all their infrastructure. Steps? (Choose two.)",
+    "choix": [
+      "CMDB Query with services and infrastructure",
+      "Service Mapping Query for database incidents",
+      "Service Mapping Query with non-CMDB tables",
+      "Add a non-CMDB table"
+    ],
+    "bonnes_reponses": [
+      0,
+      3
+    ],
+    "explication": "CMDB Query + table Incident. (Fichier CIS-DF, question 179.)"
+  },
+  {
+    "id": "q-cis-180",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "Where is task creation for orphan CIs configured?",
+    "choix": [
+      "System Properties",
+      "Health metrics",
+      "CI Class Manager",
+      "CMDB Health Dashboard"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Préférences des métriques de santé (Health Preferences / metrics). (Fichier CIS-DF, question 180.)"
+  },
+  {
+    "id": "q-cis-181",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-workspace",
+    "question": "Multisource CMDB is enabled. Which CMDB Workspace tab gets populated?",
+    "choix": [
+      "Insights",
+      "CMDB 360",
+      "Home",
+      "Management"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "CMDB 360. (Fichier CIS-DF, question 181.)"
+  },
+  {
+    "id": "q-cis-182",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Key benefit of the CMDB Data Foundations Dashboard?",
+    "choix": [
+      "Fixes all data issues",
+      "Visibility into CMDB health and quality",
+      "Removes the need for audits"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Visibilité. (Fichier CIS-DF, question 182.)"
+  },
+  {
+    "id": "q-cis-183",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "Three Server A duplicates created Jan 20, 21 and 22. After the Correctness job, which are flagged duplicates?",
+    "choix": [
+      "Jan 20 and Jan 22",
+      "Jan 21 and Jan 22",
+      "Jan 20 and Jan 21"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Le plus ancien est l'original ; les plus récents sont les doublons. (Fichier CIS-DF, question 183.)"
+  },
+  {
+    "id": "q-cis-184",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "Completeness KPI is low. How to measure only managed CIs?",
+    "choix": [
+      "Nothing, it covers the whole CMDB",
+      "Health inclusion rules on relevant classes",
+      "A business rule"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Health Inclusion Rules. (Fichier CIS-DF, question 184.)"
+  },
+  {
+    "id": "q-cis-185",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "How does a Data Foundations playbook help align with best practices?",
+    "choix": [
+      "Replaces the Health Dashboard",
+      "Integrates discovery tools",
+      "Step-by-step approach to improve data quality"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Démarche pas à pas. (Fichier CIS-DF, question 185.)"
+  },
+  {
+    "id": "q-cis-186",
+    "theme": "configurer-cmdb",
+    "notion": "regles-reconciliation",
+    "question": "Where is a CMDB 360 saved query created?",
+    "choix": [
+      "CI Class Manager",
+      "CMDB Reports",
+      "CMDB Workspace",
+      "CMDB Query Builder"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "Réponse de l'annale ; une autre annale cite la fenêtre Saved queries de l'onglet CMDB 360. (Fichier CIS-DF, question 186.)"
+  },
+  {
+    "id": "q-cis-187",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Which tool identifies CIs without serial numbers?",
+    "choix": [
+      "CSDM Data Foundations Dashboard",
+      "CMDB Data Foundations Dashboard",
+      "CMDB Data Manager",
+      "CI Class Manager"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Indicateur CMDB, pas CSDM. (Fichier CIS-DF, question 187.)"
+  },
+  {
+    "id": "q-cis-188",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "outils-insight",
+    "question": "Share a complex Query Builder query with another instance?",
+    "choix": [
+      "Export/Import XML",
+      "Export as report",
+      "Update set",
+      "Export from Query Builder, then import query"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "Query Builder a ses propres fonctions d'export et d'import. (Fichier CIS-DF, question 188.)"
+  },
+  {
+    "id": "q-cis-189",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "Which metrics are on the Correctness scorecard?",
+    "choix": [
+      "Recommended, Required",
+      "Audit",
+      "Duplicate, Orphan, Staleness"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Correctness. (Fichier CIS-DF, question 189.)"
+  },
+  {
+    "id": "q-cis-190",
+    "theme": "configurer-cmdb",
+    "notion": "regles-reconciliation",
+    "question": "How does CMDB 360 / Multisource help? (Choose two.)",
+    "choix": [
+      "Stores the last record from each source",
+      "Recomputes after a reconciliation rule change without a new load",
+      "Defines rules between changing source values",
+      "Assesses overall CMDB quality"
+    ],
+    "bonnes_reponses": [
+      0,
+      1
+    ],
+    "explication": "Valeurs conservées par source, recalcul immédiat. (Fichier CIS-DF, question 190.)"
+  },
+  {
+    "id": "q-cis-191",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "outils-insight",
+    "question": "How to keep Unified Map filter settings?",
+    "choix": [
+      "Save them as a preset",
+      "Reconfigure each time",
+      "Create a favorite"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Preset. (Fichier CIS-DF, question 191.)"
+  },
+  {
+    "id": "q-cis-192",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-workspace",
+    "question": "In Intelligent Search, what is the alternative to NLQ?",
+    "choix": [
+      "Go to Query Builder",
+      "Use conditional search",
+      "Assign important actions",
+      "Create report"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Recherche conditionnelle. (Fichier CIS-DF, question 192.)"
+  },
+  {
+    "id": "q-cis-193",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "Which Health metric best supports Data Manager retirement policies?",
+    "choix": [
+      "Audit",
+      "Recommended",
+      "Staleness",
+      "Orphan"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Les CI périmés sont candidats au retrait. (Fichier CIS-DF, question 193.)"
+  },
+  {
+    "id": "q-cis-194",
+    "theme": "cmdb-csdm",
+    "notion": "attributs-critiques",
+    "question": "Healthy, service-aware CMDB: how is incident management improved? (Choose two.)",
+    "choix": [
+      "See impact of an incident on a service",
+      "Create knowledge articles",
+      "Route incidents dynamically",
+      "Auto-resolve all incidents"
+    ],
+    "bonnes_reponses": [
+      0,
+      2
+    ],
+    "explication": "Impact + routage. (Fichier CIS-DF, question 194.)"
+  },
+  {
+    "id": "q-cis-195",
+    "theme": "configurer-cmdb",
+    "notion": "regles-reconciliation",
+    "question": "What does the CMDB 360 dashboard show? (Choose two.)",
+    "choix": [
+      "CIs entered via API",
+      "Number of discovery sources",
+      "CIs not reported by discovery sources",
+      "CIs entered manually"
+    ],
+    "bonnes_reponses": [
+      1,
+      2
+    ],
+    "explication": "Réponse de l'annale. (Fichier CIS-DF, question 195.)"
+  },
+  {
+    "id": "q-cis-196",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "Which audit type is allowed for the CMDB Compliance scorecard?",
+    "choix": [
+      "Compliance",
+      "Architecture",
+      "Desired State"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Audits de type Desired State. (Fichier CIS-DF, question 196.)"
+  },
+  {
+    "id": "q-cis-197",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "Ensure all Windows servers have more than 4 GB RAM: which Health metric?",
+    "choix": [
+      "Orphan",
+      "Recommended",
+      "Audit"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Une règle de valeur attendue = audit (Compliance). L'annale indique B (Recommended, qui ne vérifie que la présence d'un champ) : corrigé. (Fichier CIS-DF, question 197.)"
+  },
+  {
+    "id": "q-cis-198",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "dedoublonnage-ci",
+    "question": "Which CI field shows it is a duplicate?",
+    "choix": [
+      "Duplicate checkbox",
+      "Discovery Status = Duplicate",
+      "Duplicate Of populated"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Duplicate Of pointe vers le CI principal. (Fichier CIS-DF, question 198.)"
+  },
+  {
+    "id": "q-cis-199",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-workspace",
+    "question": "Which button appears with NLQ results spanning several tables?",
+    "choix": [
+      "View Unified Map",
+      "View Report",
+      "View Data Manager Policy",
+      "View in Query Builder"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "Ouvre la requête dans Query Builder. (Fichier CIS-DF, question 199.)"
+  },
+  {
+    "id": "q-cis-200",
+    "theme": "configurer-cmdb",
+    "notion": "regles-reconciliation",
+    "question": "What can CMDB 360 queries return? (Choose two.)",
+    "choix": [
+      "Attribute gaps across sources",
+      "Different values across sources",
+      "Duplicates across sources",
+      "Unique CIs per source"
+    ],
+    "bonnes_reponses": [
+      0,
+      1
+    ],
+    "explication": "Manques et divergences. (Fichier CIS-DF, question 200.)"
+  },
+  {
+    "id": "q-cis-201",
+    "theme": "cmdb-csdm",
+    "notion": "business-app-vs-app-service-vs-application",
+    "question": "Which use case requires Information Objects?",
+    "choix": [
+      "Events into incidents",
+      "Operational impact for consumers",
+      "Proactive case management",
+      "SecOps risk in Business Application context",
+      "Asset life cycle compliance"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "Les Information Objects (PII, PCI) servent à évaluer le risque. L'annale indique B, ce qui contredit l'autre annale : corrigé. (Fichier CIS-DF, question 201.)"
+  },
+  {
+    "id": "q-cis-202",
+    "theme": "cmdb-csdm",
+    "notion": "csdm-5-domaines",
+    "question": "Map production line monitoring systems: which CSDM 5 domain?",
+    "choix": [
+      "Build and Integration",
+      "Service Delivery (Manage Technical)",
+      "Service Consumption",
+      "Design and Planning",
+      "Foundation"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Services opérationnels. (Fichier CIS-DF, question 202.)"
+  },
+  {
+    "id": "q-cis-203",
+    "theme": "cmdb-csdm",
+    "notion": "business-app-vs-app-service-vs-application",
+    "question": "App with PII/PCI data: where in CSDM is audit information stored?",
+    "choix": [
+      "TSOs and Dynamic CI Groups",
+      "Business Applications and Information Objects",
+      "Customer Service Offerings and Databases"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Information Objects liés aux Business Applications. (Fichier CIS-DF, question 203.)"
+  },
+  {
+    "id": "q-cis-204",
+    "theme": "gouverner-exploiter",
+    "notion": "csdm-etapes-crawl-fly",
+    "question": "CMDB aligned to Walk stage: benefit?",
+    "choix": [
+      "Impact assessment on Business Services for incident, problem and change",
+      "Faster APM",
+      "OLA-based support stratification"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Réponse de l'annale. (Fichier CIS-DF, question 204.)"
+  },
+  {
+    "id": "q-cis-206",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Improve data quality against CSDM?",
+    "choix": [
+      "Default Health Dashboard",
+      "ServiceNow Health Scan",
+      "CSDM Data Foundations Dashboard"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Tableau de bord CSDM. (Fichier CIS-DF, question 206.)"
+  },
+  {
+    "id": "q-cis-207",
+    "theme": "gouverner-exploiter",
+    "notion": "business-service-vs-technology-service",
+    "question": "Server team wants a catalog item for infrastructure upgrades. Which role initiates it?",
+    "choix": [
+      "Enterprise Architecture",
+      "Technology Service Owners",
+      "Application Service Owners"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Propriétaire du service technique. (Fichier CIS-DF, question 207.)"
+  },
+  {
+    "id": "q-cis-208",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Benefits of monitoring the CMDB Data Foundations Dashboard? (Choose two.)",
+    "choix": [
+      "List of CIs failing audits",
+      "Metrics on CIs processed by the IRE",
+      "Metrics on active CIs updated in 90 days",
+      "All orphan CIs"
+    ],
+    "bonnes_reponses": [
+      1,
+      2
+    ],
+    "explication": "Indicateurs de fraîcheur et de passage par l'IRE. (Fichier CIS-DF, question 208.)"
+  },
+  {
+    "id": "q-cis-209",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Justifying the CMDB Data Foundations Dashboard? (Choose two.)",
+    "choix": [
+      "Track CMDB health over time",
+      "Actionable insights on quality and completeness",
+      "Detect and remove duplicates",
+      "Automate change approval"
+    ],
+    "bonnes_reponses": [
+      0,
+      1
+    ],
+    "explication": "Doublons : Health ; approbations : Change. (Fichier CIS-DF, question 209.)"
+  },
+  {
+    "id": "q-cis-210",
+    "theme": "gouverner-exploiter",
+    "notion": "business-service-vs-technology-service",
+    "question": "How does Change Management benefit from CSDM? (Choose two.)",
+    "choix": [
+      "Blackout windows",
+      "Root cause",
+      "Impact on services",
+      "Dynamic routing"
+    ],
+    "bonnes_reponses": [
+      2,
+      3
+    ],
+    "explication": "Impact et routage. L'annale indique A et C : corrigé, les périodes de gel ne viennent pas du CSDM. (Fichier CIS-DF, question 210.)"
+  },
+  {
+    "id": "q-cis-211",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "etapes-cmdb-fiable",
+    "question": "Business values of a CMDB? (Choose two.)",
+    "choix": [
+      "Financial data",
+      "Streamlined incident and change management",
+      "Operational resiliency",
+      "Automated relationship maintenance"
+    ],
+    "bonnes_reponses": [
+      1,
+      2
+    ],
+    "explication": "Les relations sont maintenues par Discovery / Service Mapping. (Fichier CIS-DF, question 211.)"
+  },
+  {
+    "id": "q-cis-212",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "VR / SIR context to estimate risk: which CSDM Data Foundations playbook?",
+    "choix": [
+      "Locations without parent",
+      "Product models without owners",
+      "Custom status values",
+      "Application Services with Business Application relationships"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "Relier service et application métier donne le contexte. (Fichier CIS-DF, question 212.)"
+  },
+  {
+    "id": "q-cis-213",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Services Have Owners Identified playbook: which plays? (Choose two.)",
+    "choix": [
+      "Govern Data",
+      "Fix Data",
+      "Report Data",
+      "Analyze Data"
+    ],
+    "bonnes_reponses": [
+      1,
+      3
+    ],
+    "explication": "Réponse de l'annale ; une autre annale cite aussi Govern. (Fichier CIS-DF, question 213.)"
+  },
+  {
+    "id": "q-cis-214",
+    "theme": "gouverner-exploiter",
+    "notion": "cycle-de-vie-life-cycle-stage",
+    "question": "Moving from legacy statuses to CSDM life cycle: which table can be modified?",
+    "choix": [
+      "life_cycle_stage",
+      "life_cycle_mapping",
+      "life_cycle_control",
+      "life_cycle_stage_status"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Réponse de cette annale ; une autre annale (vidéo) indique life_cycle_stage_status. À confirmer. (Fichier CIS-DF, question 214.)"
+  },
+  {
+    "id": "q-cis-215",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Unique Locations is low. Playbook process?",
+    "choix": [
+      "Review both, repoint CIs, delete duplicate",
+      "Keep the standard name and delete without checking",
+      "Keep both",
+      "Merge with Duplicate CI Remediator"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Les emplacements ne sont pas des CI. (Fichier CIS-DF, question 215.)"
+  },
+  {
+    "id": "q-cis-217",
+    "theme": "gouverner-exploiter",
+    "notion": "csdm-etapes-crawl-fly",
+    "question": "Prescribed CSDM rollout order?",
+    "choix": [
+      "Architecture, Business, Technical, Governance",
+      "Initiate, Plan, Execute, Deliver, Close",
+      "Foundation, Crawl, Walk, Run, Fly",
+      "Initial, Developing, Defined, Managed"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Foundation puis Crawl à Fly. (Fichier CIS-DF, question 217.)"
+  },
+  {
+    "id": "q-cis-218",
+    "theme": "cmdb-csdm",
+    "notion": "business-app-vs-app-service-vs-application",
+    "question": "Capture data types such as PII for business applications: which class?",
+    "choix": [
+      "API Component",
+      "Information Object",
+      "Business Capability",
+      "Data Classification"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Information Object. (Fichier CIS-DF, question 218.)"
+  },
+  {
+    "id": "q-cis-219",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "CSDM Data Foundations: which tab covers product models, locations and business units?",
+    "choix": [
+      "Fly",
+      "Crawl",
+      "Foundation",
+      "Run",
+      "Walk"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Données de base. (Fichier CIS-DF, question 219.)"
+  },
+  {
+    "id": "q-cis-220",
+    "theme": "gouverner-exploiter",
+    "notion": "csdm-etapes-crawl-fly",
+    "question": "Which CSDM stage maps Business Service Offerings to the Application Services they depend on?",
+    "choix": [
+      "Foundation",
+      "Fly",
+      "Run",
+      "Walk",
+      "Crawl"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Run ajoute les services métier. (Fichier CIS-DF, question 220.)"
+  },
+  {
+    "id": "q-cis-221",
+    "theme": "cmdb-csdm",
+    "notion": "csdm-5-domaines",
+    "question": "Enterprise Architect tracking capabilities: which CSDM 5 domain?",
+    "choix": [
+      "Build",
+      "Design and Planning",
+      "Service Delivery",
+      "Service Consumption",
+      "Foundation"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Business Capabilities = Design. (Fichier CIS-DF, question 221.)"
+  },
+  {
+    "id": "q-cis-225",
+    "theme": "cmdb-csdm",
+    "notion": "business-app-vs-app-service-vs-application",
+    "question": "Track regulated patient data and its link to Business Applications: CSDM recommendation?",
+    "choix": [
+      "Add fields on the Business Application",
+      "Classify each database with the DBAs",
+      "Create an Information Object and relate it to the Business Application"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Information Object. (Fichier CIS-DF, question 225.)"
+  },
+  {
+    "id": "q-cis-226",
+    "theme": "gouverner-exploiter",
+    "notion": "csdm-etapes-crawl-fly",
+    "question": "Which stakeholders decide on population in the Crawl stage?",
+    "choix": [
+      "Business Service Manager, Technology Service Owner",
+      "Application Owner, Application Service Owner",
+      "Customer Service Manager, Infrastructure Manager"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Crawl = applications et services applicatifs. (Fichier CIS-DF, question 226.)"
+  },
+  {
+    "id": "q-cis-227",
+    "theme": "cmdb-csdm",
+    "notion": "csdm-5-domaines",
+    "question": "Catalog item for doctors to book CT scans: which domain?",
+    "choix": [
+      "Foundation",
+      "Design",
+      "Service Delivery",
+      "Service Consumption (Sell/Consume)",
+      "Build"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "Catalogue = consommation. (Fichier CIS-DF, question 227.)"
+  },
+  {
+    "id": "q-cis-228",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Metrics on Technical Services and Technical Service Offerings alignment: which tab?",
+    "choix": [
+      "Crawl",
+      "Run",
+      "Walk",
+      "Fly"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Walk. (Fichier CIS-DF, question 228.)"
+  },
+  {
+    "id": "q-cis-229",
+    "theme": "cmdb-csdm",
+    "notion": "csdm-5-domaines",
+    "question": "Which tables build the Sell/Consume domain?",
+    "choix": [
+      "Business Capability, Information Object, Business Application",
+      "Business Service Offering, Business Service",
+      "Application Service, Technical Service, TSO"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Services et offerings métier. (Fichier CIS-DF, question 229.)"
+  },
+  {
+    "id": "q-cis-230",
+    "theme": "cmdb-csdm",
+    "notion": "business-app-vs-app-service-vs-application",
+    "question": "Model the ServiceNow Platform with Incident and Change as Business Applications?",
+    "choix": [
+      "All web-based; Incident and Change reference the platform",
+      "Platform = Platform Host; Incident and Change = Platform Applications referencing it",
+      "All web-based with Depends On relationships",
+      "Platform Host and Platform Applications with Depends On relationships"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Réponse de l'annale, à confirmer. (Fichier CIS-DF, question 230.)"
+  },
+  {
+    "id": "q-cis-231",
+    "theme": "cmdb-csdm",
+    "notion": "csdm-5-domaines",
+    "question": "Guidance on relating infrastructure CIs, Technical Service Offerings and Application Services: which CSDM domain?",
+    "choix": [
+      "Design and Planning",
+      "Service Consumption",
+      "Service Delivery (Manage Technical Services)",
+      "Build and Integration",
+      "Foundation"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Service Delivery. (Fichier CIS-DF, question 231.)"
+  },
+  {
+    "id": "q-cis-232",
+    "theme": "gouverner-exploiter",
+    "notion": "business-service-vs-technology-service",
+    "question": "Prioritize incidents on customer-facing services to limit revenue loss: which CSDM attribute?",
+    "choix": [
+      "CI assignment group",
+      "Incident affected CIs",
+      "Business Criticality on the Service Offering",
+      "Technical Service classification"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Business Criticality de l'offering. (Fichier CIS-DF, question 232.)"
+  },
+  {
+    "id": "q-cis-233",
+    "theme": "cmdb-csdm",
+    "notion": "csdm-5-domaines",
+    "question": "Who is involved in adding Design and Planning domain components? (Choose two.)",
+    "choix": [
+      "Application Service Owner",
+      "Enterprise Architect",
+      "Business Relationship Manager",
+      "Application Owner"
+    ],
+    "bonnes_reponses": [
+      1,
+      2
+    ],
+    "explication": "Le fichier se contredit (Enterprise Architect + Application Owner ici, Enterprise Architect + BRM dans sa question en double) ; retenu EA + BRM comme l'annale vidéo. À confirmer. (Fichier CIS-DF, question 233.)"
+  },
+  {
+    "id": "q-cis-234",
+    "theme": "cmdb-csdm",
+    "notion": "business-app-vs-app-service-vs-application",
+    "question": "What is the purpose of an Information Object?",
+    "choix": [
+      "General data on a group of CIs",
+      "Data exchanged between an API and an application",
+      "Logical data used by Business Applications"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Données logiques (PII, PCI) d'une Business Application. (Fichier CIS-DF, question 234.)"
+  },
+  {
+    "id": "q-cis-235",
+    "theme": "gouverner-exploiter",
+    "notion": "csdm-etapes-crawl-fly",
+    "question": "Use Technical Service Offerings to populate CI support groups: which CSDM stage?",
+    "choix": [
+      "Run",
+      "Walk",
+      "Foundation",
+      "Fly",
+      "Crawl"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Walk = services techniques et leurs offerings. (Fichier CIS-DF, question 235.)"
+  },
+  {
+    "id": "q-cis-236",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Guidance and playbooks for end-to-end service modeling quality?",
+    "choix": [
+      "CMDB Data Foundations Dashboard",
+      "Service Mapping Data Foundations Dashboard",
+      "CSDM Data Foundations Dashboard",
+      "CMDB Workspace"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Modélisation des services = CSDM. (Fichier CIS-DF, question 236.)"
+  },
+  {
+    "id": "q-cis-237",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Integrated Risk Management entity scoping: which relationships do the Run tab playbooks use? (Choose two.)",
+    "choix": [
+      "Business Applications related to Information Objects",
+      "Business Applications related to Application Services",
+      "Logical CIs related to Information Objects",
+      "Locations with parents"
+    ],
+    "bonnes_reponses": [
+      0,
+      1
+    ],
+    "explication": "Réponse de l'annale. (Fichier CIS-DF, question 237.)"
+  },
+  {
+    "id": "q-cis-238",
+    "theme": "gouverner-exploiter",
+    "notion": "business-service-vs-technology-service",
+    "question": "Which CSDM classes are used on the Incident form? (Choose two.)",
+    "choix": [
+      "Application Service",
+      "Service Offering",
+      "Business Application",
+      "Service Portfolio"
+    ],
+    "bonnes_reponses": [
+      0,
+      1
+    ],
+    "explication": "Service (Application Service) et Service Offering. (Fichier CIS-DF, question 238.)"
+  },
+  {
+    "id": "q-cis-239",
+    "theme": "cmdb-csdm",
+    "notion": "csdm-5-domaines",
+    "question": "A BRM implementing SPM to present offerings to business consumers: which domain?",
+    "choix": [
+      "Design and Planning",
+      "Service Consumption (Sell/Consume)",
+      "Service Delivery",
+      "Build and Integration"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Sell/Consume. (Fichier CIS-DF, question 239.)"
+  },
+  {
+    "id": "q-cis-240",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "etapes-cmdb-fiable",
+    "question": "How is the CMDB aligned to business processes? (Choose two.)",
+    "choix": [
+      "Lets CFO/CIO track licenses",
+      "Better decisions and operational efficiency",
+      "Extends service delivery to all departments",
+      "Central view of CIs and relationships"
+    ],
+    "bonnes_reponses": [
+      1,
+      3
+    ],
+    "explication": "Réponse de l'annale. (Fichier CIS-DF, question 240.)"
+  },
+  {
+    "id": "q-cis-241",
+    "theme": "cmdb-csdm",
+    "notion": "business-app-vs-app-service-vs-application",
+    "question": "After an acquisition, unify deployed applications: which CSDM record type?",
+    "choix": [
+      "Business Application",
+      "Application",
+      "Incident",
+      "Application Service"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Inventaire des applications métier. (Fichier CIS-DF, question 241.)"
+  },
+  {
+    "id": "q-cis-243",
+    "theme": "cmdb-csdm",
+    "notion": "business-app-vs-app-service-vs-application",
+    "question": "How do Business Application records drive business decisions?",
+    "choix": [
+      "Application rationalization",
+      "Impacted applications for a change",
+      "Application availability"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Rationalisation du portefeuille (APM). (Fichier CIS-DF, question 243.)"
+  },
+  {
+    "id": "q-cis-244",
+    "theme": "gouverner-exploiter",
+    "notion": "cycle-de-vie-life-cycle-stage",
+    "question": "Server life cycle stage set to End of Life: valid stage status values? (Choose two.)",
+    "choix": [
+      "Disposed",
+      "Donated",
+      "Charity",
+      "Broken"
+    ],
+    "bonnes_reponses": [
+      0,
+      1
+    ],
+    "explication": "Statuts de fin de vie, par exemple Disposed, Donated, Retired. (Fichier CIS-DF, question 244.)"
+  },
+  {
+    "id": "q-cis-245",
+    "theme": "gouverner-exploiter",
+    "notion": "dynamic-ci-group-synchro-groupes",
+    "question": "Groups defined on a Technical Service Offering sync to related CIs. Which? (Choose two.)",
+    "choix": [
+      "Managed by Group",
+      "Support Group",
+      "Approval Group",
+      "Owned by Group"
+    ],
+    "bonnes_reponses": [
+      0,
+      1
+    ],
+    "explication": "Managed by et Support (et Change). (Fichier CIS-DF, question 245.)"
+  },
+  {
+    "id": "q-cis-246",
+    "theme": "gouverner-exploiter",
+    "notion": "application-service-methodes",
+    "question": "How is an Application Service created with relationships to its infrastructure?",
+    "choix": [
+      "Agent Client Collector",
+      "Event Management",
+      "Discovery",
+      "Service Mapping"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "Service Mapping. (Fichier CIS-DF, question 246.)"
+  },
+  {
+    "id": "q-cis-247",
+    "theme": "cmdb-csdm",
+    "notion": "attributs-critiques",
+    "question": "Route a change on an application environment to the right group: which data?",
+    "choix": [
+      "Service subscriptions by user",
+      "Assignment group (Change Group) on the CI",
+      "Approval group of the Business Service Offering",
+      "Service Offering attribute"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Le groupe porté par le CI alimente l'affectation. (Fichier CIS-DF, question 247.)"
+  },
+  {
+    "id": "q-cis-248",
+    "theme": "cmdb-csdm",
+    "notion": "csdm-5-domaines",
+    "question": "Which are appropriate Business Capabilities to model? (Choose two.)",
+    "choix": [
+      "Securing PII",
+      "Providing IT support services",
+      "Managing financials",
+      "Compliance training"
+    ],
+    "bonnes_reponses": [
+      1,
+      2
+    ],
+    "explication": "Capacités = ce que l'entreprise doit savoir faire. Réponse de l'annale. (Fichier CIS-DF, question 248.)"
+  },
+  {
+    "id": "q-cis-250",
+    "theme": "cmdb-csdm",
+    "notion": "csdm-5-domaines",
+    "question": "Relocating software development resources through Change Management: which domain do these resources belong to?",
+    "choix": [
+      "Build",
+      "Service Delivery",
+      "Design",
+      "Foundation",
+      "Service Consumption"
+    ],
+    "bonnes_reponses": [
+      3
+    ],
+    "explication": "Personnes, sites, groupes : Foundation. (Fichier CIS-DF, question 250.)"
+  },
+  {
+    "id": "q-cis-319",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-workspace",
+    "question": "Where can an administrator run natural language queries?",
+    "choix": [
+      "CMDB Health Dashboard",
+      "CMDB Workspace",
+      "CMDB Data Manager",
+      "CI Class Manager"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Intelligent Search du Workspace. (Fichier CIS-DF, question 319.)"
+  },
+  {
+    "id": "q-cis-370",
+    "theme": "configurer-cmdb",
+    "notion": "ci-class-manager",
+    "question": "Document authoritative sources per principal class and identification attributes: which tool consolidates this?",
+    "choix": [
+      "CI Class Manager",
+      "CMDB Data Foundations Dashboard",
+      "CMDB Workspace",
+      "CMDB Data Manager"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Réconciliation et identification sont définies par classe. L'annale coche A et D pour une question à réponse unique : corrigé. (Fichier CIS-DF, question 370.)"
+  },
+  {
+    "id": "q-cis-372",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "integrationhub-etl",
+    "question": "What does IntegrationHub ETL provide for recurring third-party ingestion? (Choose two.)",
+    "choix": [
+      "Requires SQL and scripting",
+      "Native IRE integration",
+      "Guided extract, transform, load interface",
+      "Replaces Discovery and Service Mapping"
+    ],
+    "bonnes_reponses": [
+      1,
+      2
+    ],
+    "explication": "Assistant guidé et passage par l'IRE. (Fichier CIS-DF, question 372.)"
+  },
+  {
+    "id": "q-cis-374",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "cmdb-data-manager",
+    "question": "Which governance tool identifies and removes obsolete CIs systematically?",
+    "choix": [
+      "CMDB Health Dashboard",
+      "De-duplication Templates",
+      "CMDB Data Manager",
+      "Data Foundations Dashboard"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Data Manager. (Fichier CIS-DF, question 374.)"
+  },
+  {
+    "id": "q-cis-375",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "outils-insight",
+    "question": "How can the Windows team build CMDB group membership? (Choose two.)",
+    "choix": [
+      "Reconciliation rules",
+      "Encoded queries",
+      "Tag-based queries",
+      "Manual selection of CIs"
+    ],
+    "bonnes_reponses": [
+      1,
+      3
+    ],
+    "explication": "Requête encodée ou sélection manuelle (ou requête enregistrée). L'annale indique B et C : corrigé, d'après la question 19. (Fichier CIS-DF, question 375.)"
+  },
+  {
+    "id": "q-cis-376",
+    "theme": "configurer-cmdb",
+    "notion": "regles-reconciliation",
+    "question": "Which CMDB 360 capability helps refine how conflicting source values are resolved?",
+    "choix": [
+      "No more identification rules",
+      "Modify reconciliation rules and recompute with the full source history",
+      "Auto-archive CIs per quarter",
+      "Lock CIs to the top source"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Recalcul immédiat grâce à l'historique par source. (Fichier CIS-DF, question 376.)"
+  },
+  {
+    "id": "q-cis-400",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-workspace",
+    "question": "Which actions start directly from CMDB Workspace? (Choose two.)",
+    "choix": [
+      "Review and resolve IRE de-duplication tasks",
+      "Configure Data Manager policies",
+      "Create IRE rules without CI Class Manager",
+      "Auto-generate classes",
+      "Edit class hierarchies without CI Class Manager"
+    ],
+    "bonnes_reponses": [
+      0,
+      1
+    ],
+    "explication": "Dédoublonnage et politiques Data Manager. (Fichier CIS-DF, question 400.)"
+  },
+  {
+    "id": "q-cis-401",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Confirm production equipment CIs exist on the factory floor: which policy?",
+    "choix": [
+      "Life Cycle Management",
+      "Compliance",
+      "Attestation",
+      "Certification"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Attestation. (Fichier CIS-DF, question 401.)"
+  },
+  {
+    "id": "q-cis-402",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "trois-piliers",
+    "question": "What do Govern pillar tools provide? (Choose two.)",
+    "choix": [
+      "De-duplication templates and Now Assist for duplicates",
+      "Auto-populate all attributes",
+      "Remove need for ITSM processes",
+      "Scorecards for completeness, compliance and correctness"
+    ],
+    "bonnes_reponses": [
+      0,
+      3
+    ],
+    "explication": "Dédoublonnage et scores de santé. (Fichier CIS-DF, question 402.)"
+  },
+  {
+    "id": "q-cis-403",
+    "theme": "gouverner-exploiter",
+    "notion": "dynamic-ci-group-synchro-groupes",
+    "question": "A Technical Service Offering is linked to a Dynamic CI Group of Denver servers. Which groups sync to the CIs? (Choose three.)",
+    "choix": [
+      "Managed by group",
+      "Approval group",
+      "CMDB group",
+      "Technical approval group",
+      "Change group",
+      "Support group"
+    ],
+    "bonnes_reponses": [
+      0,
+      4,
+      5
+    ],
+    "explication": "Managed by, Change, Support. (Fichier CIS-DF, question 403.)"
+  },
+  {
+    "id": "q-cis-404",
+    "theme": "cmdb-csdm",
+    "notion": "hierarchie-classes",
+    "question": "The IRE moves a record from cmdb_ci_win_server to cmdb_ci_computer. Which process?",
+    "choix": [
+      "Class Change",
+      "Class Downgrade",
+      "Class Upgrade",
+      "Class Switch"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Vers un ancêtre = Downgrade. (Fichier CIS-DF, question 404.)"
+  },
+  {
+    "id": "q-cis-405",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Assignment type = User Group Field: which groups can be selected? (Choose two.)",
+    "choix": [
+      "Change Group",
+      "Approval Group",
+      "Owned by Group",
+      "Assignment Group"
+    ],
+    "bonnes_reponses": [
+      0,
+      3
+    ],
+    "explication": "Réponse de l'annale, à confirmer : le champ assignment_group du CI s'affiche « Change Group ». La question 121 cite Managed by et Support. (Fichier CIS-DF, question 405.)"
+  },
+  {
+    "id": "q-cis-406",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "dedoublonnage-ci",
+    "question": "Evaluate each duplicate pair individually (merge, keep values, delete): which tool?",
+    "choix": [
+      "CI Class Manager identification rules",
+      "Duplicate CI Remediator",
+      "De-duplication Templates",
+      "Correctness scorecard"
+    ],
+    "bonnes_reponses": [
+      1
+    ],
+    "explication": "Remediator = au cas par cas ; templates = en masse. (Fichier CIS-DF, question 406.)"
+  },
+  {
+    "id": "q-cis-407",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "What does a Data Foundations remediation playbook contain? (Choose two.)",
+    "choix": [
+      "Automated remediations",
+      "Executive summary",
+      "Root cause",
+      "Remediation plays"
+    ],
+    "bonnes_reponses": [
+      2,
+      3
+    ],
+    "explication": "Cause racine et plays de remédiation ; rien d'automatique. (Fichier CIS-DF, question 407.)"
+  },
+  {
+    "id": "q-cis-408",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Certification filter: OS contains Server OR OS contains Windows. Which are affected? (Choose two.)",
+    "choix": [
+      "Windows Server 2025/2022, Windows 10/11, or any OS containing Server",
+      "Same list joined with AND",
+      "OS containing Server AND Windows",
+      "OS containing Server OR Windows"
+    ],
+    "bonnes_reponses": [
+      0,
+      3
+    ],
+    "explication": "Un OU logique : l'un ou l'autre texte suffit. (Fichier CIS-DF, question 408.)"
+  },
+  {
+    "id": "q-cis-409",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-health-trois-indicateurs",
+    "question": "Which scorecard tracks CIs missing required or recommended fields?",
+    "choix": [
+      "Correctness",
+      "Compliance",
+      "Completeness"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Completeness. (Fichier CIS-DF, question 409.)"
+  },
+  {
+    "id": "q-cis-410",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "Metrics on product models with owners, locations with parents and CI status values?",
+    "choix": [
+      "CSDM Data Foundations Dashboard, Foundation tab",
+      "CI Class Manager, Health tab",
+      "CMDB CI Class Models app",
+      "CMDB Workspace, Data Manager"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Onglet Foundation. (Fichier CIS-DF, question 410.)"
+  },
+  {
+    "id": "q-cis-411",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "etapes-cmdb-fiable",
+    "question": "Primary value of CMDB data in security operations? (Choose two.)",
+    "choix": [
+      "Replaces audits",
+      "Visibility into service dependencies for threat assessment",
+      "Auto-resolves vulnerabilities",
+      "Visibility of CIs and dependencies to assess incident impact"
+    ],
+    "bonnes_reponses": [
+      1,
+      3
+    ],
+    "explication": "Contexte et dépendances. (Fichier CIS-DF, question 411.)"
+  },
+  {
+    "id": "q-cis-412",
+    "theme": "gouverner-exploiter",
+    "notion": "data-manager-politiques",
+    "question": "Which policy types can be created in Data Manager? (Choose two.)",
+    "choix": [
+      "Delete",
+      "Audit",
+      "Compliance",
+      "Reconciliation",
+      "Certification"
+    ],
+    "bonnes_reponses": [
+      0,
+      4
+    ],
+    "explication": "Delete, Certification (et Retire, Archive, Attestation). (Fichier CIS-DF, question 412.)"
+  },
+  {
+    "id": "q-cis-414",
+    "theme": "gouverner-exploiter",
+    "notion": "cmdb-workspace",
+    "question": "Where is the NLQ feature accessed?",
+    "choix": [
+      "Health Dashboard Compliance scorecard",
+      "Identification Rule tab",
+      "Intelligent Search in CMDB Workspace",
+      "CMDB Data Manager"
+    ],
+    "bonnes_reponses": [
+      2
+    ],
+    "explication": "Intelligent Search. (Fichier CIS-DF, question 414.)"
+  },
+  {
+    "id": "q-cis-415",
+    "theme": "cmdb-construire-exploiter",
+    "notion": "dedoublonnage-ci",
+    "question": "Many duplicates across classes, scalable approach with little manual work?",
+    "choix": [
+      "De-duplication templates by class, run on schedule",
+      "Stronger rules then manual deletion",
+      "Duplicate CI Remediator one by one",
+      "Data refresh rule"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Templates = traitement en masse. (Fichier CIS-DF, question 415.)"
+  },
+  {
+    "id": "q-cis-416",
+    "theme": "gouverner-exploiter",
+    "notion": "data-foundations-dashboard",
+    "question": "At which CSDM stage do Business Applications and Application Services metrics belong?",
+    "choix": [
+      "Crawl",
+      "Walk",
+      "Run",
+      "Fly"
+    ],
+    "bonnes_reponses": [
+      0
+    ],
+    "explication": "Crawl = Business Applications + Application Services. L'annale indique Run : corrigé. (Fichier CIS-DF, question 416.)"
   }
 ]

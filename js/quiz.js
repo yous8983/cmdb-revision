@@ -6,7 +6,9 @@
   var state = null;
 
   var EXAM = '__annales';
+  var CIS = '__cis';
   function isExam(q) { return q.id.indexOf('q-exam-') === 0; }
+  function isCis(q) { return q.id.indexOf('q-cis-') === 0; }
 
   function shuffle(arr) {
     var a = arr.slice();
@@ -37,7 +39,9 @@
     var select = el('select', { id: 'quiz-theme', 'aria-label': 'Thème du quiz' });
     select.appendChild(el('option', { value: '' }, 'Tous les thèmes (' + data.questions.length + ')'));
     var nExam = data.questions.filter(isExam).length;
-    if (nExam) select.appendChild(el('option', { value: EXAM }, 'Annales CIS-DF, toutes les questions d\'examen (' + nExam + ')'));
+    var nCis = data.questions.filter(isCis).length;
+    if (nCis) select.appendChild(el('option', { value: CIS }, 'Fichier CIS-DF, 416 questions sans doublons (' + nCis + ')'));
+    if (nExam) select.appendChild(el('option', { value: EXAM }, 'Annales CIS-DF de la vidéo (' + nExam + ')'));
     data.themes.forEach(function (t) {
       var n = data.questions.filter(function (q) { return q.theme === t.id; }).length;
       if (n) select.appendChild(el('option', { value: t.id }, t.titre + ' (' + n + ')'));
@@ -67,6 +71,7 @@
   function begin(root, themeId, n, mode) {
     var pool = window.App.data.questions.filter(function (q) {
       if (themeId === EXAM) return isExam(q);
+      if (themeId === CIS) return isCis(q);
       return !themeId || q.theme === themeId;
     });
     if (mode === 'wrong') {

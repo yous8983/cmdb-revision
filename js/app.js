@@ -227,7 +227,7 @@
       var hist = el('div', { class: 'card' }, [el('h3', null, 'Derniers quiz')]);
       hist.appendChild(list(p.quizzes.slice(-5).reverse().map(function (z) {
         var d = new Date(z.date);
-        return d.toLocaleDateString('fr-FR') + ' — ' + (z.theme === 'tous' ? 'Tous les thèmes' : z.theme === '__annales' ? 'Annales CIS-DF' : themeTitle(z.theme)) + ' : ' + z.score + '/' + z.total;
+        return d.toLocaleDateString('fr-FR') + ' — ' + (z.theme === 'tous' ? 'Tous les thèmes' : z.theme === '__annales' ? 'Annales CIS-DF (vidéo)' : z.theme === '__cis' ? 'Fichier CIS-DF' : themeTitle(z.theme)) + ' : ' + z.score + '/' + z.total;
       })));
       root.appendChild(hist);
     }
