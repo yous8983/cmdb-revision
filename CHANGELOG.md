@@ -1,5 +1,10 @@
 # Changelog
 
+## [v16] – 2026-12-30
+- Fichier CIS-DF : les bonnes réponses suivent les choix surlignés du PDF (questions 1 à 200), pas le champ « Answer ». 4 changements : 55 (Discovery + Service Mapping), 101 (Home → Important actions), 144 (data_manager_admin / data_manager_user), 186 (CMDB Workspace). Exception signalée : 95 (Stale + Duplicate retenus).
+- Questions 201 à 416 : pas de surlignage dans le PDF, réponses vérifiées une à une (le champ « Answer » n'est qu'une indication).
+- CACHE_VERSION → 16.
+
 ## [v15] – 2026-12-30
 - Fichier d'annales CIS-DF (ExamHeist, 416 questions) intégré : 254 questions uniques (ids q-cis-N), en anglais reformulé, explication en français. Non repris : 17 questions glisser-déposer ou zone à cliquer sans texte exploitable, et ~145 doublons (le fichier répète ses questions à partir de la n° 251, souvent avec une réponse tronquée).
 - Réponses du fichier corrigées et signalées : 1, 56, 79, 88, 94, 95, 97, 197, 201, 210, 370, 375, 416 ; à confirmer : 110, 148, 214, 230, 233, 405.
