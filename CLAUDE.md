@@ -90,7 +90,7 @@ CHANGELOG.md            historique des contenus et versions
 
 1. **Version examen, sans analogie** (décision du 28/12/2026) : les analogies ne sont plus affichées (fiches, flashcards, quiz). Les champs `analogie` / `analogie_fil_rouge` existants restent dans les JSON mais sont facultatifs ; n'en ajoutez plus.
 2. **Priorité aux pièges d'examen** : chaque notion liste ses `pieges_examen` (distinctions entre outils et notions voisines).
-3. **Questions d'annales reformulées, en anglais** (énoncé et choix, comme à l'examen ; explication en français) : jamais recopiées mot pour mot ; réponses vérifiées, et toute réponse d'annale douteuse corrigée et signalée dans l'explication.
+3. **Toutes les questions du quiz en anglais** (format examen, « Choose two… » si plusieurs réponses). **Questions d'annales reformulées** (énoncé et choix, comme à l'examen ; explication en français) : jamais recopiées mot pour mot ; réponses vérifiées, et toute réponse d'annale douteuse corrigée et signalée dans l'explication.
 4. **Explications courtes** : pourquoi la bonne réponse est juste, et pourquoi le piège principal est faux.
 5. **Ne rien inventer.** Le contenu provient uniquement des captures / sources fournies. Si une information manque ou est ambiguë, le signaler explicitement (dans la réponse à l'utilisateur et, si utile, `"source": "… — info manquante : …"`), ne pas combler par supposition.
 6. **Noms techniques ServiceNow en anglais**, expliqués en français (ex. « *Identification and Reconciliation Engine* (IRE) — moteur qui… »).

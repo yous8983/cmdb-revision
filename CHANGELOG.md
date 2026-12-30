@@ -1,5 +1,10 @@
 # Changelog
 
+## [v13] – 2026-12-30
+- Les 135 questions d'origine passent aussi en anglais (énoncé et choix, format examen : « Choose two/three… » quand plusieurs réponses). Ordre des réponses inchangé. Explications, fiches et interface restent en français.
+- Les 238 questions du quiz sont désormais en anglais.
+- CACHE_VERSION → 13.
+
 ## [v12] – 2026-12-28
 - Questions d'annales (q-exam-*, 103) en anglais comme à l'examen : énoncés et choix reformulés en anglais, ordre des réponses inchangé. Explications, fiches et interface restent en français.
 - CACHE_VERSION → 12.

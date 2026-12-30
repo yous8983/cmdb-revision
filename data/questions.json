@@ -3,12 +3,12 @@
     "id": "q-plateforme-interface-schema-1",
     "theme": "plateforme-servicenow",
     "notion": "plateforme-interface-schema",
-    "question": "Sur quoi l'interface utilisateur web configurable de ServiceNow est-elle construite ?",
+    "question": "What is the configurable ServiceNow web user interface built on?",
     "choix": [
-      "Un schéma de données flexible",
-      "Un fichier de configuration par utilisateur",
-      "Une base de données figée par client",
-      "Un CDN externe"
+      "A flexible data schema",
+      "A per-user configuration file",
+      "A fixed per-customer database",
+      "An external CDN"
     ],
     "bonnes_reponses": [
       0
@@ -20,12 +20,12 @@
     "id": "q-plateforme-interface-schema-2",
     "theme": "plateforme-servicenow",
     "notion": "plateforme-interface-schema",
-    "question": "Quels qualificatifs le cours associe-t-il à chaque couche ? (plusieurs réponses)",
+    "question": "Which descriptions apply to each platform layer? (Choose two.)",
     "choix": [
-      "Interface web « configurable »",
-      "Schéma de données « flexible »",
-      "Interface web « figée »",
-      "Schéma de données « propriétaire du client »"
+      "\"Configurable\" web interface",
+      "\"Flexible\" data schema",
+      "\"Fixed\" web interface",
+      "\"Customer-owned\" data schema"
     ],
     "bonnes_reponses": [
       0,
@@ -38,12 +38,12 @@
     "id": "q-csdm-foundation-vs-infrastructure-1",
     "theme": "cmdb-csdm",
     "notion": "csdm-foundation-vs-infrastructure",
-    "question": "À quoi sert le modèle de données (CSDM) selon le cours ? (plusieurs réponses)",
+    "question": "What is the CSDM data model used for? (Choose two.)",
     "choix": [
-      "Déterminer où enregistrer les éléments dans la CMDB",
-      "Identifier les relations importantes pour apporter de la valeur métier",
-      "Remplacer Discovery pour collecter les CI",
-      "Calculer le coût des assets"
+      "Deciding where to store items in the CMDB",
+      "Identifying the relationships that deliver business value",
+      "Replacing Discovery to collect CIs",
+      "Calculating asset costs"
     ],
     "bonnes_reponses": [
       0,
@@ -56,12 +56,12 @@
     "id": "q-csdm-foundation-vs-infrastructure-2",
     "theme": "cmdb-csdm",
     "notion": "csdm-foundation-vs-infrastructure",
-    "question": "Comment les Infrastructure Data sont-elles liées aux Foundation Data sur le schéma CMDB / CSDM ?",
+    "question": "In the CMDB / CSDM schema, how is Infrastructure Data linked to Foundation Data?",
     "choix": [
-      "Par des références (references)",
-      "Par des relations CI (relationships)",
-      "Par héritage de classe",
-      "Elles ne sont pas liées"
+      "Through references",
+      "Through CI relationships",
+      "Through class inheritance",
+      "They are not linked"
     ],
     "bonnes_reponses": [
       0
@@ -73,7 +73,7 @@
     "id": "q-csdm-foundation-vs-infrastructure-3",
     "theme": "cmdb-csdm",
     "notion": "csdm-foundation-vs-infrastructure",
-    "question": "Lesquels font partie des Foundation Data ? (plusieurs réponses)",
+    "question": "Which are Foundation Data? (Choose three.)",
     "choix": [
       "Locations",
       "Users",
@@ -93,7 +93,7 @@
     "id": "q-csdm-5-domaines-1",
     "theme": "cmdb-csdm",
     "notion": "csdm-5-domaines",
-    "question": "Dans le CSDM 5, dans quel domaine se trouve la Business Application ?",
+    "question": "In CSDM 5, which domain contains the Business Application?",
     "choix": [
       "Design & Planning",
       "Service Delivery",
@@ -110,7 +110,7 @@
     "id": "q-csdm-5-domaines-2",
     "theme": "cmdb-csdm",
     "notion": "csdm-5-domaines",
-    "question": "Quels éléments appartiennent au domaine Service Consumption ? (plusieurs réponses)",
+    "question": "Which items belong to the Service Consumption domain? (Choose three.)",
     "choix": [
       "Business Service",
       "Business Offering",
@@ -130,12 +130,12 @@
     "id": "q-csdm-5-domaines-3",
     "theme": "cmdb-csdm",
     "notion": "csdm-5-domaines",
-    "question": "Dans la légende du diagramme CSDM 5, que représente une flèche en pointillé ?",
+    "question": "In the CSDM 5 diagram legend, what does a dashed arrow represent?",
     "choix": [
-      "Une référence (Reference)",
-      "Une relation (Relationship)",
-      "Un héritage de classe",
-      "Un flux de données temps réel"
+      "A reference",
+      "A relationship",
+      "Class inheritance",
+      "A real-time data flow"
     ],
     "bonnes_reponses": [
       0
@@ -147,7 +147,7 @@
     "id": "q-business-app-vs-app-service-vs-application-1",
     "theme": "cmdb-csdm",
     "notion": "business-app-vs-app-service-vs-application",
-    "question": "Quel élément représente TOUS les environnements (Dev, Test, Prod) fournissant une fonction métier ?",
+    "question": "Which item represents ALL environments (Dev, Test, Prod) delivering a business function?",
     "choix": [
       "Business Application",
       "Application Service",
@@ -164,7 +164,7 @@
     "id": "q-business-app-vs-app-service-vs-application-2",
     "theme": "cmdb-csdm",
     "notion": "business-app-vs-app-service-vs-application",
-    "question": "Quelle est la classe CMDB d'un Application Service ?",
+    "question": "What is the CMDB class of an Application Service?",
     "choix": [
       "cmdb_ci_service_auto",
       "cmdb_ci_business_app",
@@ -181,7 +181,7 @@
     "id": "q-business-app-vs-app-service-vs-application-3",
     "theme": "cmdb-csdm",
     "notion": "business-app-vs-app-service-vs-application",
-    "question": "Quel élément fait le pont entre la couche technique et la couche métier et peut modéliser des microservices par des relations parent/enfant ?",
+    "question": "Which item bridges the technical and business layers and can model microservices through parent/child relationships?",
     "choix": [
       "Application Service",
       "Business Application",
@@ -198,12 +198,12 @@
     "id": "q-hierarchie-classes-1",
     "theme": "cmdb-csdm",
     "notion": "hierarchie-classes",
-    "question": "Dans la hiérarchie Configuration Item > Hardware > Computer > Server > Windows Server, quelle affirmation est vraie ?",
+    "question": "In the hierarchy Configuration Item > Hardware > Computer > Server > Windows Server, which statement is true?",
     "choix": [
-      "Server est le parent de Windows Server",
-      "Windows Server est le parent de Server",
-      "Computer est un enfant de Server",
-      "Hardware est un enfant de Computer"
+      "Server is the parent of Windows Server",
+      "Windows Server is the parent of Server",
+      "Computer is a child of Server",
+      "Hardware is a child of Computer"
     ],
     "bonnes_reponses": [
       0
@@ -215,7 +215,7 @@
     "id": "q-hierarchie-classes-2",
     "theme": "cmdb-csdm",
     "notion": "hierarchie-classes",
-    "question": "Avec quels outils peut-on visualiser la structure des classes ? (plusieurs réponses)",
+    "question": "Which tools show the class structure? (Choose two.)",
     "choix": [
       "CI Class Manager",
       "Schema map",
@@ -233,12 +233,12 @@
     "id": "q-hierarchie-classes-3",
     "theme": "cmdb-csdm",
     "notion": "hierarchie-classes",
-    "question": "Quelle est la bonne pratique recommandée pour les classes ?",
+    "question": "What is the recommended practice for classes?",
     "choix": [
-      "Garder des classes simples et utiliser les classes de base ServiceNow",
-      "Créer une classe par type de matériel acheté",
-      "Éviter toute sous-classe",
-      "Mettre tous les CI dans cmdb_ci"
+      "Keep classes simple and use the ServiceNow base classes",
+      "Create one class per purchased hardware type",
+      "Avoid any subclass",
+      "Put every CI in cmdb_ci"
     ],
     "bonnes_reponses": [
       0
@@ -250,7 +250,7 @@
     "id": "q-hierarchie-classes-4",
     "theme": "cmdb-csdm",
     "notion": "hierarchie-classes",
-    "question": "Quelles classes sont des enfants directs de Hardware [cmdb_ci_hardware] dans la structure type du cours ? (plusieurs réponses)",
+    "question": "Which classes are direct children of Hardware [cmdb_ci_hardware] in the standard structure? (Choose two.)",
     "choix": [
       "Network Gear [cmdb_ci_netgear]",
       "Computer [cmdb_ci_computer]",
@@ -268,7 +268,7 @@
     "id": "q-references-cmdb-ci-1",
     "theme": "cmdb-csdm",
     "notion": "references-cmdb-ci",
-    "question": "Quels champs de cmdb_ci font référence à sys_user_group ? (plusieurs réponses)",
+    "question": "Which cmdb_ci fields reference sys_user_group? (Choose all that apply.)",
     "choix": [
       "Support group",
       "Assignment group",
@@ -288,7 +288,7 @@
     "id": "q-references-cmdb-ci-2",
     "theme": "cmdb-csdm",
     "notion": "references-cmdb-ci",
-    "question": "Vers quelle table pointent les champs Company, Manufacturer et Vendor d'un CI ?",
+    "question": "Which table do the Company, Manufacturer and Vendor fields of a CI point to?",
     "choix": [
       "core_company",
       "sys_user_group",
@@ -305,7 +305,7 @@
     "id": "q-references-cmdb-ci-3",
     "theme": "cmdb-csdm",
     "notion": "references-cmdb-ci",
-    "question": "Quelle table est référencée par le champ Asset d'un CI ?",
+    "question": "Which table does the Asset field of a CI reference?",
     "choix": [
       "alm_asset",
       "cmdb_model",
@@ -322,7 +322,7 @@
     "id": "q-foundation-data-relations-1",
     "theme": "cmdb-csdm",
     "notion": "foundation-data-relations",
-    "question": "Quelle table stocke l'appartenance d'un utilisateur à un groupe ?",
+    "question": "Which table stores a user's group membership?",
     "choix": [
       "sys_user_grmember",
       "sys_user_has_role",
@@ -339,12 +339,12 @@
     "id": "q-foundation-data-relations-2",
     "theme": "cmdb-csdm",
     "notion": "foundation-data-relations",
-    "question": "D'où peuvent venir les rôles d'un utilisateur (sys_user_has_role) d'après le schéma ? (plusieurs réponses)",
+    "question": "Where can a user's roles (sys_user_has_role) come from? (Choose two.)",
     "choix": [
-      "Des rôles de ses groupes (sys_group_has_role)",
-      "D'un rôle attribué directement (sys_user_role)",
-      "De sa localisation (cmn_location)",
-      "De son centre de coûts"
+      "Roles of their groups (sys_group_has_role)",
+      "A directly assigned role (sys_user_role)",
+      "Their location (cmn_location)",
+      "Their cost center"
     ],
     "bonnes_reponses": [
       0,
@@ -357,7 +357,7 @@
     "id": "q-foundation-data-relations-3",
     "theme": "cmdb-csdm",
     "notion": "foundation-data-relations",
-    "question": "Quelles tables de base ont une hiérarchie « Parent » sur le schéma ? (plusieurs réponses)",
+    "question": "Which foundation tables have a \"Parent\" hierarchy? (Choose all that apply.)",
     "choix": [
       "Location",
       "Company",
@@ -377,7 +377,7 @@
     "id": "q-asset-vs-ci-1",
     "theme": "cmdb-csdm",
     "notion": "asset-vs-ci",
-    "question": "Lesquels sont à la fois asset et CI selon le diagramme ? (plusieurs réponses)",
+    "question": "Which items are both an asset and a CI? (Choose all that apply.)",
     "choix": [
       "Physical Server",
       "Virtual Server",
@@ -397,7 +397,7 @@
     "id": "q-asset-vs-ci-2",
     "theme": "cmdb-csdm",
     "notion": "asset-vs-ci",
-    "question": "Lequel est un asset SANS être un CI ?",
+    "question": "Which item is an asset but NOT a CI?",
     "choix": [
       "Consumables",
       "Database",
@@ -414,12 +414,12 @@
     "id": "q-asset-vs-ci-3",
     "theme": "cmdb-csdm",
     "notion": "asset-vs-ci",
-    "question": "Quelle vue correspond au CI ?",
+    "question": "Which view does a CI represent?",
     "choix": [
-      "Opérationnelle (usage)",
-      "Financière",
-      "Contractuelle",
-      "Comptable"
+      "Operational (usage)",
+      "Financial",
+      "Contractual",
+      "Accounting"
     ],
     "bonnes_reponses": [
       0
@@ -431,7 +431,7 @@
     "id": "q-attributs-critiques-1",
     "theme": "cmdb-csdm",
     "notion": "attributs-critiques",
-    "question": "Lesquels sont des attributs NON découvrables ? (plusieurs réponses)",
+    "question": "Which attributes are NOT discoverable? (Choose three.)",
     "choix": [
       "Support Group",
       "Serial Number",
@@ -451,7 +451,7 @@
     "id": "q-attributs-critiques-2",
     "theme": "cmdb-csdm",
     "notion": "attributs-critiques",
-    "question": "Comment s'appelait auparavant le Change Group ?",
+    "question": "What was the Change Group previously called?",
     "choix": [
       "Assignment group",
       "Support group",
@@ -468,12 +468,12 @@
     "id": "q-attributs-critiques-3",
     "theme": "cmdb-csdm",
     "notion": "attributs-critiques",
-    "question": "Pourquoi éviter les attributs personnalisés ? (plusieurs réponses)",
+    "question": "Why should custom attributes be avoided? (Choose two.)",
     "choix": [
-      "Ils nuisent souvent à la santé de la CMDB",
-      "Ils créent de la dette technique",
-      "Ils empêchent Discovery de fonctionner",
-      "Ils sont interdits par ServiceNow"
+      "They often harm CMDB health",
+      "They create technical debt",
+      "They stop Discovery from working",
+      "ServiceNow forbids them"
     ],
     "bonnes_reponses": [
       0,
@@ -486,12 +486,12 @@
     "id": "q-attributs-critiques-4",
     "theme": "cmdb-csdm",
     "notion": "attributs-critiques",
-    "question": "Que faire des CI auxquels il manque des attributs non découvrables ?",
+    "question": "What should you do with CIs missing non-discoverable attributes?",
     "choix": [
-      "Assigner des tâches aux utilisateurs et groupes appropriés pour compléter",
-      "Les supprimer de la CMDB",
-      "Relancer Discovery jusqu'à ce qu'ils soient remplis",
-      "Créer des attributs personnalisés"
+      "Assign tasks to the right users and groups to complete them",
+      "Delete them from the CMDB",
+      "Rerun Discovery until they are filled",
+      "Create custom attributes"
     ],
     "bonnes_reponses": [
       0
@@ -503,7 +503,7 @@
     "id": "q-asset-vs-configuration-management-1",
     "theme": "cmdb-csdm",
     "notion": "asset-vs-configuration-management",
-    "question": "Quelles étapes appartiennent au cycle de vie de l'ASSET ? (plusieurs réponses)",
+    "question": "Which steps belong to the ASSET life cycle? (Choose three.)",
     "choix": [
       "Procure",
       "Tagging",
@@ -523,12 +523,12 @@
     "id": "q-asset-vs-configuration-management-2",
     "theme": "cmdb-csdm",
     "notion": "asset-vs-configuration-management",
-    "question": "Que permet une gestion conjointe de la Configuration Management et de l'IT Asset Management ? (plusieurs réponses)",
+    "question": "What does managing Configuration Management and IT Asset Management together provide? (Choose three.)",
     "choix": [
-      "Une vue globale de l'infrastructure IT",
-      "L'efficacité opérationnelle",
-      "La responsabilité financière",
-      "La suppression du besoin de Discovery"
+      "A complete view of IT infrastructure",
+      "Operational efficiency",
+      "Financial accountability",
+      "No more need for Discovery"
     ],
     "bonnes_reponses": [
       0,
@@ -542,7 +542,7 @@
     "id": "q-cycle-vie-asset-ci-1",
     "theme": "cmdb-csdm",
     "notion": "cycle-vie-asset-ci",
-    "question": "À partir de quelle phase la gestion de la CMDB (CMDB Mgmt) intervient-elle ?",
+    "question": "From which phase does CMDB management start?",
     "choix": [
       "Deploy",
       "Purchase",
@@ -559,7 +559,7 @@
     "id": "q-cycle-vie-asset-ci-2",
     "theme": "cmdb-csdm",
     "notion": "cycle-vie-asset-ci",
-    "question": "Quels statuts correspondent à la phase Missing ? (plusieurs réponses)",
+    "question": "Which statuses belong to the Missing phase? (Choose two.)",
     "choix": [
       "Lost",
       "Stolen",
@@ -577,7 +577,7 @@
     "id": "q-cycle-vie-asset-ci-3",
     "theme": "cmdb-csdm",
     "notion": "cycle-vie-asset-ci",
-    "question": "Quels statuts de fin de vie sont marqués « CI » sur le schéma ? (plusieurs réponses)",
+    "question": "Which end-of-life statuses are marked \"CI\" in the diagram? (Choose all that apply.)",
     "choix": [
       "Obsolete",
       "RMA",
@@ -595,7 +595,7 @@
     "id": "q-cycle-vie-asset-ci-4",
     "theme": "cmdb-csdm",
     "notion": "cycle-vie-asset-ci",
-    "question": "Quels statuts appartiennent à la phase Operational ? (plusieurs réponses)",
+    "question": "Which statuses belong to the Operational phase? (Choose two.)",
     "choix": [
       "In Use",
       "In Maintenance",
@@ -613,12 +613,12 @@
     "id": "q-cas-usage-non-it-1",
     "theme": "cmdb-construire-exploiter",
     "notion": "cas-usage-non-it",
-    "question": "Quels exemples de cas d'usage non IT de la CMDB le cours cite-t-il ? (plusieurs réponses)",
+    "question": "Which are examples of non-IT CMDB use cases? (Choose three.)",
     "choix": [
-      "Gestion de flotte de véhicules",
-      "Gestion des équipements médicaux",
-      "Gestion de la paie des employés",
-      "Gestion des infrastructures énergétiques (centrales, pipelines)"
+      "Vehicle fleet management",
+      "Medical equipment management",
+      "Employee payroll",
+      "Energy infrastructure (plants, pipelines)"
     ],
     "bonnes_reponses": [
       0,
@@ -632,12 +632,12 @@
     "id": "q-cas-usage-non-it-2",
     "theme": "cmdb-construire-exploiter",
     "notion": "cas-usage-non-it",
-    "question": "Dans l'exemple immobilier, que permet la gestion des locataires (tenant management) ?",
+    "question": "In the real estate example, what does tenant management provide?",
     "choix": [
-      "Suivre les informations des locataires, les baux et les demandes de maintenance",
-      "Calculer automatiquement les loyers",
-      "Remplacer le service juridique",
-      "Découvrir automatiquement les bâtiments sur le réseau"
+      "Tracking tenant information, leases and maintenance requests",
+      "Automatic rent calculation",
+      "Replacing the legal department",
+      "Automatic discovery of buildings on the network"
     ],
     "bonnes_reponses": [
       0
@@ -649,7 +649,7 @@
     "id": "q-etapes-cmdb-fiable-1",
     "theme": "cmdb-construire-exploiter",
     "notion": "etapes-cmdb-fiable",
-    "question": "Quelle est la première étape vers une CMDB fiable ?",
+    "question": "What is the first step toward a trusted CMDB?",
     "choix": [
       "Set your direction",
       "Build a team and governance model",
@@ -666,7 +666,7 @@
     "id": "q-etapes-cmdb-fiable-2",
     "theme": "cmdb-construire-exploiter",
     "notion": "etapes-cmdb-fiable",
-    "question": "Quelle étape vient juste avant « Operationalize and maintain your CMDB » ?",
+    "question": "Which step comes right before \"Operationalize and maintain your CMDB\"?",
     "choix": [
       "Design your service data model",
       "Set your direction",
@@ -683,12 +683,12 @@
     "id": "q-definir-direction-1",
     "theme": "cmdb-construire-exploiter",
     "notion": "definir-direction",
-    "question": "Quand faut-il déterminer les besoins de reporting de la CMDB ?",
+    "question": "When should CMDB reporting requirements be determined?",
     "choix": [
-      "Avant que les données soient chargées",
-      "Après le premier chargement complet",
-      "Après la mise en production de Discovery",
-      "Uniquement lors des audits"
+      "Before data is loaded",
+      "After the first full load",
+      "After Discovery goes live",
+      "Only during audits"
     ],
     "bonnes_reponses": [
       0
@@ -700,12 +700,12 @@
     "id": "q-definir-direction-2",
     "theme": "cmdb-construire-exploiter",
     "notion": "definir-direction",
-    "question": "Quelle question correspond au volet « Measure » ?",
+    "question": "Which question matches the \"Measure\" part?",
     "choix": [
-      "Comment savoir si vous êtes sur la bonne voie ?",
-      "Que voulez-vous accomplir ?",
-      "Quelles sont vos contraintes ?",
-      "Qui possède les données ?"
+      "How will you know you are on track?",
+      "What do you want to achieve?",
+      "What are your constraints?",
+      "Who owns the data?"
     ],
     "bonnes_reponses": [
       0
@@ -717,12 +717,12 @@
     "id": "q-definir-direction-3",
     "theme": "cmdb-construire-exploiter",
     "notion": "definir-direction",
-    "question": "Quelle image le cours utilise-t-il pour une CMDB lancée sans direction ?",
+    "question": "Which image describes a CMDB started without direction?",
     "choix": [
-      "Construire l'avion en plein vol",
-      "Bâtir une maison sans fondations",
-      "Naviguer sans boussole",
-      "Cuisiner sans recette"
+      "Building the plane while flying it",
+      "Building a house without foundations",
+      "Sailing without a compass",
+      "Cooking without a recipe"
     ],
     "bonnes_reponses": [
       0
@@ -734,12 +734,12 @@
     "id": "q-ccb-gouvernance-1",
     "theme": "cmdb-construire-exploiter",
     "notion": "ccb-gouvernance",
-    "question": "Quel rôle préside le Configuration Control Board (CCB) ?",
+    "question": "Which role chairs the Configuration Control Board (CCB)?",
     "choix": [
-      "Le CM Process Owner",
-      "Le CM Executive Sponsor",
-      "Le Configuration Manager",
-      "Le CM Specialist"
+      "CM Process Owner",
+      "CM Executive Sponsor",
+      "Configuration Manager",
+      "CM Specialist"
     ],
     "bonnes_reponses": [
       0
@@ -751,12 +751,12 @@
     "id": "q-ccb-gouvernance-2",
     "theme": "cmdb-construire-exploiter",
     "notion": "ccb-gouvernance",
-    "question": "Quels sont les rôles du CCB selon le cours ? (plusieurs réponses)",
+    "question": "What are the roles of the CCB? (Choose three.)",
     "choix": [
-      "Fixer la direction de la CMDB",
-      "Décider de ce qui est nécessaire pour soutenir les initiatives stratégiques",
-      "Déterminer si la CMDB est prête à être utilisée",
-      "Exécuter les sondes Discovery"
+      "Set the direction of the CMDB",
+      "Decide what is needed to support strategic initiatives",
+      "Determine whether the CMDB is ready for use",
+      "Run Discovery probes"
     ],
     "bonnes_reponses": [
       0,
@@ -770,12 +770,12 @@
     "id": "q-ccb-gouvernance-3",
     "theme": "cmdb-construire-exploiter",
     "notion": "ccb-gouvernance",
-    "question": "Selon le cours, à quoi mène l'inexactitude des données ? (plusieurs réponses)",
+    "question": "What does inaccurate data lead to? (Choose two.)",
     "choix": [
-      "L'isolement",
-      "La sous-utilisation",
-      "Une meilleure adoption",
-      "La suppression automatique des CI"
+      "Isolation",
+      "Underuse",
+      "Better adoption",
+      "Automatic CI deletion"
     ],
     "bonnes_reponses": [
       0,
@@ -788,7 +788,7 @@
     "id": "q-ccb-gouvernance-4",
     "theme": "cmdb-construire-exploiter",
     "notion": "ccb-gouvernance",
-    "question": "Qui effectue les tâches quotidiennes sous la direction du CM System Analyst ?",
+    "question": "Who performs daily tasks under the direction of the CM System Analyst?",
     "choix": [
       "CM Specialist (IT Administrator)",
       "Configuration Manager (IT Manager)",
@@ -805,12 +805,12 @@
     "id": "q-concevoir-modele-donnees-1",
     "theme": "cmdb-construire-exploiter",
     "notion": "concevoir-modele-donnees",
-    "question": "Quelles recommandations font partie de la conception du modèle de données ? (plusieurs réponses)",
+    "question": "Which recommendations are part of designing the data model? (Choose three.)",
     "choix": [
-      "Commencer simplement et progressivement",
-      "Utiliser les classes de CI standard (out-of-box)",
-      "Personnaliser largement les CI dès le départ",
-      "Suivre les recommandations du CSDM"
+      "Start simple and grow gradually",
+      "Use out-of-box CI classes",
+      "Customize CIs heavily from the start",
+      "Follow CSDM guidance"
     ],
     "bonnes_reponses": [
       0,
@@ -824,7 +824,7 @@
     "id": "q-concevoir-modele-donnees-2",
     "theme": "cmdb-construire-exploiter",
     "notion": "concevoir-modele-donnees",
-    "question": "Quels outils le cours cite-t-il pour le peuplement automatisé des données ? (plusieurs réponses)",
+    "question": "Which tools support automated data population? (Choose three.)",
     "choix": [
       "Discovery",
       "Service Mapping",
@@ -843,12 +843,12 @@
     "id": "q-concevoir-modele-donnees-3",
     "theme": "cmdb-construire-exploiter",
     "notion": "concevoir-modele-donnees",
-    "question": "Quand peut-on personnaliser les enregistrements CI ?",
+    "question": "When can CI records be customized?",
     "choix": [
-      "Seulement avec un cas d'usage métier solide",
-      "Systématiquement pour chaque classe",
-      "Jamais, c'est bloqué par ServiceNow",
-      "Uniquement pour les CI découverts"
+      "Only with a strong business use case",
+      "Always, for every class",
+      "Never, ServiceNow blocks it",
+      "Only for discovered CIs"
     ],
     "bonnes_reponses": [
       0
@@ -860,12 +860,12 @@
     "id": "q-trois-piliers-1",
     "theme": "cmdb-construire-exploiter",
     "notion": "trois-piliers",
-    "question": "Dans quel pilier le cours range-t-il le CMDB Health Dashboard ?",
+    "question": "Which pillar does the CMDB Health Dashboard belong to?",
     "choix": [
       "Govern",
       "Ingest",
       "Insight",
-      "Aucun"
+      "None"
     ],
     "bonnes_reponses": [
       0
@@ -877,7 +877,7 @@
     "id": "q-trois-piliers-2",
     "theme": "cmdb-construire-exploiter",
     "notion": "trois-piliers",
-    "question": "Quels outils appartiennent au pilier Ingest ? (plusieurs réponses)",
+    "question": "Which tools belong to the Ingest pillar? (Choose three.)",
     "choix": [
       "Service Graph Connectors",
       "IntegrationHub ETL",
@@ -896,12 +896,12 @@
     "id": "q-trois-piliers-3",
     "theme": "cmdb-construire-exploiter",
     "notion": "trois-piliers",
-    "question": "Quelles activités relèvent du pilier Govern ? (plusieurs réponses)",
+    "question": "Which activities belong to the Govern pillar? (Choose three.)",
     "choix": [
-      "Remédiation des doublons",
-      "Attestation, certification et audit",
-      "Alignement sur le CSDM",
-      "Recherche en langage naturel"
+      "Duplicate remediation",
+      "Attestation, certification and audit",
+      "CSDM alignment",
+      "Natural language search"
     ],
     "bonnes_reponses": [
       0,
@@ -915,12 +915,12 @@
     "id": "q-trois-piliers-4",
     "theme": "cmdb-construire-exploiter",
     "notion": "trois-piliers",
-    "question": "Dans quel pilier le cours place-t-il le CI Class Manager ?",
+    "question": "Which pillar does the CI Class Manager belong to?",
     "choix": [
       "Govern",
       "Insight",
       "Ingest",
-      "CMDB Workspace uniquement"
+      "CMDB Workspace only"
     ],
     "bonnes_reponses": [
       0
@@ -932,12 +932,12 @@
     "id": "q-service-graph-connectors-1",
     "theme": "cmdb-construire-exploiter",
     "notion": "service-graph-connectors",
-    "question": "Les Service Graph Connectors nécessitent-ils une licence payante ?",
+    "question": "Do Service Graph Connectors require a paid license?",
     "choix": [
-      "Oui, via le ServiceNow Store, sauf le connecteur Microsoft SCCM qui est gratuit",
-      "Non, ils font partie de l'instance de base",
-      "Oui, tous sans exception",
-      "Non, sauf le connecteur AWS"
+      "Yes, through the ServiceNow Store, except the free Microsoft SCCM connector",
+      "No, they are part of the base instance",
+      "Yes, all of them without exception",
+      "No, except the AWS connector"
     ],
     "bonnes_reponses": [
       0
@@ -949,12 +949,12 @@
     "id": "q-service-graph-connectors-2",
     "theme": "cmdb-construire-exploiter",
     "notion": "service-graph-connectors",
-    "question": "Que faut-il pour mettre en œuvre un Service Graph Connector ?",
+    "question": "What is needed to implement a Service Graph Connector?",
     "choix": [
-      "Les identifiants (credentials) de l'application cible",
-      "Un script de transformation personnalisé",
-      "Désactiver l'IRE",
-      "Un import CSV manuel"
+      "Credentials for the target application",
+      "A custom transform script",
+      "Disabling the IRE",
+      "A manual CSV import"
     ],
     "bonnes_reponses": [
       0
@@ -966,7 +966,7 @@
     "id": "q-service-graph-connectors-3",
     "theme": "cmdb-construire-exploiter",
     "notion": "service-graph-connectors",
-    "question": "Par quel moteur les données des Service Graph Connectors passent-elles avant d'entrer dans la CMDB ?",
+    "question": "Which engine does Service Graph Connector data go through before entering the CMDB?",
     "choix": [
       "IRE (Identification and Reconciliation Engine)",
       "Transform map",
@@ -983,7 +983,7 @@
     "id": "q-integrationhub-etl-1",
     "theme": "cmdb-construire-exploiter",
     "notion": "integrationhub-etl",
-    "question": "Que signifie ETL dans IntegrationHub ETL ?",
+    "question": "What does ETL stand for in IntegrationHub ETL?",
     "choix": [
       "Extract, Transform, Load",
       "Evaluate, Test, Launch",
@@ -1000,12 +1000,12 @@
     "id": "q-integrationhub-etl-2",
     "theme": "cmdb-construire-exploiter",
     "notion": "integrationhub-etl",
-    "question": "Quelles affirmations sur IntegrationHub ETL sont vraies ? (plusieurs réponses)",
+    "question": "Which statements about IntegrationHub ETL are true? (Choose three.)",
     "choix": [
-      "Les données sont normalisées selon le modèle ServiceNow avant chargement",
-      "Il peut aussi alimenter des tables de base hors CMDB",
-      "Il exige une licence payante",
-      "Les données passent par l'IRE"
+      "Data is normalized to the ServiceNow model before loading",
+      "It can also populate non-CMDB base tables",
+      "It requires a paid license",
+      "Data goes through the IRE"
     ],
     "bonnes_reponses": [
       0,
@@ -1019,12 +1019,12 @@
     "id": "q-import-sets-transform-maps-1",
     "theme": "cmdb-construire-exploiter",
     "notion": "import-sets-transform-maps",
-    "question": "Quelle méthode d'import n'utilise PAS l'IRE par défaut ?",
+    "question": "Which import method does NOT use the IRE by default?",
     "choix": [
-      "Import Sets et Transform Maps",
+      "Import Sets and Transform Maps",
       "Service Graph Connectors",
       "IntegrationHub ETL",
-      "Aucune, toutes utilisent l'IRE"
+      "None, they all use the IRE"
     ],
     "bonnes_reponses": [
       0
@@ -1036,12 +1036,12 @@
     "id": "q-import-sets-transform-maps-2",
     "theme": "cmdb-construire-exploiter",
     "notion": "import-sets-transform-maps",
-    "question": "À quoi sert une transform map (field mapping) ?",
+    "question": "What is a transform map (field mapping) used for?",
     "choix": [
-      "Définir la correspondance entre les champs de la table d'Import Set et ceux des tables CMDB cibles",
-      "Stocker temporairement les données",
-      "Visualiser les dépendances",
-      "Fusionner les doublons"
+      "Mapping Import Set table fields to target CMDB table fields",
+      "Storing data temporarily",
+      "Visualizing dependencies",
+      "Merging duplicates"
     ],
     "bonnes_reponses": [
       0
@@ -1053,12 +1053,12 @@
     "id": "q-import-sets-transform-maps-3",
     "theme": "cmdb-construire-exploiter",
     "notion": "import-sets-transform-maps",
-    "question": "Quelles sources les Import Sets peuvent-ils mettre en attente (staging) ? (plusieurs réponses)",
+    "question": "Which sources can Import Sets stage? (Choose all that apply.)",
     "choix": [
-      "Fichiers CSV",
-      "Feuilles Excel",
-      "Bases de données",
-      "API"
+      "CSV files",
+      "Excel spreadsheets",
+      "Databases",
+      "APIs"
     ],
     "bonnes_reponses": [
       0,
@@ -1073,7 +1073,7 @@
     "id": "q-cmdb-health-dashboard-1",
     "theme": "cmdb-construire-exploiter",
     "notion": "cmdb-health-dashboard",
-    "question": "Quels scorecards le CMDB Health Dashboard résume-t-il ? (plusieurs réponses)",
+    "question": "Which scorecards does the CMDB Health Dashboard summarize? (Choose three.)",
     "choix": [
       "Completeness",
       "Correctness",
@@ -1092,11 +1092,11 @@
     "id": "q-cmdb-health-dashboard-2",
     "theme": "cmdb-construire-exploiter",
     "notion": "cmdb-health-dashboard",
-    "question": "Où accède-t-on au CMDB Health Dashboard ?",
+    "question": "Where is the CMDB Health Dashboard accessed?",
     "choix": [
-      "CMDB Workspace, onglet Management",
-      "CMDB Workspace, onglet Home",
-      "ServiceNow Store, licence payante",
+      "CMDB Workspace, Management tab",
+      "CMDB Workspace, Home tab",
+      "ServiceNow Store, paid license",
       "System Import Sets"
     ],
     "bonnes_reponses": [
@@ -1109,7 +1109,7 @@
     "id": "q-cmdb-data-manager-1",
     "theme": "cmdb-construire-exploiter",
     "notion": "cmdb-data-manager",
-    "question": "Quelle politique du CMDB Data Manager crée des tâches pour vérifier l'existence physique de l'infrastructure ?",
+    "question": "Which CMDB Data Manager policy creates tasks to verify the physical existence of infrastructure?",
     "choix": [
       "Attestation policies",
       "Data certification",
@@ -1126,12 +1126,12 @@
     "id": "q-cmdb-data-manager-2",
     "theme": "cmdb-construire-exploiter",
     "notion": "cmdb-data-manager",
-    "question": "Quelles actions couvrent les lifecycle policies du CMDB Data Manager ? (plusieurs réponses)",
+    "question": "Which actions do CMDB Data Manager lifecycle policies cover? (Choose three.)",
     "choix": [
-      "Retrait (retire)",
-      "Archivage",
-      "Suppression",
-      "Découverte réseau"
+      "Retire",
+      "Archive",
+      "Delete",
+      "Network discovery"
     ],
     "bonnes_reponses": [
       0,
@@ -1145,12 +1145,12 @@
     "id": "q-cmdb-data-manager-3",
     "theme": "cmdb-construire-exploiter",
     "notion": "cmdb-data-manager",
-    "question": "Que fait la data certification ?",
+    "question": "What does data certification do?",
     "choix": [
-      "Valide automatiquement les données de la CMDB selon des règles prédéfinies",
-      "Vérifie physiquement l'existence des équipements",
-      "Importe des données depuis AWS",
-      "Visualise les dépendances"
+      "Automatically validates CMDB data against predefined rules",
+      "Physically verifies that equipment exists",
+      "Imports data from AWS",
+      "Visualizes dependencies"
     ],
     "bonnes_reponses": [
       0
@@ -1162,12 +1162,12 @@
     "id": "q-dedoublonnage-ci-1",
     "theme": "cmdb-construire-exploiter",
     "notion": "dedoublonnage-ci",
-    "question": "Quel est l'intérêt principal des De-duplication Templates ?",
+    "question": "What is the main benefit of De-duplication Templates?",
     "choix": [
-      "Résoudre les doublons en masse plutôt qu'un par un",
-      "Découvrir de nouveaux CI",
-      "Créer des classes personnalisées",
-      "Visualiser les dépendances"
+      "Resolving duplicates in bulk instead of one by one",
+      "Discovering new CIs",
+      "Creating custom classes",
+      "Visualizing dependencies"
     ],
     "bonnes_reponses": [
       0
@@ -1179,7 +1179,7 @@
     "id": "q-dedoublonnage-ci-2",
     "theme": "cmdb-construire-exploiter",
     "notion": "dedoublonnage-ci",
-    "question": "Quels attributs peut-on utiliser comme matching rules d'un template de dédoublonnage ? (plusieurs réponses)",
+    "question": "Which attributes can be used as matching rules in a de-duplication template? (Choose all that apply.)",
     "choix": [
       "Class",
       "Location",
@@ -1199,12 +1199,12 @@
     "id": "q-dedoublonnage-ci-3",
     "theme": "cmdb-construire-exploiter",
     "notion": "dedoublonnage-ci",
-    "question": "Comment le Duplicate CI Remediation Wizard détecte-t-il les doublons potentiels ?",
+    "question": "How does the Duplicate CI Remediation Wizard detect potential duplicates?",
     "choix": [
-      "Automatiquement, selon des règles comme des attributs ou relations correspondants",
-      "Uniquement sur déclaration manuelle",
-      "Par un import CSV",
-      "Via le CMDB Query Builder"
+      "Automatically, using rules such as matching attributes or relationships",
+      "Only when reported manually",
+      "Through a CSV import",
+      "Through CMDB Query Builder"
     ],
     "bonnes_reponses": [
       0
@@ -1216,7 +1216,7 @@
     "id": "q-outils-insight-1",
     "theme": "cmdb-construire-exploiter",
     "notion": "outils-insight",
-    "question": "Quel outil permet de construire des requêtes par glisser-déposer, sans SQL, sur des tables CMDB et hors CMDB ?",
+    "question": "Which tool builds drag-and-drop queries, with no SQL, across CMDB and non-CMDB tables?",
     "choix": [
       "CMDB Query Builder",
       "Unified Map",
@@ -1233,7 +1233,7 @@
     "id": "q-outils-insight-2",
     "theme": "cmdb-construire-exploiter",
     "notion": "outils-insight",
-    "question": "Quel outil utilise des requêtes en langage naturel (NLQ) ?",
+    "question": "Which tool uses natural language queries (NLQ)?",
     "choix": [
       "Intelligent Search",
       "CMDB Query Builder",
@@ -1250,7 +1250,7 @@
     "id": "q-outils-insight-3",
     "theme": "cmdb-construire-exploiter",
     "notion": "outils-insight",
-    "question": "Quel outil sert à visualiser les dépendances entre CI et l'impact d'un changement ou d'un incident ?",
+    "question": "Which tool visualizes CI dependencies and the impact of a change or incident?",
     "choix": [
       "Unified Map",
       "CMDB Data Manager",
@@ -1267,12 +1267,12 @@
     "id": "q-outils-insight-4",
     "theme": "cmdb-construire-exploiter",
     "notion": "outils-insight",
-    "question": "Que proposent les CMDB and CSDM Data Foundations Dashboards ? (plusieurs réponses)",
+    "question": "What do the CMDB and CSDM Data Foundations Dashboards offer? (Choose three.)",
     "choix": [
-      "Visibilité sur la qualité des données",
-      "Suivi de la conformité aux politiques",
-      "Playbooks de bonnes pratiques",
-      "Import de données AWS"
+      "Visibility into data quality",
+      "Tracking of policy compliance",
+      "Best practice playbooks",
+      "AWS data import"
     ],
     "bonnes_reponses": [
       0,
@@ -1286,9 +1286,9 @@
     "id": "q-licences-acces-outils-1",
     "theme": "cmdb-construire-exploiter",
     "notion": "licences-acces-outils",
-    "question": "Parmi ces outils, lequel exige une licence payante ?",
+    "question": "Which of these tools requires a paid license?",
     "choix": [
-      "Service Graph Connectors (hors SCCM)",
+      "Service Graph Connectors (except SCCM)",
       "IntegrationHub ETL",
       "CMDB Health Dashboard",
       "Import Sets"
@@ -1303,7 +1303,7 @@
     "id": "q-licences-acces-outils-2",
     "theme": "cmdb-construire-exploiter",
     "notion": "licences-acces-outils",
-    "question": "Dans quel onglet du CMDB Workspace trouve-t-on Intelligent Search ?",
+    "question": "Which CMDB Workspace tab contains Intelligent Search?",
     "choix": [
       "Home",
       "Management",
@@ -1320,7 +1320,7 @@
     "id": "q-licences-acces-outils-3",
     "theme": "cmdb-construire-exploiter",
     "notion": "licences-acces-outils",
-    "question": "Quels outils sont accessibles depuis l'onglet Management du CMDB Workspace ? (plusieurs réponses)",
+    "question": "Which tools are available from the CMDB Workspace Management tab? (Choose three.)",
     "choix": [
       "CMDB Health Dashboard",
       "CMDB Query Builder",
@@ -1339,7 +1339,7 @@
     "id": "q-ci-class-manager-1",
     "theme": "configurer-cmdb",
     "notion": "ci-class-manager",
-    "question": "Quelles règles peut-on gérer dans le CI Class Manager ? (plusieurs réponses)",
+    "question": "Which rules can be managed in CI Class Manager? (Choose three.)",
     "choix": [
       "Identification rules",
       "Reconciliation rules",
@@ -1358,12 +1358,12 @@
     "id": "q-ci-class-manager-2",
     "theme": "configurer-cmdb",
     "notion": "ci-class-manager",
-    "question": "Que permet le volet « Health and compliance » du CI Class Manager ? (plusieurs réponses)",
+    "question": "What does the \"Health and compliance\" section of CI Class Manager allow? (Choose three.)",
     "choix": [
-      "Créer des compliance audits",
-      "Créer des certification filters et des templates",
-      "Rendre des champs CI recommandés ou obligatoires",
-      "Importer des données depuis un CSV"
+      "Create compliance audits",
+      "Create certification filters and templates",
+      "Make CI fields recommended or required",
+      "Import data from a CSV"
     ],
     "bonnes_reponses": [
       0,
@@ -1377,12 +1377,12 @@
     "id": "q-ci-class-manager-3",
     "theme": "configurer-cmdb",
     "notion": "ci-class-manager",
-    "question": "Sous quelle forme le CI Class Manager présente-t-il la hiérarchie des classes ?",
+    "question": "How does CI Class Manager display the class hierarchy?",
     "choix": [
-      "Une arborescence (tree view)",
-      "Un tableau croisé",
-      "Une carte géographique",
-      "Un diagramme de Gantt"
+      "As a tree view",
+      "As a pivot table",
+      "As a geographic map",
+      "As a Gantt chart"
     ],
     "bonnes_reponses": [
       0
@@ -1394,12 +1394,12 @@
     "id": "q-ci-class-manager-4",
     "theme": "configurer-cmdb",
     "notion": "ci-class-manager",
-    "question": "Que dit l'écran Identification Rule d'une classe ?",
+    "question": "What does a class Identification Rule screen show?",
     "choix": [
-      "Si un CI peut être identifié indépendamment ou non, avec au moins une entrée d'identifiant active",
-      "Quelle source de données est prioritaire",
-      "Quels utilisateurs peuvent voir la classe",
-      "Quel est le coût de licence de la classe"
+      "Whether a CI can be identified independently, with at least one active identifier entry",
+      "Which data source has priority",
+      "Which users can see the class",
+      "The class license cost"
     ],
     "bonnes_reponses": [
       0
@@ -1411,12 +1411,12 @@
     "id": "q-creation-classes-1",
     "theme": "configurer-cmdb",
     "notion": "creation-classes",
-    "question": "Quels utilisateurs peuvent créer de nouvelles classes CMDB ? (plusieurs réponses)",
+    "question": "Which users can create new CMDB classes? (Choose two.)",
     "choix": [
-      "Ceux qui ont sn_cmdb_admin ET personalize_dictionary",
-      "Ceux qui ont admin",
-      "Ceux qui ont seulement sn_cmdb_admin",
-      "Ceux qui ont itil"
+      "Users with sn_cmdb_admin AND personalize_dictionary",
+      "Users with admin",
+      "Users with only sn_cmdb_admin",
+      "Users with itil"
     ],
     "bonnes_reponses": [
       0,
@@ -1429,12 +1429,12 @@
     "id": "q-creation-classes-2",
     "theme": "configurer-cmdb",
     "notion": "creation-classes",
-    "question": "Avant de créer une nouvelle classe, que faut-il faire d'abord ?",
+    "question": "Before creating a new class, what should be done first?",
     "choix": [
-      "Installer l'application CMDB CI Class Models du ServiceNow Store",
-      "Créer la classe directement sous cmdb_ci",
-      "Désactiver l'IRE",
-      "Lancer un import CSV"
+      "Install the CMDB CI Class Models application from the ServiceNow Store",
+      "Create the class directly under cmdb_ci",
+      "Disable the IRE",
+      "Run a CSV import"
     ],
     "bonnes_reponses": [
       0
@@ -1446,12 +1446,12 @@
     "id": "q-creation-classes-3",
     "theme": "configurer-cmdb",
     "notion": "creation-classes",
-    "question": "Si aucune classe existante ne convient, quelle est la recommandation ?",
+    "question": "If no existing class fits, what is recommended?",
     "choix": [
-      "Étendre une classe existante avec la nouvelle classe",
-      "Créer une classe indépendante sans parent",
-      "Ajouter des champs personnalisés à cmdb_ci",
-      "Utiliser une table hors CMDB"
+      "Extend an existing class with the new class",
+      "Create a standalone class with no parent",
+      "Add custom fields to cmdb_ci",
+      "Use a non-CMDB table"
     ],
     "bonnes_reponses": [
       0
@@ -1463,12 +1463,12 @@
     "id": "q-creation-classes-4",
     "theme": "configurer-cmdb",
     "notion": "creation-classes",
-    "question": "Quels risques le cours associe-t-il à la création de nouvelles classes ? (plusieurs réponses)",
+    "question": "Which risks come with creating new classes? (Choose three.)",
     "choix": [
-      "Implications de licence",
-      "Implications de gouvernance et d'insight",
-      "Duplication involontaire de classes existantes",
-      "Perte des relations parent-enfant de toute la CMDB"
+      "Licensing implications",
+      "Governance and insight implications",
+      "Unintended duplication of existing classes",
+      "Loss of parent-child relationships across the CMDB"
     ],
     "bonnes_reponses": [
       0,
@@ -1482,12 +1482,12 @@
     "id": "q-ire-cas-usage-1",
     "theme": "configurer-cmdb",
     "notion": "ire-cas-usage",
-    "question": "Quels sont les objectifs principaux de l'IRE selon le cours ? (plusieurs réponses)",
+    "question": "What are the main goals of the IRE? (Choose three.)",
     "choix": [
       "Reduce Duplicates",
       "Decrease Undesired Updates to CIs",
       "Stop Attribute Flapping",
-      "Accélérer les scans Discovery"
+      "Speed up Discovery scans"
     ],
     "bonnes_reponses": [
       0,
@@ -1501,12 +1501,12 @@
     "id": "q-ire-cas-usage-2",
     "theme": "configurer-cmdb",
     "notion": "ire-cas-usage",
-    "question": "Qu'est-ce que l'« attribute flapping » ?",
+    "question": "What is \"attribute flapping\"?",
     "choix": [
-      "Un attribut qui alterne entre plusieurs valeurs selon la source qui a fait la dernière mise à jour",
-      "Un attribut supprimé par erreur",
-      "Un CI créé en double",
-      "Un attribut non découvrable laissé vide"
+      "An attribute switching between values depending on which source updated it last",
+      "An attribute deleted by mistake",
+      "A CI created twice",
+      "A non-discoverable attribute left empty"
     ],
     "bonnes_reponses": [
       0
@@ -1518,12 +1518,12 @@
     "id": "q-ire-cas-usage-3",
     "theme": "configurer-cmdb",
     "notion": "ire-cas-usage",
-    "question": "Que fait l'IRE avec les payloads qu'il traite ? (plusieurs réponses)",
+    "question": "What does the IRE do with the payloads it processes? (Choose two.)",
     "choix": [
-      "Créer de nouveaux CI",
-      "Mettre à jour des CI existants",
-      "Générer des rapports de coûts",
-      "Attribuer des rôles aux utilisateurs"
+      "Create new CIs",
+      "Update existing CIs",
+      "Generate cost reports",
+      "Assign roles to users"
     ],
     "bonnes_reponses": [
       0,
@@ -1536,12 +1536,12 @@
     "id": "q-ingestion-via-ire-1",
     "theme": "configurer-cmdb",
     "notion": "ingestion-via-ire",
-    "question": "Comment les CI logiques (Business Applications, Application Services, Services, Service Offerings) sont-ils créés selon le schéma ?",
+    "question": "How are logical CIs (Business Applications, Application Services, Services, Service Offerings) created?",
     "choix": [
-      "Par assistant (Wizard Driven)",
-      "Par Discovery",
-      "Par Agent Client Collector",
-      "Par import LDAP"
+      "Wizard driven",
+      "By Discovery",
+      "By Agent Client Collector",
+      "By LDAP import"
     ],
     "bonnes_reponses": [
       0
@@ -1553,7 +1553,7 @@
     "id": "q-ingestion-via-ire-2",
     "theme": "configurer-cmdb",
     "notion": "ingestion-via-ire",
-    "question": "Quel outil le schéma associe-t-il aux ordinateurs (Computers) ?",
+    "question": "Which tool is associated with Computers?",
     "choix": [
       "Agent Client Collector",
       "Service Mapping",
@@ -1570,7 +1570,7 @@
     "id": "q-ingestion-via-ire-3",
     "theme": "configurer-cmdb",
     "notion": "ingestion-via-ire",
-    "question": "Quel outil alimente les liens entre Application Services et CI ?",
+    "question": "Which tool populates links between Application Services and CIs?",
     "choix": [
       "Service Mapping",
       "Discovery",
@@ -1587,11 +1587,11 @@
     "id": "q-ingestion-via-ire-4",
     "theme": "configurer-cmdb",
     "notion": "ingestion-via-ire",
-    "question": "Quelles sources le schéma indique-t-il pour les Foundation data ? (plusieurs réponses)",
+    "question": "Which sources feed Foundation data? (Choose three.)",
     "choix": [
       "LDAP",
       "Active Directory",
-      "Sources tierces (3rd party)",
+      "Third-party sources",
       "Discovery"
     ],
     "bonnes_reponses": [
@@ -1606,7 +1606,7 @@
     "id": "q-ire-api-flux-1",
     "theme": "configurer-cmdb",
     "notion": "ire-api-flux",
-    "question": "Dans le flux d'intégration via l'IRE, quel est l'ordre des étapes ?",
+    "question": "In the IRE integration flow, what is the order of steps?",
     "choix": [
       "Identification → Reconciliation → API layer → CMDB",
       "Reconciliation → Identification → CMDB",
@@ -1623,12 +1623,12 @@
     "id": "q-ire-api-flux-2",
     "theme": "configurer-cmdb",
     "notion": "ire-api-flux",
-    "question": "À quel niveau s'appliquent les règles de réconciliation ? (plusieurs réponses)",
+    "question": "At which level do reconciliation rules apply? (Choose two.)",
     "choix": [
-      "Au niveau de la classe de CI",
-      "Au niveau de l'attribut",
-      "Au niveau de l'utilisateur",
-      "Au niveau de l'instance entière uniquement"
+      "CI class level",
+      "Attribute level",
+      "User level",
+      "Whole instance only"
     ],
     "bonnes_reponses": [
       0,
@@ -1641,12 +1641,12 @@
     "id": "q-ire-api-flux-3",
     "theme": "configurer-cmdb",
     "notion": "ire-api-flux",
-    "question": "Pourquoi les sources de données appellent-elles les APIs de l'IRE au lieu d'écrire directement dans la CMDB ? (plusieurs réponses)",
+    "question": "Why do data sources call the IRE APIs instead of writing directly to the CMDB? (Choose two.)",
     "choix": [
-      "Pour éviter les CI en double",
-      "Pour éviter les mises à jour par des sources non autorisées",
-      "Pour contourner les règles d'identification",
-      "Pour supprimer les Foundation data"
+      "To avoid duplicate CIs",
+      "To prevent updates from unauthorized sources",
+      "To bypass identification rules",
+      "To delete Foundation data"
     ],
     "bonnes_reponses": [
       0,
@@ -1659,7 +1659,7 @@
     "id": "q-ire-api-flux-4",
     "theme": "configurer-cmdb",
     "notion": "ire-api-flux",
-    "question": "Quelles sont les quatre fonctionnalités de l'IRE présentées dans le cours ? (plusieurs réponses)",
+    "question": "What are the four IRE capabilities? (Choose four.)",
     "choix": [
       "Identification",
       "Reconciliation",
@@ -1680,12 +1680,12 @@
     "id": "q-ire-processus-identification-1",
     "theme": "configurer-cmdb",
     "notion": "ire-processus-identification",
-    "question": "Dans l'exemple de flux IRE du cours, que se passe-t-il si le CI ne correspond ni sur le Serial Number, ni sur le Name, ni sur la MAC Address ?",
+    "question": "In the IRE flow example, what happens if the CI matches on neither Serial Number, Name nor MAC Address?",
     "choix": [
-      "Un nouveau CI est créé (Create CI)",
-      "Le CI existant est mis à jour",
-      "Les données sont rejetées",
-      "Le CI est reclassé"
+      "A new CI is created",
+      "The existing CI is updated",
+      "The data is rejected",
+      "The CI is reclassified"
     ],
     "bonnes_reponses": [
       0
@@ -1697,12 +1697,12 @@
     "id": "q-ire-processus-identification-2",
     "theme": "configurer-cmdb",
     "notion": "ire-processus-identification",
-    "question": "Que se passe-t-il après un « Update CI » dans le flux IRE ?",
+    "question": "What happens after \"Update CI\" in the IRE flow?",
     "choix": [
-      "Le processus de réconciliation détermine si et comment les données entrantes mettent à jour les données existantes",
-      "Le CI est supprimé puis recréé",
-      "Discovery relance un scan",
-      "Le CI est reclassé automatiquement"
+      "Reconciliation decides whether and how incoming data updates existing data",
+      "The CI is deleted and recreated",
+      "Discovery runs a new scan",
+      "The CI is reclassified automatically"
     ],
     "bonnes_reponses": [
       0
@@ -1714,12 +1714,12 @@
     "id": "q-ire-processus-identification-3",
     "theme": "configurer-cmdb",
     "notion": "ire-processus-identification",
-    "question": "Quelle condition une règle d'identification doit-elle respecter ?",
+    "question": "Which condition must an identification rule meet?",
     "choix": [
-      "Avoir au moins une identifier entry active",
-      "Avoir au moins cinq identifier entries",
-      "Être définie au niveau de l'attribut",
-      "Être de type Lookup"
+      "Have at least one active identifier entry",
+      "Have at least five identifier entries",
+      "Be defined at attribute level",
+      "Be of type Lookup"
     ],
     "bonnes_reponses": [
       0
@@ -1731,12 +1731,12 @@
     "id": "q-ire-processus-identification-4",
     "theme": "configurer-cmdb",
     "notion": "ire-processus-identification",
-    "question": "Quel est le but du processus d'identification ?",
+    "question": "What is the purpose of the identification process?",
     "choix": [
-      "Déterminer si un CI existe déjà dans la CMDB ou s'il est nouveau et doit être ajouté",
-      "Décider quelle source peut modifier un attribut",
-      "Changer la classe d'un CI",
-      "Supprimer les CI obsolètes"
+      "Determine whether a CI already exists in the CMDB or is new and must be added",
+      "Decide which source may update an attribute",
+      "Change a CI's class",
+      "Delete obsolete CIs"
     ],
     "bonnes_reponses": [
       0
@@ -1748,13 +1748,13 @@
     "id": "q-regles-identification-benefices-1",
     "theme": "configurer-cmdb",
     "notion": "regles-identification-benefices",
-    "question": "Quels sont les bénéfices des règles d'identification selon le cours ? (plusieurs réponses)",
+    "question": "What are the benefits of identification rules? (Choose four.)",
     "choix": [
       "Data Integrity",
       "Consistency",
       "Efficiency",
       "Improved Data Quality",
-      "Réduction des coûts de licence"
+      "Lower license costs"
     ],
     "bonnes_reponses": [
       0,
@@ -1769,7 +1769,7 @@
     "id": "q-regles-identification-benefices-2",
     "theme": "configurer-cmdb",
     "notion": "regles-identification-benefices",
-    "question": "Quel bénéfice correspond à « une méthode centralisée pour identifier les CI à travers les différentes sources et méthodes de découverte » ?",
+    "question": "Which benefit is \"a centralized way to identify CIs across sources and discovery methods\"?",
     "choix": [
       "Consistency",
       "Efficiency",
@@ -1786,7 +1786,7 @@
     "id": "q-regles-identification-benefices-3",
     "theme": "configurer-cmdb",
     "notion": "regles-identification-benefices",
-    "question": "Quel bénéfice correspond à « empêcher les CI en double » ?",
+    "question": "Which benefit is \"preventing duplicate CIs\"?",
     "choix": [
       "Data Integrity",
       "Consistency",
@@ -1803,12 +1803,12 @@
     "id": "q-regles-hardware-application-1",
     "theme": "configurer-cmdb",
     "notion": "regles-hardware-application",
-    "question": "Quelle règle d'identification est de type « Dependent » dans le cours ?",
+    "question": "Which identification rule is of type \"Dependent\"?",
     "choix": [
       "Application Rule",
       "Hardware Rule",
-      "Toutes les règles out-of-the-box",
-      "Aucune"
+      "All out-of-box rules",
+      "None"
     ],
     "bonnes_reponses": [
       0
@@ -1820,7 +1820,7 @@
     "id": "q-regles-hardware-application-2",
     "theme": "configurer-cmdb",
     "notion": "regles-hardware-application",
-    "question": "Sur quelle table l'Application Rule par défaut est-elle définie ?",
+    "question": "On which table is the default Application Rule defined?",
     "choix": [
       "Application [cmdb_ci_appl]",
       "Business Application [cmdb_ci_business_app]",
@@ -1837,10 +1837,10 @@
     "id": "q-regles-hardware-application-3",
     "theme": "configurer-cmdb",
     "notion": "regles-hardware-application",
-    "question": "Où peut-on consulter ou configurer les règles d'identification ? (plusieurs réponses)",
+    "question": "Where can identification rules be viewed or configured? (Choose two.)",
     "choix": [
-      "Module CI Identifiers (navigation de gauche)",
-      "Onglet Identification Rule d'une classe dans le CI Class Manager",
+      "CI Identifiers module (left navigation)",
+      "Identification Rule tab of a class in CI Class Manager",
       "CMDB Query Builder",
       "Import Set Table"
     ],
@@ -1855,12 +1855,12 @@
     "id": "q-regles-hardware-application-4",
     "theme": "configurer-cmdb",
     "notion": "regles-hardware-application",
-    "question": "Dans la Hardware Rule, quels critères correspondent à l'identifier entry de priorité 400 ?",
+    "question": "In the Hardware Rule, which criteria match the priority 400 identifier entry?",
     "choix": [
-      "mac_address et name, sur la table Network Adapter",
-      "serial_number seul",
-      "name seul",
-      "serial_number et serial_number_type"
+      "mac_address and name, on the Network Adapter table",
+      "serial_number alone",
+      "name alone",
+      "serial_number and serial_number_type"
     ],
     "bonnes_reponses": [
       0
@@ -1872,12 +1872,12 @@
     "id": "q-regles-reconciliation-1",
     "theme": "configurer-cmdb",
     "notion": "regles-reconciliation",
-    "question": "Combien de règles de réconciliation ServiceNow fournit-il dans une instance de base ?",
+    "question": "How many reconciliation rules does ServiceNow provide in a base instance?",
     "choix": [
-      "Aucune",
-      "Une par classe",
-      "Des centaines, comme pour l'identification",
-      "Uniquement pour la classe Hardware"
+      "None",
+      "One per class",
+      "Hundreds, as for identification",
+      "Only for the Hardware class"
     ],
     "bonnes_reponses": [
       0
@@ -1889,12 +1889,12 @@
     "id": "q-regles-reconciliation-2",
     "theme": "configurer-cmdb",
     "notion": "regles-reconciliation",
-    "question": "Quelle est la bonne pratique pour les règles de réconciliation ?",
+    "question": "What is the best practice for reconciliation rules?",
     "choix": [
-      "Configurer des règles pour chaque source de données autorisée à mettre à jour des CI",
-      "Ne configurer qu'une règle globale pour toute la CMDB",
-      "Laisser la dernière source écrire",
-      "Les définir uniquement pour les CI logiques"
+      "Configure rules for each data source allowed to update CIs",
+      "Configure a single global rule for the whole CMDB",
+      "Let the last source write",
+      "Define them only for logical CIs"
     ],
     "bonnes_reponses": [
       0
@@ -1906,7 +1906,7 @@
     "id": "q-regles-reconciliation-3",
     "theme": "configurer-cmdb",
     "notion": "regles-reconciliation",
-    "question": "Quels sont les cas d'usage des règles de réconciliation ? (plusieurs réponses)",
+    "question": "What are the use cases of reconciliation rules? (Choose three.)",
     "choix": [
       "Data Accuracy",
       "Conflict Resolution",
@@ -1925,12 +1925,12 @@
     "id": "q-regles-reconciliation-4",
     "theme": "configurer-cmdb",
     "notion": "regles-reconciliation",
-    "question": "Bien configurées, quelle part du processus les règles de réconciliation gèrent-elles selon le cours ?",
+    "question": "When well configured, how much of the process do reconciliation rules handle?",
     "choix": [
-      "90 %",
-      "50 %",
-      "100 %",
-      "10 %"
+      "90%",
+      "50%",
+      "100%",
+      "10%"
     ],
     "bonnes_reponses": [
       0
@@ -1942,7 +1942,7 @@
     "id": "q-cmdb-health-trois-indicateurs-1",
     "theme": "gouverner-exploiter",
     "notion": "cmdb-health-trois-indicateurs",
-    "question": "Quels sont les trois indicateurs de CMDB Health ?",
+    "question": "What are the three CMDB Health KPIs?",
     "choix": [
       "Completeness, Correctness, Compliance",
       "Completeness, Coverage, Compliance",
@@ -1959,7 +1959,7 @@
     "id": "q-cmdb-health-trois-indicateurs-2",
     "theme": "gouverner-exploiter",
     "notion": "cmdb-health-trois-indicateurs",
-    "question": "Un CI logiciel n'a aucune relation vers un hôte. Quel sous-indicateur le signale ? (Choisissez la bonne réponse.)",
+    "question": "A software CI has no relationship to a host. Which metric flags it?",
     "choix": [
       "Orphan (Correctness)",
       "Stale (Correctness)",
@@ -1976,7 +1976,7 @@
     "id": "q-cmdb-health-trois-indicateurs-3",
     "theme": "gouverner-exploiter",
     "notion": "cmdb-health-trois-indicateurs",
-    "question": "Quels sous-indicateurs relèvent de Correctness ? (Plusieurs réponses.)",
+    "question": "Which metrics belong to Correctness? (Choose three.)",
     "choix": [
       "Duplicate",
       "Orphan",
@@ -1995,7 +1995,7 @@
     "id": "q-csdm-etapes-crawl-fly-1",
     "theme": "gouverner-exploiter",
     "notion": "csdm-etapes-crawl-fly",
-    "question": "Dans quel ordre adopte-t-on le CSDM ?",
+    "question": "In which order is CSDM adopted?",
     "choix": [
       "Crawl, Walk, Run, Fly",
       "Walk, Crawl, Run, Fly",
@@ -2012,7 +2012,7 @@
     "id": "q-csdm-etapes-crawl-fly-2",
     "theme": "gouverner-exploiter",
     "notion": "csdm-etapes-crawl-fly",
-    "question": "À quelle étape ajoute-t-on les Business Services et leurs offres ?",
+    "question": "At which stage are Business Services and their offerings added?",
     "choix": [
       "Run",
       "Crawl",
@@ -2029,7 +2029,7 @@
     "id": "q-csdm-etapes-crawl-fly-3",
     "theme": "gouverner-exploiter",
     "notion": "csdm-etapes-crawl-fly",
-    "question": "Que contient l'étape Crawl ? (Plusieurs réponses.)",
+    "question": "What does the Crawl stage include? (Choose all that apply.)",
     "choix": [
       "Foundation Data",
       "Business Application",
@@ -2048,7 +2048,7 @@
     "id": "q-business-service-vs-technology-service-1",
     "theme": "gouverner-exploiter",
     "notion": "business-service-vs-technology-service",
-    "question": "Une équipe IT gère une plateforme de bases de données utilisée par d'autres équipes. Quel type de service la représente ?",
+    "question": "An IT team runs a database platform used by other teams. Which service type represents it?",
     "choix": [
       "Technology Management Service",
       "Business Service",
@@ -2065,12 +2065,12 @@
     "id": "q-business-service-vs-technology-service-2",
     "theme": "gouverner-exploiter",
     "notion": "business-service-vs-technology-service",
-    "question": "Que représente un Business Service ?",
+    "question": "What does a Business Service represent?",
     "choix": [
-      "Ce que le client ou l'utilisateur consomme",
-      "L'inventaire des applications de l'entreprise",
-      "Un serveur de production",
-      "Une équipe de support"
+      "What the customer or user consumes",
+      "The company's application inventory",
+      "A production server",
+      "A support team"
     ],
     "bonnes_reponses": [
       0
@@ -2082,7 +2082,7 @@
     "id": "q-business-service-vs-technology-service-3",
     "theme": "gouverner-exploiter",
     "notion": "business-service-vs-technology-service",
-    "question": "Quel type de relation relie un Application Service aux CI d'infrastructure qui le font tourner ?",
+    "question": "Which relationship type links an Application Service to the infrastructure CIs that run it?",
     "choix": [
       "Depends on::Used by",
       "Consumes::Consumed by",
@@ -2099,12 +2099,12 @@
     "id": "q-application-service-methodes-1",
     "theme": "gouverner-exploiter",
     "notion": "application-service-methodes",
-    "question": "Quelle méthode remplit un Application Service en suivant le trafic depuis un point d'entrée (URL) ?",
+    "question": "Which method populates an Application Service by following traffic from an entry point (URL)?",
     "choix": [
-      "Service Mapping top-down",
+      "Top-down Service Mapping",
       "Dynamic CI Group",
       "Tag-based",
-      "Manuelle"
+      "Manual"
     ],
     "bonnes_reponses": [
       0
@@ -2116,11 +2116,11 @@
     "id": "q-application-service-methodes-2",
     "theme": "gouverner-exploiter",
     "notion": "application-service-methodes",
-    "question": "Des ressources cloud portent déjà une étiquette « app=paie ». Quelle méthode est la plus adaptée ?",
+    "question": "Cloud resources already carry an \"app=payroll\" tag. Which method fits best?",
     "choix": [
       "Tag-based",
-      "Service Mapping top-down",
-      "Manuelle",
+      "Top-down Service Mapping",
+      "Manual",
       "Business Service Offering"
     ],
     "bonnes_reponses": [
@@ -2133,12 +2133,12 @@
     "id": "q-application-service-methodes-3",
     "theme": "gouverner-exploiter",
     "notion": "application-service-methodes",
-    "question": "Sur quoi s'appuie un service de type Dynamic CI Group ?",
+    "question": "What does a Dynamic CI Group service rely on?",
     "choix": [
-      "Une requête CMDB enregistrée (CMDB Group)",
-      "Le trafic réseau",
-      "Les étiquettes cloud",
-      "Une liste saisie à la main"
+      "A saved CMDB query (CMDB Group)",
+      "Network traffic",
+      "Cloud tags",
+      "A manually entered list"
     ],
     "bonnes_reponses": [
       0
@@ -2150,7 +2150,7 @@
     "id": "q-dynamic-ci-group-synchro-groupes-1",
     "theme": "gouverner-exploiter",
     "notion": "dynamic-ci-group-synchro-groupes",
-    "question": "Quels groupes une offre liée à un Dynamic CI Group synchronise-t-elle vers les CI membres ? (Plusieurs réponses.)",
+    "question": "Which groups does an offering linked to a Dynamic CI Group sync to member CIs? (Choose three.)",
     "choix": [
       "Managed by Group",
       "Support Group",
@@ -2169,7 +2169,7 @@
     "id": "q-dynamic-ci-group-synchro-groupes-2",
     "theme": "gouverner-exploiter",
     "notion": "dynamic-ci-group-synchro-groupes",
-    "question": "Quel groupe n'est PAS synchronisé vers les CI d'un Dynamic CI Group ?",
+    "question": "Which group is NOT synced to the CIs of a Dynamic CI Group?",
     "choix": [
       "Approval Group",
       "Support Group",
@@ -2186,12 +2186,12 @@
     "id": "q-dynamic-ci-group-synchro-groupes-3",
     "theme": "gouverner-exploiter",
     "notion": "dynamic-ci-group-synchro-groupes",
-    "question": "Quel est l'intérêt de la synchronisation des groupes ?",
+    "question": "What is the benefit of group synchronization?",
     "choix": [
-      "Les CI qui entrent dans le groupe reçoivent automatiquement les bonnes équipes",
-      "Supprimer les doublons",
-      "Calculer le score de santé",
-      "Créer les relations entre CI"
+      "CIs that join the group automatically get the right teams",
+      "Removing duplicates",
+      "Calculating the health score",
+      "Creating CI relationships"
     ],
     "bonnes_reponses": [
       0
@@ -2203,7 +2203,7 @@
     "id": "q-data-manager-politiques-1",
     "theme": "gouverner-exploiter",
     "notion": "data-manager-politiques",
-    "question": "Quelle politique du Data Manager demande au groupe responsable de confirmer qu'un CI existe toujours ?",
+    "question": "Which Data Manager policy asks the responsible group to confirm a CI still exists?",
     "choix": [
       "Attestation",
       "Certification",
@@ -2220,7 +2220,7 @@
     "id": "q-data-manager-politiques-2",
     "theme": "gouverner-exploiter",
     "notion": "data-manager-politiques",
-    "question": "Quelle politique est irréversible ?",
+    "question": "Which policy cannot be undone?",
     "choix": [
       "Delete",
       "Retire",
@@ -2237,12 +2237,12 @@
     "id": "q-data-manager-politiques-3",
     "theme": "gouverner-exploiter",
     "notion": "data-manager-politiques",
-    "question": "Que fait la politique Archive ?",
+    "question": "What does the Archive policy do?",
     "choix": [
-      "Elle déplace le CI dans une table d'archive en gardant ses données",
-      "Elle supprime le CI",
-      "Elle passe le CI à l'état retiré sans le déplacer",
-      "Elle vérifie ses attributs"
+      "Moves the CI to an archive table, keeping its data",
+      "Deletes the CI",
+      "Sets the CI to retired without moving it",
+      "Checks its attributes"
     ],
     "bonnes_reponses": [
       0
@@ -2254,11 +2254,11 @@
     "id": "q-cycle-de-vie-life-cycle-stage-1",
     "theme": "gouverner-exploiter",
     "notion": "cycle-de-vie-life-cycle-stage",
-    "question": "Quels champs portent le cycle de vie normalisé d'un CI ? (Plusieurs réponses.)",
+    "question": "Which fields hold a CI's normalized life cycle? (Choose two.)",
     "choix": [
       "life_cycle_stage",
       "life_cycle_stage_status",
-      "install_status seul",
+      "install_status alone",
       "discovery_source"
     ],
     "bonnes_reponses": [
@@ -2272,12 +2272,12 @@
     "id": "q-cycle-de-vie-life-cycle-stage-2",
     "theme": "gouverner-exploiter",
     "notion": "cycle-de-vie-life-cycle-stage",
-    "question": "Comment les anciennes valeurs d'état sont-elles reprises dans le cycle de vie normalisé ?",
+    "question": "How are legacy status values carried into the normalized life cycle?",
     "choix": [
-      "Par un mappage vers les nouveaux champs",
-      "Elles sont supprimées",
-      "Elles restent seules utilisées",
-      "Par une politique d'attestation"
+      "Through a mapping to the new fields",
+      "They are deleted",
+      "They remain the only values used",
+      "Through an attestation policy"
     ],
     "bonnes_reponses": [
       0
@@ -2289,11 +2289,11 @@
     "id": "q-roles-cmdb-1",
     "theme": "gouverner-exploiter",
     "notion": "roles-cmdb",
-    "question": "Quels rôles faut-il au minimum pour créer une classe CI personnalisée ?",
+    "question": "Which roles are minimally required to create a custom CI class?",
     "choix": [
-      "sn_cmdb_admin et personalize_dictionary",
-      "itil_admin et personalize_form",
-      "sn_cmdb_editor seul",
+      "sn_cmdb_admin and personalize_dictionary",
+      "itil_admin and personalize_form",
+      "sn_cmdb_editor alone",
       "admin"
     ],
     "bonnes_reponses": [
@@ -2306,7 +2306,7 @@
     "id": "q-roles-cmdb-2",
     "theme": "gouverner-exploiter",
     "notion": "roles-cmdb",
-    "question": "Un utilisateur doit modifier des CI sans administrer la CMDB. Quel rôle lui donner ?",
+    "question": "A user must edit CIs without administering the CMDB. Which role?",
     "choix": [
       "sn_cmdb_editor",
       "sn_cmdb_admin",
@@ -2323,7 +2323,7 @@
     "id": "q-roles-cmdb-3",
     "theme": "gouverner-exploiter",
     "notion": "roles-cmdb",
-    "question": "Quel rôle donne un accès en lecture seule à la CMDB ?",
+    "question": "Which role gives read-only access to the CMDB?",
     "choix": [
       "sn_cmdb_user",
       "sn_cmdb_editor",
@@ -2340,11 +2340,11 @@
     "id": "q-relations-cmdb-rel-ci-1",
     "theme": "gouverner-exploiter",
     "notion": "relations-cmdb-rel-ci",
-    "question": "Dans quelle table sont stockées les relations entre CI ?",
+    "question": "Which table stores relationships between CIs?",
     "choix": [
       "cmdb_rel_ci",
       "cmdb_ci",
-      "cmdb_rel_type seul",
+      "cmdb_rel_type alone",
       "sys_relationship"
     ],
     "bonnes_reponses": [
@@ -2357,12 +2357,12 @@
     "id": "q-relations-cmdb-rel-ci-2",
     "theme": "gouverner-exploiter",
     "notion": "relations-cmdb-rel-ci",
-    "question": "Comment lire le type de relation « Runs on::Runs » ?",
+    "question": "How do you read the relationship type \"Runs on::Runs\"?",
     "choix": [
-      "Libellé vu du parent, puis libellé vu de l'enfant",
-      "Deux relations distinctes",
-      "Une référence entre deux tables",
-      "Une règle d'identification"
+      "Label seen from the parent, then label seen from the child",
+      "Two separate relationships",
+      "A reference between two tables",
+      "An identification rule"
     ],
     "bonnes_reponses": [
       0
@@ -2374,7 +2374,7 @@
     "id": "q-relations-cmdb-rel-ci-3",
     "theme": "gouverner-exploiter",
     "notion": "relations-cmdb-rel-ci",
-    "question": "Quel outil montre les relations d'un CI avec ses incidents et changements en cours ?",
+    "question": "Which tool shows a CI's relationships with its open incidents and changes?",
     "choix": [
       "Unified Map",
       "Query Builder",
