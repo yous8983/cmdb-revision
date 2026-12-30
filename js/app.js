@@ -227,7 +227,7 @@
       var hist = el('div', { class: 'card' }, [el('h3', null, 'Derniers quiz')]);
       hist.appendChild(list(p.quizzes.slice(-5).reverse().map(function (z) {
         var d = new Date(z.date);
-        return d.toLocaleDateString('fr-FR') + ' — ' + (z.theme === 'tous' ? 'Tous les thèmes' : themeTitle(z.theme)) + ' : ' + z.score + '/' + z.total;
+        return d.toLocaleDateString('fr-FR') + ' — ' + (z.theme === 'tous' ? 'Tous les thèmes' : z.theme === '__annales' ? 'Annales CIS-DF' : themeTitle(z.theme)) + ' : ' + z.score + '/' + z.total;
       })));
       root.appendChild(hist);
     }
@@ -241,7 +241,7 @@
 
   /* ---------- Chargement ---------- */
   function loadJSON(path) {
-    return fetch(path).then(function (r) {
+    return fetch(path, { cache: 'no-cache' }).then(function (r) {
       if (!r.ok) throw new Error(path + ' : HTTP ' + r.status);
       return r.json();
     });

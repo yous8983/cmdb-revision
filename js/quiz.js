@@ -5,6 +5,9 @@
 
   var state = null;
 
+  var EXAM = '__annales';
+  function isExam(q) { return q.id.indexOf('q-exam-') === 0; }
+
   function shuffle(arr) {
     var a = arr.slice();
     for (var i = a.length - 1; i > 0; i--) {
@@ -33,6 +36,8 @@
     }
     var select = el('select', { id: 'quiz-theme', 'aria-label': 'Thème du quiz' });
     select.appendChild(el('option', { value: '' }, 'Tous les thèmes (' + data.questions.length + ')'));
+    var nExam = data.questions.filter(isExam).length;
+    if (nExam) select.appendChild(el('option', { value: EXAM }, 'Annales CIS-DF, toutes les questions d\'examen (' + nExam + ')'));
     data.themes.forEach(function (t) {
       var n = data.questions.filter(function (q) { return q.theme === t.id; }).length;
       if (n) select.appendChild(el('option', { value: t.id }, t.titre + ' (' + n + ')'));
@@ -60,7 +65,10 @@
   }
 
   function begin(root, themeId, n, mode) {
-    var pool = window.App.data.questions.filter(function (q) { return !themeId || q.theme === themeId; });
+    var pool = window.App.data.questions.filter(function (q) {
+      if (themeId === EXAM) return isExam(q);
+      return !themeId || q.theme === themeId;
+    });
     if (mode === 'wrong') {
       pool = pool.filter(function (q) {
         var p = window.Progress.getQuestion(q.id);

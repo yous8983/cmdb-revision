@@ -1,5 +1,10 @@
 # Changelog
 
+## [v14] – 2026-12-30
+- Correctif : les données (questions, fiches) sont revalidées à chaque ouverture (fetch « no-cache »), pour ne plus afficher d'anciennes questions en français restées dans le cache du navigateur.
+- Quiz : nouveau choix « Annales CIS-DF, toutes les questions d'examen (103) », qui regroupe toutes les questions d'annales, quel que soit leur thème.
+- CACHE_VERSION → 14.
+
 ## [v13] – 2026-12-30
 - Les 135 questions d'origine passent aussi en anglais (énoncé et choix, format examen : « Choose two/three… » quand plusieurs réponses). Ordre des réponses inchangé. Explications, fiches et interface restent en français.
 - Les 238 questions du quiz sont désormais en anglais.

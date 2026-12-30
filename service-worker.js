@@ -1,6 +1,6 @@
 /* Service worker — fonctionnement hors ligne.
    ⚠ Incrémenter CACHE_VERSION à chaque modification de code ou de contenu. */
-const CACHE_VERSION = 13;
+const CACHE_VERSION = 14;
 const CACHE_NAME = 'cmdb-revision-v' + CACHE_VERSION;
 
 const ASSETS = [
@@ -36,7 +36,7 @@ self.addEventListener('fetch', (event) => {
   // Données : réseau d'abord (contenu frais), repli sur le cache hors ligne.
   if (req.url.includes('/data/')) {
     event.respondWith(
-      fetch(req)
+      fetch(req, { cache: 'no-cache' })
         .then((res) => {
           const copy = res.clone();
           caches.open(CACHE_NAME).then((c) => c.put(req, copy));
